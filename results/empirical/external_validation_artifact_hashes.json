@@ -1,0 +1,27 @@
+[
+  {
+    "path": "scripts\\run_phase_5_5.py",
+    "bytes": 7158,
+    "sha256": "e48fae3457f4d8d0d93eb49b809c874067aba7d5321e15d6a74f43bf910f8541"
+  },
+  {
+    "path": "scripts\\test_phase_5_5.py",
+    "bytes": 996,
+    "sha256": "31f54828c6b20a237c1446e4b7a787c485c45c7e96c70a2d86137c1eee634085"
+  },
+  {
+    "path": "protocols\\phase_5_5\\PHASE_5_5_PROTOCOL.md",
+    "bytes": 15663,
+    "sha256": "e02896a160c9aef158029a9e1b9f2f171e821355437fb63b735c29065ea7d0ef"
+  },
+  {
+    "path": "protocols\\phase_5_5\\PHASE_5_5_PROTOCOL_ADDENDUM_v1.1.md",
+    "bytes": 2617,
+    "sha256": "ddb9f9047c6b0f53a3190ad1c9bff5caa41e2bca3e49138d4d62c0d41923c6d9"
+  },
+  {
+    "path": "protocols\\phase_5_5\\frozen_settings.json",
+    "bytes": 1117,
+    "sha256": "c84e96977c9b397d8b8b1e40ceaa92724e89c4fe2c9adca794ca6052d78c6acc"
+  }
+]

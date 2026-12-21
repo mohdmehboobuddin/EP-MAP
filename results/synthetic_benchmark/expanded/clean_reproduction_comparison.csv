@@ -1,0 +1,17 @@
+filename,same,same_numerical_and_identifier_values,reason,wording_only_columns,rows_a,rows_b
+synthetic_observable_features.csv,True,True,all fields match within stated tolerance,,8505,8505
+sample_manifest_private.csv,True,True,all fields match within stated tolerance,,8505,8505
+split_assignments.csv,True,True,all fields match within stated tolerance,,8505,8505
+condition_matched_metrics.csv,True,True,all fields match within stated tolerance,,260,260
+degradation_transfer_metrics.csv,True,True,all fields match within stated tolerance,,51,51
+pairwise_metrics.csv,True,True,all fields match within stated tolerance,,30,30
+modality_ablation.csv,True,True,all fields match within stated tolerance,,30,30
+activity_diagnostic.csv,True,True,all fields match within stated tolerance,,10,10
+activity_matched_metrics.csv,True,True,all fields match within stated tolerance,,1,1
+exact_equivalence_audit.csv,True,True,all fields match within stated tolerance,,50,50
+exact_equivalence_pairwise_metrics.csv,True,True,all fields match within stated tolerance,,5,5
+near_degeneracy.csv,True,True,all fields match within stated tolerance,,392,392
+label_permutation_control.csv,True,True,all fields match within stated tolerance,,100,100
+sample_size_sensitivity.csv,False,True,only documented interpretation wording differs,interpretation,90,90
+probability_calibration_bins.csv,True,True,all fields match within stated tolerance,,937,937
+regime_B_empirical_target_comparison.csv,True,True,all fields match within stated tolerance,,135,135

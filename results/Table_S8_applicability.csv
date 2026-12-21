@@ -1,0 +1,10 @@
+dataset_condition,observable,empirical_value,synthetic_q05,synthetic_median,synthetic_q95,empirical_inside_synthetic_5_95_range,synthetic_samples,comparability_note
+"Yang 340 kb control, 5 s",Mean distance (nm),185.339685599,281.693506609,312.036009565,433.370145477,False,6975,nm after converting synthetic µm; fluorescent-label distances but study constructs differ
+"Yang 340 kb RAD21 depletion, 5 s",Mean distance (nm),474.246525109,281.693506609,312.036009565,433.370145477,False,6975,nm after converting synthetic µm; fluorescent-label distances but study constructs differ
+"Yang 340 kb enhancer deletion, 5 s",Mean distance (nm),201.068688011,281.693506609,312.036009565,433.370145477,False,6975,nm after converting synthetic µm; fluorescent-label distances but study constructs differ
+"Yang 170 kb control, 5 s",Mean distance (nm),214.946961531,281.693506609,312.036009565,433.370145477,False,6975,nm after converting synthetic µm; fluorescent-label distances but study constructs differ
+"Yang 170 kb control, 0.5 s",Mean distance (nm),231.723352761,281.693506609,312.036009565,433.370145477,False,6975,nm after converting synthetic µm; fluorescent-label distances but study constructs differ
+"Sabaté adjacent, high-frequency, 9 s",Mean distance (nm),247.913307677,281.693506609,312.036009565,433.370145477,False,6975,nm after converting synthetic µm; fluorescent-label distances but study constructs differ
+"Sabaté adjacent, standard, 30 s",Mean distance (nm),232.916926762,281.693506609,312.036009565,433.370145477,False,6975,nm after converting synthetic µm; fluorescent-label distances but study constructs differ
+"Tünnermann, all clones",Positive-frame fraction,0.0137927963906,0.195468023229,0.504781420765,0.8252429206,False,6975,source-defined Tünnermann calls versus synthetic derived calls; observation rules differ
+"Tünnermann, all clones",Active-track fraction,0.122195121951,0.875,1,1,False,6975,track/locus detection definitions differ across source and synthetic pipeline

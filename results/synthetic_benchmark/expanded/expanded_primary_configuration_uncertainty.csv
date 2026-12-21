@@ -1,0 +1,2 @@
+metric,mean,ci_low,ci_high,n_configurations,bootstrap_resamples,seed,resampling_unit,configuration_min,configuration_max
+mean_configuration_balanced_accuracy,0.6944444444444444,0.6055555555555555,0.7833333333333333,9,20000,41769,held-out parameter configuration,0.45,0.9

@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "unit-bearing-or-ratio-metrics": {
+    "frame_row_retention": {"definition": "rows retained at observation setting / all eligible original frame rows", "unit": "fraction", "denominator_required": true},
+    "transcription_record_retention": {"definition": "source-call records retained / eligible source-call records", "unit": "fraction", "denominator_required": true},
+    "valid_spatial_retention": {"definition": "valid original spatial measurements retained / valid original spatial measurements", "unit": "fraction", "denominator_required": true},
+    "event_interval_detectability": {"definition": "observed reference intervals with at least one retained positive / observed reference intervals", "unit": "fraction", "denominator_required": true},
+    "conditional_visibility_delay": {"definition": "time from observed reference onset to first retained positive, conditional on interval detectability", "unit": "seconds", "denominator_required": true},
+    "spatial_distance_error": {"definition": "difference or distortion of fluorescent-label separation", "unit": "nm", "denominator_required": true},
+    "distance_msd": {"definition": "mean squared difference in distance magnitude at supported physical lag", "unit": "nm^2", "denominator_required": true},
+    "balanced_accuracy": {"definition": "mean per-class recall for tested synthetic dataset units", "unit": "dimensionless", "chance_baseline_required": true},
+    "chance_normalized_recovery": {"definition": "(balanced_accuracy - chance)/(1 - chance)", "unit": "dimensionless; may be negative", "not_mutual_information": true},
+    "numerical_validity": {"definition": "prespecified numerical gate status", "unit": "categorical"},
+    "empirical_applicability": {"definition": "claim-specific evidence gate status", "unit": "categorical"},
+    "unestimable": {"representation": "null plus reason; never replace with zero"}
+  },
+  "separation_rules": [
+    "Empirical measurements, digital degradations, and synthetic model outputs retain distinct evidence labels.",
+    "Distance-magnitude and vector-coordinate ACF/MSD are distinct estimands.",
+    "Frames, bootstrap draws, Monte Carlo realizations, and derived observation conditions are not independent biological replicates.",
+    "Missing denominator or unsupported modality means unavailable, not zero."
+  ]
+}

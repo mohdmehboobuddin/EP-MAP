@@ -1,0 +1,284 @@
+{
+  "phase": "5.4",
+  "status": "completed",
+  "master_seed": 41769,
+  "created_utc_local_date": "2026-12-15",
+  "python": "3.11.15",
+  "source_sha256_before": "9232c13c6f323444a72efc4c3c810148cbd2d21d1a9b1bb5179c620a4fb9d85b",
+  "input_hashes": {
+    "data\\raw\\elife-41769-supp6-v1.csv": "9232c13c6f323444a72efc4c3c810148cbd2d21d1a9b1bb5179c620a4fb9d85b",
+    "protocols\\phase_5_4\\PHASE_5_4_PROTOCOL.md": "d7cd7abd68bf962d47886558b2593efbe68012611fa10006a2533726fa5805f7",
+    "protocols\\phase_5_4\\frozen_settings.json": "1d7b71c6c4d4f783f7d101c13364ffad36b7ba06d2ef4a1196f54fe0b742abbb",
+    "protocols\\phase_5_4\\feature_registry.json": "c3f51d28bd53f0763421797eabc5913532598e47b8bb412e6848215623d48225",
+    "protocols\\phase_5_4\\expected_outputs.json": "d635780bd9544f3be91ea6abfc5ee10c94d4f3e5a33f8513c27592aa30edc96f",
+    "protocols\\phase_5_3c\\benchmark_parameter_registry.json": "2135226e944b0245a8b8334fb242082da4bb8135e00eb53a0a3a100e3839bfc0",
+    "results\\phase_5_3c\\source_hash_verification.json": "ec4027cbbf24ec8b2bf501917d7c26fbcab0ee2efb2fdeca1f51750385e17d8c"
+  },
+  "package_versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2",
+    "scikit-learn": "1.9.1",
+    "statsmodels": "0.15.0",
+    "requests": "2.34.2"
+  },
+  "script_hashes_before": {
+    "scripts\\run_phase_5_4.py": "018de992a11ff24053b11dd388f785d21aef4751bf5c5635adbe51594c1ec74d",
+    "scripts\\phase_5_4_evaluation.py": "fb312c981926416eac647cc898a7c556dec0711fb5750773cf3d2774b27bb063",
+    "scripts\\phase_5_4_features.py": "730fe8f2969546e329fd2757e10a7113b7a92bd43c977ce84b1cebce9e2bfe4c",
+    "scripts\\phase_5_4_generation.py": "04c5d47365cf16a2a8a6b38ccc824dce3868a7ccd100aa7874afe80b945b3fb8",
+    "scripts\\phase_5_4_observation.py": "5a8fb35a2e5d7d8b8bac02c9a76d78c993ee17b062eadabc72eb4f4c4d54b044",
+    "scripts\\phase_5_4_visualization.py": "b650ccd340ea3fd7a709780253f4619501d6b49bb2a34f11b540d051c2e458cb",
+    "scripts\\test_phase_5_4.py": "cb4f322d1963a9c169e6b69725a51fc93ff7c2ec0a35d2c6cd5966a9689fcc3a"
+  },
+  "protocol_hashes_before": {
+    "protocols\\phase_5_4\\PHASE_5_4_PROTOCOL.md": "d7cd7abd68bf962d47886558b2593efbe68012611fa10006a2533726fa5805f7",
+    "protocols\\phase_5_4\\frozen_settings.json": "1d7b71c6c4d4f783f7d101c13364ffad36b7ba06d2ef4a1196f54fe0b742abbb",
+    "protocols\\phase_5_4\\feature_registry.json": "c3f51d28bd53f0763421797eabc5913532598e47b8bb412e6848215623d48225",
+    "protocols\\phase_5_4\\expected_outputs.json": "d635780bd9544f3be91ea6abfc5ee10c94d4f3e5a33f8513c27592aa30edc96f"
+  },
+  "settings": {
+    "phase": "5.4",
+    "protocol_version": "1.0",
+    "master_seed": 41769,
+    "numerical": {
+      "integration_step_seconds": 0.5,
+      "m2b_max_step_seconds": 0.5,
+      "fine_spatial_step_seconds": 0.5,
+      "burnin_seconds": 600,
+      "observation_window_seconds": 1800,
+      "primary_loci_per_cohort": 24,
+      "sample_size_sensitivity_loci": [
+        96,
+        347
+      ],
+      "primary_observation_cadence_seconds": 1,
+      "reporter_threshold": 0.5,
+      "default_reporter_tau_seconds": 60
+    },
+    "regime_A": {
+      "basal_scales": [
+        0.9,
+        1.1
+      ],
+      "coupling_scales": [
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2
+      ],
+      "configurations": 10,
+      "replicate_groups_per_configuration": 3,
+      "train_coupling_scales": [
+        0.8,
+        1.0,
+        1.2
+      ],
+      "validation_coupling_scales": [
+        0.9
+      ],
+      "test_coupling_scales": [
+        1.1
+      ],
+      "families": [
+        "M0",
+        "M1",
+        "M2a",
+        "M2b",
+        "M3"
+      ],
+      "n_base_groups": 30
+    },
+    "regime_B": {
+      "source": "Phase 5.3C benchmark_parameter_registry.json / Phase 5.3B selected diagnostics",
+      "label": "empirically motivated, not empirically calibrated",
+      "replicate_groups": 3,
+      "loci_per_cohort": 24,
+      "cadence_seconds": 30,
+      "reporter_tau_seconds": 60
+    },
+    "regime_C": {
+      "exact_paired_groups_per_limit": 10,
+      "near_degeneracy_paired_groups_per_coupling": 5,
+      "coupling_multipliers": [
+        0,
+        0.01,
+        0.05,
+        0.1,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "pairings": [
+        "M1:M0",
+        "M2a:M0",
+        "M2b:M2a",
+        "M3_kp0:M0",
+        "M3_km0:M0",
+        "M3:M1_short_memory"
+      ]
+    },
+    "observation_conditions": {
+      "cadence_seconds": [
+        1,
+        5,
+        10,
+        30,
+        60,
+        120,
+        300
+      ],
+      "coordinate_noise_sd_nm_per_axis": [
+        0,
+        25,
+        50,
+        100,
+        200
+      ],
+      "additional_spatial_missingness": [
+        0,
+        0.1,
+        0.2,
+        0.4,
+        0.5
+      ],
+      "reporter_persistence_seconds": [
+        30,
+        60,
+        120,
+        180
+      ],
+      "combined_cadence_seconds": [
+        30,
+        60,
+        120,
+        300
+      ],
+      "combined_coordinate_noise_sd_nm_per_axis": [
+        0,
+        50,
+        100
+      ],
+      "combined_additional_spatial_missingness": [
+        0,
+        0.2,
+        0.4
+      ],
+      "combined_grid_size": 36
+    },
+    "classifiers": {
+      "majority_baseline": true,
+      "stratified_random_baseline": true,
+      "logistic_regression_C": [
+        0.1,
+        1,
+        10
+      ],
+      "random_forest": {
+        "n_estimators": 200,
+        "max_depth": [
+          4,
+          null
+        ],
+        "min_samples_leaf": [
+          1,
+          2,
+          4
+        ]
+      },
+      "hist_gradient_boosting": {
+        "max_iter": 100,
+        "learning_rate": [
+          0.05,
+          0.1
+        ],
+        "max_leaf_nodes": [
+          7,
+          15
+        ]
+      },
+      "validation_selection": "highest validation macro-F1; tie order logistic, random forest, histogram gradient boosting",
+      "group_bootstrap_replicates": 1000,
+      "label_permutation_replicates": 100
+    },
+    "split": {
+      "grouped_by": [
+        "base_group_id",
+        "parameter_configuration"
+      ],
+      "prevent_degradation_split": true
+    },
+    "chance_baselines": {
+      "five_class_balanced_accuracy": 0.2,
+      "pairwise_balanced_accuracy": 0.5
+    },
+    "stopping": {
+      "max_working_memory_gb": 2.4,
+      "max_pilot_cpu_hours": 2,
+      "minimum_independent_test_groups_per_class": 6
+    },
+    "source_sha256": "9232c13c6f323444a72efc4c3c810148cbd2d21d1a9b1bb5179c620a4fb9d85b"
+  },
+  "n_observation_conditions": 52,
+  "expected_combined_conditions": 36,
+  "phase_5_5_started": false,
+  "scientific_scope": "synthetic mechanism recoverability under declared hypothetical models only; no inference about actual Sox2 mechanism",
+  "finalization_mode": "postprocessing of preserved synthetic outputs after correction of the Regime B gate key and exact-pair comparison scoping",
+  "generation_completed": true,
+  "runtime_phase5_4_total_seconds_including_recovery": null,
+  "finalization_seconds": 33.82372546195984,
+  "source_sha256_after": "9232c13c6f323444a72efc4c3c810148cbd2d21d1a9b1bb5179c620a4fb9d85b",
+  "source_unchanged": true,
+  "script_hashes_after": {
+    "scripts\\run_phase_5_4.py": "7ba67cc1246c0880f6774f13630aeb8e32c4ce35a70a408e18eaab5151675604",
+    "scripts\\phase_5_4_evaluation.py": "071e7f0fd997c42b6758e8cc6b96f6d0b0e5a4a1ced2f780444c364b2e86d526",
+    "scripts\\phase_5_4_features.py": "730fe8f2969546e329fd2757e10a7113b7a92bd43c977ce84b1cebce9e2bfe4c",
+    "scripts\\phase_5_4_generation.py": "04c5d47365cf16a2a8a6b38ccc824dce3868a7ccd100aa7874afe80b945b3fb8",
+    "scripts\\phase_5_4_observation.py": "5a8fb35a2e5d7d8b8bac02c9a76d78c993ee17b062eadabc72eb4f4c4d54b044",
+    "scripts\\phase_5_4_visualization.py": "93f8373392866960ee24793c1842719754ad62e0184ffe7061c0dba1aa41903f",
+    "scripts\\test_phase_5_4.py": "e95f9cd2b16417bffe76e45fef8dbb55745c1f06469bc97fd79a66d027a2de6f",
+    "scripts\\finalize_phase_5_4.py": "7b3fdc9b8b9d3ace855c1859e8cc34ac3776b214038135a2b10ff462e2a30ba9"
+  },
+  "protocol_hashes_after": {
+    "protocols\\phase_5_4\\PHASE_5_4_PROTOCOL.md": "d7cd7abd68bf962d47886558b2593efbe68012611fa10006a2533726fa5805f7",
+    "protocols\\phase_5_4\\frozen_settings.json": "1d7b71c6c4d4f783f7d101c13364ffad36b7ba06d2ef4a1196f54fe0b742abbb",
+    "protocols\\phase_5_4\\feature_registry.json": "c3f51d28bd53f0763421797eabc5913532598e47b8bb412e6848215623d48225",
+    "protocols\\phase_5_4\\expected_outputs.json": "8dbdcd65ddf54ecd2423d2575f17a7706920aedf80dfb5f78db891bb4c90297f"
+  },
+  "scripts_unchanged_during_initial_run": false,
+  "required_output_validation": "passed",
+  "schema_validation": "passed",
+  "test_status": "passed",
+  "test_count": 14,
+  "n_feature_rows": 8505,
+  "n_metadata_rows": 8505,
+  "n_independent_A_base_groups": 30,
+  "n_parameter_configurations_A": 10,
+  "n_combined_conditions": 36,
+  "figure_counts": {
+    "png": 15,
+    "svg": 15
+  },
+  "classifier_feature_policy": "observable numeric features only; IDs and private metadata excluded",
+  "classifier_methods": [
+    "majority",
+    "stratified random",
+    "regularized multinomial logistic",
+    "Random Forest",
+    "HistGradientBoosting"
+  ],
+  "post_run_corrections": [
+    "Regime B distance-quantile gate key mapping",
+    "exact-equivalence pairwise evaluation restricted to its paired comparison",
+    "matplotlib-only visualization to avoid an undeclared seaborn dependency"
+  ],
+  "admitted_regime_A_step_s": 0.25,
+  "boundary_numerical_check": {
+    "status": "0.5-second setting restricted because some paired comparisons were inconclusive",
+    "n_inconclusive_model_metric_comparisons": 5,
+    "n_outside_tolerance_model_metric_comparisons": 0,
+    "applied_common_regime_A_step_s": 0.25
+  }
+}

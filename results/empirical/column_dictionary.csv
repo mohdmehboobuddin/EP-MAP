@@ -1,0 +1,106 @@
+file,dataset,column,observed_dtype,data_type,documented_units,missing_values,missing_fraction,n_unique_observed,min,max,scientific_interpretation
+5s_340kb_Ce_Cp_None.csv,Yang_340kb_control_5s,identifier,str,text/categorical,source trace path,0,0.0,233,,,identifier linking observations to an exported E-P/MS2 trace
+5s_340kb_Ce_Cp_None.csv,Yang_340kb_control_5s,time (s),float64,numeric,seconds,49059,0.2908199558959524,724,0.0,3615.0,absolute elapsed acquisition time in seconds
+5s_340kb_Ce_Cp_None.csv,Yang_340kb_control_5s,frame,float64,numeric,frame index,49059,0.2908199558959524,724,0.0,723.0,absolute acquisition frame index
+5s_340kb_Ce_Cp_None.csv,Yang_340kb_control_5s,3D_distance (nm),float64,numeric,nanometres,51153,0.303233111232305,117172,2.9857916831970215,824.8136596679688,Euclidean separation of enhancer and promoter fluorescent labels
+5s_340kb_Ce_Cp_None.csv,Yang_340kb_control_5s,enh_x (nm),float64,numeric,nanometres,51153,0.303233111232305,77589,7679.34521484375,31594.919921875,enhancer-label x coordinate
+5s_340kb_Ce_Cp_None.csv,Yang_340kb_control_5s,enh_y (nm),float64,numeric,nanometres,51153,0.303233111232305,111400,199.375,295508.40625,enhancer-label y coordinate
+5s_340kb_Ce_Cp_None.csv,Yang_340kb_control_5s,enh_z (nm),float64,numeric,nanometres,51153,0.303233111232305,25331,2767.469970703125,8534.2646484375,enhancer-label z coordinate
+5s_340kb_Ce_Cp_None.csv,Yang_340kb_control_5s,pro_x (nm),float64,numeric,nanometres,49740,0.294856898963792,118322,7305.14697265625,31420.3359375,promoter-label x coordinate
+5s_340kb_Ce_Cp_None.csv,Yang_340kb_control_5s,pro_y (nm),float64,numeric,nanometres,49740,0.294856898963792,118368,13.378000259399414,295667.0625,promoter-label y coordinate
+5s_340kb_Ce_Cp_None.csv,Yang_340kb_control_5s,pro_z (nm),float64,numeric,nanometres,49740,0.294856898963792,116520,2700.18408203125,8447.40625,promoter-label z coordinate
+5s_340kb_Ce_Cp_None.csv,Yang_340kb_control_5s,intensity (au),float64,numeric,arbitrary units,49912,0.29587650866668247,30474,-18.80900001525879,152.97500610351562,raw nascent MS2 reporter intensity
+5s_340kb_Ce_Cp_None.csv,Yang_340kb_control_5s,corrected_intensity (au),float64,numeric,arbitrary units,49912,0.29587650866668247,105784,-25.941181182861328,166.68997192382812,MS2 intensity after background subtraction and decay/photobleaching correction
+5s_340kb_Ce_Cp_None.csv,Yang_340kb_control_5s,_distance_nm,float64,numeric,"nanometres (derived, analysis-only)",51153,0.303233111232305,117172,2.9857916831970215,824.8136596679688,Euclidean or source-reported distance copied into a common nm analysis column; not present in the original CSV schema
+5s_340kb_Ce_Cp_IAA.csv,Yang_340kb_RAD21_depletion_5s,identifier,str,text/categorical,source trace path,0,0.0,74,,,identifier linking observations to an exported E-P/MS2 trace
+5s_340kb_Ce_Cp_IAA.csv,Yang_340kb_RAD21_depletion_5s,time (s),float64,numeric,seconds,25328,0.4727489920860087,724,0.0,3615.0,absolute elapsed acquisition time in seconds
+5s_340kb_Ce_Cp_IAA.csv,Yang_340kb_RAD21_depletion_5s,frame,float64,numeric,frame index,25328,0.4727489920860087,724,0.0,723.0,absolute acquisition frame index
+5s_340kb_Ce_Cp_IAA.csv,Yang_340kb_RAD21_depletion_5s,3D_distance (nm),float64,numeric,nanometres,26107,0.4872890846647753,27448,6.803259372711182,2386.14599609375,Euclidean separation of enhancer and promoter fluorescent labels
+5s_340kb_Ce_Cp_IAA.csv,Yang_340kb_RAD21_depletion_5s,enh_x (nm),float64,numeric,nanometres,26107,0.4872890846647753,24496,9128.6201171875,31017.8203125,enhancer-label x coordinate
+5s_340kb_Ce_Cp_IAA.csv,Yang_340kb_RAD21_depletion_5s,enh_y (nm),float64,numeric,nanometres,26107,0.4872890846647753,26662,5386.4599609375,281290.71875,enhancer-label y coordinate
+5s_340kb_Ce_Cp_IAA.csv,Yang_340kb_RAD21_depletion_5s,enh_z (nm),float64,numeric,nanometres,26107,0.4872890846647753,14609,3576.425048828125,9199.2353515625,enhancer-label z coordinate
+5s_340kb_Ce_Cp_IAA.csv,Yang_340kb_RAD21_depletion_5s,pro_x (nm),float64,numeric,nanometres,25674,0.47920710766014635,27859,9265.533203125,30982.97265625,promoter-label x coordinate
+5s_340kb_Ce_Cp_IAA.csv,Yang_340kb_RAD21_depletion_5s,pro_y (nm),float64,numeric,nanometres,25674,0.47920710766014635,27819,5334.39794921875,281216.125,promoter-label y coordinate
+5s_340kb_Ce_Cp_IAA.csv,Yang_340kb_RAD21_depletion_5s,pro_z (nm),float64,numeric,nanometres,25674,0.47920710766014635,27741,3437.64892578125,8772.9248046875,promoter-label z coordinate
+5s_340kb_Ce_Cp_IAA.csv,Yang_340kb_RAD21_depletion_5s,intensity (au),float64,numeric,arbitrary units,25804,0.48163356726892637,6147,-7.703000068664551,21.658000946044922,raw nascent MS2 reporter intensity
+5s_340kb_Ce_Cp_IAA.csv,Yang_340kb_RAD21_depletion_5s,corrected_intensity (au),float64,numeric,arbitrary units,25804,0.48163356726892637,6147,-7.703000068664551,21.658000946044922,MS2 intensity after background subtraction and decay/photobleaching correction
+5s_340kb_Ce_Cp_IAA.csv,Yang_340kb_RAD21_depletion_5s,_distance_nm,float64,numeric,"nanometres (derived, analysis-only)",26107,0.4872890846647753,27448,6.803259372711182,2386.14599609375,Euclidean or source-reported distance copied into a common nm analysis column; not present in the original CSV schema
+5s_340kb_Ce_Cp_noE_None.csv,Yang_340kb_no_enhancer_5s,identifier,str,text/categorical,source trace path,0,0.0,15,,,identifier linking observations to an exported E-P/MS2 trace
+5s_340kb_Ce_Cp_noE_None.csv,Yang_340kb_no_enhancer_5s,time (s),float64,numeric,seconds,6251,0.5755985267034991,724,0.0,3615.0,absolute elapsed acquisition time in seconds
+5s_340kb_Ce_Cp_noE_None.csv,Yang_340kb_no_enhancer_5s,frame,float64,numeric,frame index,6251,0.5755985267034991,724,0.0,723.0,absolute acquisition frame index
+5s_340kb_Ce_Cp_noE_None.csv,Yang_340kb_no_enhancer_5s,3D_distance (nm),float64,numeric,nanometres,6375,0.5870165745856354,4484,9.97309684753418,791.6348876953125,Euclidean separation of enhancer and promoter fluorescent labels
+5s_340kb_Ce_Cp_noE_None.csv,Yang_340kb_no_enhancer_5s,enh_x (nm),float64,numeric,nanometres,6375,0.5870165745856354,4305,9467.0498046875,28460.599609375,enhancer-label x coordinate
+5s_340kb_Ce_Cp_noE_None.csv,Yang_340kb_no_enhancer_5s,enh_y (nm),float64,numeric,nanometres,6375,0.5870165745856354,4401,14695.169921875,292329.71875,enhancer-label y coordinate
+5s_340kb_Ce_Cp_noE_None.csv,Yang_340kb_no_enhancer_5s,enh_z (nm),float64,numeric,nanometres,6375,0.5870165745856354,3855,3391.260009765625,6745.2548828125,enhancer-label z coordinate
+5s_340kb_Ce_Cp_noE_None.csv,Yang_340kb_no_enhancer_5s,pro_x (nm),float64,numeric,nanometres,6335,0.5833333333333334,4520,9550.7578125,28424.671875,promoter-label x coordinate
+5s_340kb_Ce_Cp_noE_None.csv,Yang_340kb_no_enhancer_5s,pro_y (nm),float64,numeric,nanometres,6335,0.5833333333333334,4518,14739.984375,292376.40625,promoter-label y coordinate
+5s_340kb_Ce_Cp_noE_None.csv,Yang_340kb_no_enhancer_5s,pro_z (nm),float64,numeric,nanometres,6335,0.5833333333333334,4519,3407.4970703125,6703.23779296875,promoter-label z coordinate
+5s_340kb_Ce_Cp_noE_None.csv,Yang_340kb_no_enhancer_5s,intensity (au),float64,numeric,arbitrary units,6340,0.583793738489871,3141,-20.65999984741211,21.56399917602539,raw nascent MS2 reporter intensity
+5s_340kb_Ce_Cp_noE_None.csv,Yang_340kb_no_enhancer_5s,corrected_intensity (au),float64,numeric,arbitrary units,6340,0.583793738489871,3141,-20.65999984741211,21.56399917602539,MS2 intensity after background subtraction and decay/photobleaching correction
+5s_340kb_Ce_Cp_noE_None.csv,Yang_340kb_no_enhancer_5s,_distance_nm,float64,numeric,"nanometres (derived, analysis-only)",6375,0.5870165745856354,4484,9.97309684753418,791.6348876953125,Euclidean or source-reported distance copied into a common nm analysis column; not present in the original CSV schema
+5s_170kb_None.csv,Yang_170kb_control_5s,identifier,str,text/categorical,source trace path,0,0.0,153,,,identifier linking observations to an exported E-P/MS2 trace
+5s_170kb_None.csv,Yang_170kb_control_5s,time (s),float64,numeric,seconds,37361,0.33681316204642775,725,0.0,3620.0,absolute elapsed acquisition time in seconds
+5s_170kb_None.csv,Yang_170kb_control_5s,frame,float64,numeric,frame index,37361,0.33681316204642775,725,0.0,724.0,absolute acquisition frame index
+5s_170kb_None.csv,Yang_170kb_control_5s,3D_distance (nm),float64,numeric,nanometres,39081,0.3523191345503719,71726,2.2349281311035156,971.0103759765625,Euclidean separation of enhancer and promoter fluorescent labels
+5s_170kb_None.csv,Yang_170kb_control_5s,enh_x (nm),float64,numeric,nanometres,39081,0.3523191345503719,54456,7120.22509765625,29725.580078125,enhancer-label x coordinate
+5s_170kb_None.csv,Yang_170kb_control_5s,enh_y (nm),float64,numeric,nanometres,39081,0.3523191345503719,69051,39.150001525878906,291963.0,enhancer-label y coordinate
+5s_170kb_None.csv,Yang_170kb_control_5s,enh_z (nm),float64,numeric,nanometres,39081,0.3523191345503719,23653,1694.469970703125,8826.294921875,enhancer-label z coordinate
+5s_170kb_None.csv,Yang_170kb_control_5s,pro_x (nm),float64,numeric,nanometres,37794,0.3407167004732928,72897,7262.8232421875,29527.626953125,promoter-label x coordinate
+5s_170kb_None.csv,Yang_170kb_control_5s,pro_y (nm),float64,numeric,nanometres,37794,0.3407167004732928,72887,10.961000442504883,291952.96875,promoter-label y coordinate
+5s_170kb_None.csv,Yang_170kb_control_5s,pro_z (nm),float64,numeric,nanometres,37794,0.3407167004732928,72237,1630.2239990234375,8873.8701171875,promoter-label z coordinate
+5s_170kb_None.csv,Yang_170kb_control_5s,intensity (au),float64,numeric,arbitrary units,37897,0.3416452558034708,17828,-10.324000358581543,81.302001953125,raw nascent MS2 reporter intensity
+5s_170kb_None.csv,Yang_170kb_control_5s,corrected_intensity (au),float64,numeric,arbitrary units,37897,0.3416452558034708,26187,-13.363626480102539,90.43816375732422,MS2 intensity after background subtraction and decay/photobleaching correction
+5s_170kb_None.csv,Yang_170kb_control_5s,_distance_nm,float64,numeric,"nanometres (derived, analysis-only)",39081,0.3523191345503719,71726,2.2349281311035156,971.0103759765625,Euclidean or source-reported distance copied into a common nm analysis column; not present in the original CSV schema
+0p5s_170kb_None.csv,Yang_170kb_control_0p5s,identifier,str,text/categorical,source trace path,0,0.0,48,,,identifier linking observations to an exported E-P/MS2 trace
+0p5s_170kb_None.csv,Yang_170kb_control_0p5s,time (s),float64,numeric,seconds,16498,0.449880017452007,764,0.0,381.5,absolute elapsed acquisition time in seconds
+0p5s_170kb_None.csv,Yang_170kb_control_0p5s,frame,float64,numeric,frame index,16498,0.449880017452007,764,0.0,763.0,absolute acquisition frame index
+0p5s_170kb_None.csv,Yang_170kb_control_0p5s,3D_distance (nm),float64,numeric,nanometres,21309,0.5810700261780105,15361,5.716219425201416,1051.828369140625,Euclidean separation of enhancer and promoter fluorescent labels
+0p5s_170kb_None.csv,Yang_170kb_control_0p5s,enh_x (nm),float64,numeric,nanometres,21309,0.5810700261780105,12283,6977.97998046875,14660.66015625,enhancer-label x coordinate
+0p5s_170kb_None.csv,Yang_170kb_control_0p5s,enh_y (nm),float64,numeric,nanometres,21309,0.5810700261780105,14592,10333.134765625,250450.53125,enhancer-label y coordinate
+0p5s_170kb_None.csv,Yang_170kb_control_0p5s,enh_z (nm),float64,numeric,nanometres,21309,0.5810700261780105,10272,3188.840087890625,6811.52001953125,enhancer-label z coordinate
+0p5s_170kb_None.csv,Yang_170kb_control_0p5s,pro_x (nm),float64,numeric,nanometres,16738,0.45642452006980805,19873,7065.66796875,14901.5888671875,promoter-label x coordinate
+0p5s_170kb_None.csv,Yang_170kb_control_0p5s,pro_y (nm),float64,numeric,nanometres,16738,0.45642452006980805,19820,10119.30859375,250492.953125,promoter-label y coordinate
+0p5s_170kb_None.csv,Yang_170kb_control_0p5s,pro_z (nm),float64,numeric,nanometres,16738,0.45642452006980805,19842,3236.201904296875,6853.60693359375,promoter-label z coordinate
+0p5s_170kb_None.csv,Yang_170kb_control_0p5s,intensity (au),float64,numeric,arbitrary units,16739,0.4564517888307155,9947,-21.200000762939453,50.375,raw nascent MS2 reporter intensity
+0p5s_170kb_None.csv,Yang_170kb_control_0p5s,corrected_intensity (au),float64,numeric,arbitrary units,16739,0.4564517888307155,9947,-21.200000762939453,50.375,MS2 intensity after background subtraction and decay/photobleaching correction
+0p5s_170kb_None.csv,Yang_170kb_control_0p5s,_distance_nm,float64,numeric,"nanometres (derived, analysis-only)",21309,0.5810700261780105,15361,5.716219425201416,1051.828369140625,Euclidean or source-reported distance copied into a common nm analysis column; not present in the original CSV schema
+Adjacent_HighFreq_QC.csv,Sabate_Adjacent_highfreq_9s,Track_pair,str,text/categorical,identifier,0,0.0,140,,,source track-pair identifier
+Adjacent_HighFreq_QC.csv,Sabate_Adjacent_highfreq_9s,Track_1_id,int64,numeric,identifier,0,0.0,36,0.0,35.0,trajectory identifier for spot 1
+Adjacent_HighFreq_QC.csv,Sabate_Adjacent_highfreq_9s,Track_1_id.1,int64,numeric,identifier,0,0.0,49,0.0,250.0,trajectory identifier for spot 2; pandas-renamed duplicate source header
+Adjacent_HighFreq_QC.csv,Sabate_Adjacent_highfreq_9s,Frame,int64,numeric,frame index,0,0.0,241,0.0,240.0,frame of the paired fluorescent-spot observation
+Adjacent_HighFreq_QC.csv,Sabate_Adjacent_highfreq_9s,Spot_1_X,float64,numeric,micrometres (µm),0,0.0,14366,1.822660502200521,122.5723476426014,coordinate or localization-precision field for Spot_1_X
+Adjacent_HighFreq_QC.csv,Sabate_Adjacent_highfreq_9s,Spot_1_Y,float64,numeric,micrometres (µm),0,0.0,14366,1.97799668172028,122.92318841631403,coordinate or localization-precision field for Spot_1_Y
+Adjacent_HighFreq_QC.csv,Sabate_Adjacent_highfreq_9s,Spot_1_Z,float64,numeric,micrometres (µm),0,0.0,14366,0.3950211725288881,7.622265529517523,coordinate or localization-precision field for Spot_1_Z
+Adjacent_HighFreq_QC.csv,Sabate_Adjacent_highfreq_9s,Spot_2_X,float64,numeric,micrometres (µm),0,0.0,14366,1.9523349669549168,122.71872305074422,coordinate or localization-precision field for Spot_2_X
+Adjacent_HighFreq_QC.csv,Sabate_Adjacent_highfreq_9s,Spot_2_Y,float64,numeric,micrometres (µm),0,0.0,14366,2.011123515069638,122.96020884115126,coordinate or localization-precision field for Spot_2_Y
+Adjacent_HighFreq_QC.csv,Sabate_Adjacent_highfreq_9s,Spot_2_Z,float64,numeric,micrometres (µm),0,0.0,14366,0.3239935106066654,7.794619424143361,coordinate or localization-precision field for Spot_2_Z
+Adjacent_HighFreq_QC.csv,Sabate_Adjacent_highfreq_9s,Distance,float64,numeric,micrometres (µm),0,0.0,14366,0.0027090611786353,1.6192217066389163,3D separation between fluorescent TAD-anchor spots
+Adjacent_HighFreq_QC.csv,Sabate_Adjacent_highfreq_9s,Precision_1_X,float64,numeric,micrometres (µm),0,0.0,14366,0.0081580753490111,0.0370506210304273,coordinate or localization-precision field for Precision_1_X
+Adjacent_HighFreq_QC.csv,Sabate_Adjacent_highfreq_9s,Precision_1_Y,float64,numeric,micrometres (µm),0,0.0,14366,0.008297241331338,0.0376762344054053,coordinate or localization-precision field for Precision_1_Y
+Adjacent_HighFreq_QC.csv,Sabate_Adjacent_highfreq_9s,Precision_1_Z,float64,numeric,micrometres (µm),0,0.0,14366,0.0180850638270093,0.0821613506782321,coordinate or localization-precision field for Precision_1_Z
+Adjacent_HighFreq_QC.csv,Sabate_Adjacent_highfreq_9s,Precision_2_X,float64,numeric,micrometres (µm),0,0.0,14366,0.0101195915541016,0.0971067614417925,coordinate or localization-precision field for Precision_2_X
+Adjacent_HighFreq_QC.csv,Sabate_Adjacent_highfreq_9s,Precision_2_Y,float64,numeric,micrometres (µm),0,0.0,14366,0.0114118663270409,0.1133919771194487,coordinate or localization-precision field for Precision_2_Y
+Adjacent_HighFreq_QC.csv,Sabate_Adjacent_highfreq_9s,Precision_2_Z,float64,numeric,micrometres (µm),0,0.0,14366,0.023003453262527,0.2082706223899612,coordinate or localization-precision field for Precision_2_Z
+Adjacent_HighFreq_QC.csv,Sabate_Adjacent_highfreq_9s,precision_Distance,float64,numeric,micrometres (µm),0,0.0,14366,0.0451608669686338,0.2498196484447712,localization precision of the distance; source-provided
+Adjacent_HighFreq_QC.csv,Sabate_Adjacent_highfreq_9s,Score,float64,numeric,source-defined weight,0,0.0,14366,3.850523233595027e-09,0.9951948260472794,weight associated with precision_Distance for source analyses
+Adjacent_HighFreq_QC.csv,Sabate_Adjacent_highfreq_9s,_distance_nm,float64,numeric,"nanometres (derived, analysis-only)",0,0.0,14366,2.7090611786353,1619.2217066389162,Euclidean or source-reported distance copied into a common nm analysis column; not present in the original CSV schema
+Adjacent_QC.csv,Sabate_Adjacent_standard_30s,Track_pair,str,text/categorical,identifier,0,0.0,150,,,source track-pair identifier
+Adjacent_QC.csv,Sabate_Adjacent_standard_30s,Track_1_id,int64,numeric,identifier,0,0.0,22,0.0,23.0,trajectory identifier for spot 1
+Adjacent_QC.csv,Sabate_Adjacent_standard_30s,Track_1_id.1,int64,numeric,identifier,0,0.0,44,0.0,321.0,trajectory identifier for spot 2; pandas-renamed duplicate source header
+Adjacent_QC.csv,Sabate_Adjacent_standard_30s,Frame,int64,numeric,frame index,0,0.0,241,0.0,240.0,frame of the paired fluorescent-spot observation
+Adjacent_QC.csv,Sabate_Adjacent_standard_30s,Spot_1_X,float64,numeric,micrometres (µm),0,0.0,12269,0.2811220109254331,122.43725043421556,coordinate or localization-precision field for Spot_1_X
+Adjacent_QC.csv,Sabate_Adjacent_standard_30s,Spot_1_Y,float64,numeric,micrometres (µm),0,0.0,12269,3.3725341077787503,120.75916131514283,coordinate or localization-precision field for Spot_1_Y
+Adjacent_QC.csv,Sabate_Adjacent_standard_30s,Spot_1_Z,float64,numeric,micrometres (µm),0,0.0,12269,0.2883680713511976,7.857358419772946,coordinate or localization-precision field for Spot_1_Z
+Adjacent_QC.csv,Sabate_Adjacent_standard_30s,Spot_2_X,float64,numeric,micrometres (µm),0,0.0,12269,0.3331259505924575,122.46589775904366,coordinate or localization-precision field for Spot_2_X
+Adjacent_QC.csv,Sabate_Adjacent_standard_30s,Spot_2_Y,float64,numeric,micrometres (µm),0,0.0,12269,3.354054770464445,120.71861475512736,coordinate or localization-precision field for Spot_2_Y
+Adjacent_QC.csv,Sabate_Adjacent_standard_30s,Spot_2_Z,float64,numeric,micrometres (µm),0,0.0,12269,0.3642083137863401,7.748858442285228,coordinate or localization-precision field for Spot_2_Z
+Adjacent_QC.csv,Sabate_Adjacent_standard_30s,Distance,float64,numeric,micrometres (µm),0,0.0,12269,0.0070403218338577,1.6822290466192376,3D separation between fluorescent TAD-anchor spots
+Adjacent_QC.csv,Sabate_Adjacent_standard_30s,Precision_1_X,float64,numeric,micrometres (µm),0,0.0,12269,0.006314010259406,0.0774073384976814,coordinate or localization-precision field for Precision_1_X
+Adjacent_QC.csv,Sabate_Adjacent_standard_30s,Precision_1_Y,float64,numeric,micrometres (µm),0,0.0,12269,0.0064579947016142,0.0790325251939691,coordinate or localization-precision field for Precision_1_Y
+Adjacent_QC.csv,Sabate_Adjacent_standard_30s,Precision_1_Z,float64,numeric,micrometres (µm),0,0.0,12269,0.0132399256370827,0.1618896568432943,coordinate or localization-precision field for Precision_1_Z
+Adjacent_QC.csv,Sabate_Adjacent_standard_30s,Precision_2_X,float64,numeric,micrometres (µm),0,0.0,12269,0.0105286802240013,0.1069027328742809,coordinate or localization-precision field for Precision_2_X
+Adjacent_QC.csv,Sabate_Adjacent_standard_30s,Precision_2_Y,float64,numeric,micrometres (µm),0,0.0,12269,0.0120640888467068,0.123876830115258,coordinate or localization-precision field for Precision_2_Y
+Adjacent_QC.csv,Sabate_Adjacent_standard_30s,Precision_2_Z,float64,numeric,micrometres (µm),0,0.0,12269,0.0220544997002298,0.2005187077178238,coordinate or localization-precision field for Precision_2_Z
+Adjacent_QC.csv,Sabate_Adjacent_standard_30s,precision_Distance,float64,numeric,micrometres (µm),0,0.0,12269,0.0380977813066873,0.2499651386265425,localization precision of the distance; source-provided
+Adjacent_QC.csv,Sabate_Adjacent_standard_30s,Score,float64,numeric,source-defined weight,0,0.0,12269,0.0002687082022944,0.9956618738789084,weight associated with precision_Distance for source analyses
+Adjacent_QC.csv,Sabate_Adjacent_standard_30s,_distance_nm,float64,numeric,"nanometres (derived, analysis-only)",0,0.0,12269,7.040321833857701,1682.2290466192376,Euclidean or source-reported distance copied into a common nm analysis column; not present in the original CSV schema

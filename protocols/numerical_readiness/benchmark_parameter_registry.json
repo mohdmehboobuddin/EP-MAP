@@ -1,0 +1,414 @@
+{
+  "protocol_version": "1.0 frozen before 5.3C analysis",
+  "master_seed": 41769,
+  "regime_A": {
+    "label": "well-separated hypothetical mechanisms; not empirically calibrated",
+    "parameters_by_model": {
+      "M0": {
+        "k0_per_s": 0.002,
+        "koff_per_s": 0.01,
+        "lambda_init_per_s": 0.04,
+        "sigma_locus_lognormal": 0.2
+      },
+      "M1": {
+        "k0_per_s": 0.002,
+        "koff_per_s": 0.01,
+        "lambda_init_per_s": 0.04,
+        "sigma_locus_lognormal": 0.2,
+        "kc_per_s": 0.015,
+        "rc_um": 0.32,
+        "w_um": 0.07
+      },
+      "M2a": {
+        "k0_per_s": 0.002,
+        "koff_per_s": 0.01,
+        "lambda_init_per_s": 0.04,
+        "sigma_locus_lognormal": 0.2,
+        "kh_per_s": 0.012,
+        "q_on_per_s": 0.004,
+        "q_off_per_s": 0.012
+      },
+      "M2b": {
+        "k0_per_s": 0.002,
+        "koff_per_s": 0.01,
+        "lambda_init_per_s": 0.04,
+        "sigma_locus_lognormal": 0.2,
+        "kh_per_s": 0.012,
+        "q_on_per_s": 0.004,
+        "q_off_per_s": 0.012,
+        "q_contact_per_s": 0.015,
+        "rc_um": 0.32,
+        "w_um": 0.07
+      },
+      "M3": {
+        "k0_per_s": 0.002,
+        "koff_per_s": 0.01,
+        "lambda_init_per_s": 0.04,
+        "sigma_locus_lognormal": 0.2,
+        "km_per_s": 0.012,
+        "kp_per_s": 0.006,
+        "taup_s": 300.0,
+        "rc_um": 0.32,
+        "w_um": 0.07
+      }
+    },
+    "shared_nuisance": {
+      "spatial_model": "two_timescale OU",
+      "weight_fast": 0.16,
+      "tau_fast_s": 2.0,
+      "tau_slow_s": 159.1104380606652,
+      "spatial_mean_and_covariance_source": "Phase 5.3B training estimates",
+      "reporter_kernel": "causal exponential phenomenological",
+      "reporter_tau_s": 60.0,
+      "signal_call_threshold": 0.5,
+      "added_observation_noise_covariance": "zero for primary synthetic comparison",
+      "additional_missingness": 0.0,
+      "sampling_interval_s": 30.0,
+      "burnin_s": 600.0,
+      "observation_window_s": 1800.0
+    },
+    "selection_method": "fixed by equations and nonzero coupling design; not chosen using a classifier"
+  },
+  "regime_B": {
+    "label": "empirically motivated hypothetical comparisons; NOT empirically calibrated",
+    "model_calibration_corrections_diagnostics": {
+      "M0": {
+        "parameters": {
+          "k0": 0.00017625166413383705,
+          "koff": 0.0005641136292849648,
+          "lambda_init": 0.057005337786016956,
+          "sigma_locus": 0.5
+        },
+        "status": "Phase 5.3B selected diagnostic only; not accepted as an empirical ensemble",
+        "accepted_ensemble_member": false,
+        "mean_independent_evaluation_loss": 1.680647440579478,
+        "gate_pass_counts": {
+          "active_locus_fraction": 3,
+          "frame_positive_constraint": 2,
+          "distance_quantiles": 3,
+          "distance_mean": 3,
+          "between_locus_variation": 0,
+          "acf": 0,
+          "msd": 0,
+          "burst_duration": 0,
+          "interburst": 2,
+          "accepted": 0
+        },
+        "source_provenance": {
+          "selection_source": "results/model_calibration_corrections/selected_parameter_vectors.csv",
+          "raw_source_sha256": "9232c13c6f323444a72efc4c3c810148cbd2d21d1a9b1bb5179c620a4fb9d85b"
+        }
+      },
+      "M1": {
+        "parameters": {
+          "k0": 0.000204413235088862,
+          "koff": 0.00890960022973887,
+          "lambda_init": 0.003964076702139703,
+          "sigma_locus": 0.0,
+          "kc": 0.0004911990253635327,
+          "rc": 0.2088587970007211,
+          "w": 0.0952825864031911
+        },
+        "status": "Phase 5.3B selected diagnostic only; not accepted as an empirical ensemble",
+        "accepted_ensemble_member": false,
+        "mean_independent_evaluation_loss": 2.639103404255789,
+        "gate_pass_counts": {
+          "active_locus_fraction": 3,
+          "frame_positive_constraint": 0,
+          "distance_quantiles": 3,
+          "distance_mean": 3,
+          "between_locus_variation": 1,
+          "acf": 0,
+          "msd": 0,
+          "burst_duration": 0,
+          "interburst": 0,
+          "accepted": 0
+        },
+        "source_provenance": {
+          "selection_source": "results/model_calibration_corrections/selected_parameter_vectors.csv",
+          "raw_source_sha256": "9232c13c6f323444a72efc4c3c810148cbd2d21d1a9b1bb5179c620a4fb9d85b"
+        }
+      },
+      "M2a": {
+        "parameters": {
+          "k0": 0.00017254827304083808,
+          "koff": 0.0035981519741148395,
+          "lambda_init": 0.03349502453455832,
+          "sigma_locus": 0.25,
+          "kh": 0.0001467607779615821,
+          "q_on": 0.0027807241046734505,
+          "q_off": 0.03572480721046873
+        },
+        "status": "Phase 5.3B selected diagnostic only; not accepted as an empirical ensemble",
+        "accepted_ensemble_member": false,
+        "mean_independent_evaluation_loss": 2.3261264402022555,
+        "gate_pass_counts": {
+          "active_locus_fraction": 0,
+          "frame_positive_constraint": 0,
+          "distance_quantiles": 3,
+          "distance_mean": 3,
+          "between_locus_variation": 0,
+          "acf": 0,
+          "msd": 0,
+          "burst_duration": 0,
+          "interburst": 1,
+          "accepted": 0
+        },
+        "source_provenance": {
+          "selection_source": "results/model_calibration_corrections/selected_parameter_vectors.csv",
+          "raw_source_sha256": "9232c13c6f323444a72efc4c3c810148cbd2d21d1a9b1bb5179c620a4fb9d85b"
+        }
+      },
+      "M2b": {
+        "parameters": {
+          "k0": 5.472054989355831e-05,
+          "koff": 0.041910909412157436,
+          "lambda_init": 0.156167393459747,
+          "sigma_locus": 0.0,
+          "kh": 0.002422199514233196,
+          "q_on": 0.00039620850062937584,
+          "q_off": 0.0004997266904521153,
+          "q_contact": 0.000323469023847326,
+          "rc": 0.4161626114932624,
+          "w": 0.15011055755296523
+        },
+        "status": "Phase 5.3B selected diagnostic only; not accepted as an empirical ensemble",
+        "accepted_ensemble_member": false,
+        "mean_independent_evaluation_loss": 3.5924063108163096,
+        "gate_pass_counts": {
+          "active_locus_fraction": 0,
+          "frame_positive_constraint": 1,
+          "distance_quantiles": 3,
+          "distance_mean": 3,
+          "between_locus_variation": 0,
+          "acf": 0,
+          "msd": 0,
+          "burst_duration": 0,
+          "interburst": 0,
+          "accepted": 0
+        },
+        "source_provenance": {
+          "selection_source": "results/model_calibration_corrections/selected_parameter_vectors.csv",
+          "raw_source_sha256": "9232c13c6f323444a72efc4c3c810148cbd2d21d1a9b1bb5179c620a4fb9d85b"
+        }
+      },
+      "M3": {
+        "parameters": {
+          "k0": 0.005813469265547783,
+          "koff": 0.04683755596800766,
+          "lambda_init": 0.015618873868796422,
+          "sigma_locus": 0.25,
+          "km": 0.011001482071013249,
+          "kp": 8.616153162714022e-06,
+          "taup": 51.931786044838276,
+          "rc": 0.5043018521834165,
+          "w": 0.1286928244261071
+        },
+        "status": "Phase 5.3B selected diagnostic only; not accepted as an empirical ensemble",
+        "accepted_ensemble_member": false,
+        "mean_independent_evaluation_loss": 5.329345221441708,
+        "gate_pass_counts": {
+          "active_locus_fraction": 0,
+          "frame_positive_constraint": 1,
+          "distance_quantiles": 3,
+          "distance_mean": 3,
+          "between_locus_variation": 1,
+          "acf": 0,
+          "msd": 0,
+          "burst_duration": 0,
+          "interburst": 0,
+          "accepted": 0
+        },
+        "source_provenance": {
+          "selection_source": "results/model_calibration_corrections/selected_parameter_vectors.csv",
+          "raw_source_sha256": "9232c13c6f323444a72efc4c3c810148cbd2d21d1a9b1bb5179c620a4fb9d85b"
+        }
+      }
+    },
+    "original_adequacy_gates_preserved": true
+  },
+  "regime_C": {
+    "label": "structural overlap and near-degeneracy",
+    "common_base_parameters": {
+      "k0_per_s": 0.002,
+      "koff_per_s": 0.01,
+      "lambda_init_per_s": 0.04,
+      "sigma_locus_lognormal": 0.2
+    },
+    "exact_limits": {
+      "M1": "kc=0 matches M0 under same base params, spatial path and event streams",
+      "M2a": "kh=0 makes promoter activation equal M0; hub can remain latent but is observationally irrelevant to promoter",
+      "M2b": "q_contact=0 reduces hub entry hazard to q_on and matches M2a with same q_on/q_off/hub stream",
+      "M3_kp_zero": "kp=0 keeps P=0 and matches M0",
+      "M3_km_zero": "km=0 removes P from activation; M0 promoter dynamics match though unobserved P may still evolve"
+    },
+    "coupling_weakening_ladders": {
+      "M1_kc_per_s": [
+        0,
+        0.0001,
+        0.001,
+        0.005,
+        0.015
+      ],
+      "M2a_kh_per_s": [
+        0,
+        0.0001,
+        0.001,
+        0.004,
+        0.012
+      ],
+      "M2b_q_contact_per_s": [
+        0,
+        0.0001,
+        0.001,
+        0.005,
+        0.015
+      ],
+      "M3_kp_per_s": [
+        0,
+        0.0001,
+        0.001,
+        0.003,
+        0.006
+      ]
+    },
+    "short_memory_asymptotic_mapping": {
+      "taup_s": [
+        0.25,
+        0.5,
+        1,
+        2,
+        5
+      ],
+      "kp_per_s": 0.02,
+      "km_per_s": 0.012,
+      "kc_M1_equals_km_kp_tau_per_s": [
+        6e-05,
+        0.00012,
+        0.00024,
+        0.00048,
+        0.0012
+      ],
+      "assumption": "kp*taup*C << 1 and priming relaxation is fast relative to changes in C; not an exact finite-memory equivalence"
+    },
+    "shared_nuisance": "same as Regime A"
+  },
+  "spatial_sensitivity": {
+    "single_timescale": {
+      "tau_s": 132.1629644083341,
+      "status": "Phase 5.3B training fit; nuisance scenario, not validated biological time"
+    },
+    "two_timescale_fast_tau_s": [
+      0.25,
+      0.5,
+      1,
+      2,
+      5,
+      10
+    ],
+    "two_timescale_weight_fast": 0.16,
+    "two_timescale_tau_slow_s": 159.1104380606652,
+    "slow_plus_noise": {
+      "tau_s": 159.1104380606652,
+      "noise_fraction_of_coordinate_covariance": [
+        0.1,
+        0.25
+      ],
+      "status": "hypothetical noise fractions; not measured localization precision"
+    }
+  },
+  "provenance_categories": {
+    "empirically_derived": "focal-cohort mean/covariance, locus/batch summaries, sampling cadence, training missingness mask",
+    "literature_supported_form_only": "OU tractable baseline; CTMC switching; causal reporter response form",
+    "hypothetical": "all mechanism hazards/couplings, regimes A/C, fast spatial times, observation-noise fractions, reporter persistence and call threshold"
+  },
+  "synthetic_benchmark_preliminary_authorization": "not authorized in this phase; registry preparation only",
+  "empirical_spatial_reference": {
+    "mean_um": [
+      -0.02032262194773702,
+      -0.030824367975663392,
+      -0.04991830768330733
+    ],
+    "batch_offsets_um": [
+      [
+        -0.016243112226287302,
+        0.004177999112479187,
+        -0.017638476965433546
+      ],
+      [
+        -0.0032832454156329106,
+        -0.03599639353467911,
+        -0.008627882416055277
+      ],
+      [
+        0.008062214906128344,
+        0.018040004157021457,
+        0.05990682620584746
+      ],
+      [
+        -0.011320893354789408,
+        -0.00974405458397334,
+        -0.02386706910819647
+      ],
+      [
+        0.022785036090581266,
+        0.02352244484915182,
+        -0.009773397716162126
+      ]
+    ],
+    "locus_mean_cov_um2": [
+      [
+        0.015312762306731486,
+        -0.000730306332017985,
+        0.002316422611832429
+      ],
+      [
+        -0.0007303063320179842,
+        0.01480053442232704,
+        0.00027359114104401154
+      ],
+      [
+        0.002316422611832429,
+        0.0002735911410440118,
+        0.029508246563676187
+      ]
+    ],
+    "within_cov_um2": [
+      [
+        0.011864469681754237,
+        0.0005077447827911925,
+        -0.00017365479354995229
+      ],
+      [
+        0.0005077447827911925,
+        0.011458813047286812,
+        0.00021276711085007276
+      ],
+      [
+        -0.00017365479354995229,
+        0.00021276711085007276,
+        0.02280316515051051
+      ]
+    ],
+    "observation_noise_cov_um2": [
+      [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "selected_spatial_model": "two_timescale_ou",
+    "status": "Phase 5.3B estimates copied as reference nuisance values, not independent truth",
+    "source_summary_sha256": "e369e2c0e52930dd5d990906505b8429ceea24612561c1e9527da44e38878054"
+  }
+}

@@ -1,0 +1,111 @@
+file,column_name,sample_type_inference,nonempty_rows,missing_rows,scientific_definition,units
+Adjacent_HighFreq_QC.csv,Track_pair,text_or_mixed_in_sample,14366,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_HighFreq_QC.csv,Track_1_id,integer_like_in_sample,14366,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_HighFreq_QC.csv,Track_1_id.1,integer_like_in_sample,14366,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_HighFreq_QC.csv,Frame,integer_like_in_sample,14366,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_HighFreq_QC.csv,Spot_1_X,numeric_like_in_sample,14366,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_HighFreq_QC.csv,Spot_1_Y,numeric_like_in_sample,14366,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_HighFreq_QC.csv,Spot_1_Z,numeric_like_in_sample,14366,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_HighFreq_QC.csv,Spot_2_X,numeric_like_in_sample,14366,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_HighFreq_QC.csv,Spot_2_Y,numeric_like_in_sample,14366,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_HighFreq_QC.csv,Spot_2_Z,numeric_like_in_sample,14366,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_HighFreq_QC.csv,Distance,numeric_like_in_sample,14366,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_HighFreq_QC.csv,Precision_1_X,numeric_like_in_sample,14366,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_HighFreq_QC.csv,Precision_1_Y,numeric_like_in_sample,14366,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_HighFreq_QC.csv,Precision_1_Z,numeric_like_in_sample,14366,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_HighFreq_QC.csv,Precision_2_X,numeric_like_in_sample,14366,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_HighFreq_QC.csv,Precision_2_Y,numeric_like_in_sample,14366,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_HighFreq_QC.csv,Precision_2_Z,numeric_like_in_sample,14366,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_HighFreq_QC.csv,precision_Distance,numeric_like_in_sample,14366,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_HighFreq_QC.csv,Score,numeric_like_in_sample,14366,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_QC.csv,Track_pair,text_or_mixed_in_sample,12269,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_QC.csv,Track_1_id,integer_like_in_sample,12269,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_QC.csv,Track_1_id.1,integer_like_in_sample,12269,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_QC.csv,Frame,integer_like_in_sample,12269,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_QC.csv,Spot_1_X,numeric_like_in_sample,12269,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_QC.csv,Spot_1_Y,numeric_like_in_sample,12269,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_QC.csv,Spot_1_Z,numeric_like_in_sample,12269,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_QC.csv,Spot_2_X,numeric_like_in_sample,12269,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_QC.csv,Spot_2_Y,numeric_like_in_sample,12269,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_QC.csv,Spot_2_Z,numeric_like_in_sample,12269,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_QC.csv,Distance,numeric_like_in_sample,12269,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_QC.csv,Precision_1_X,numeric_like_in_sample,12269,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_QC.csv,Precision_1_Y,numeric_like_in_sample,12269,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_QC.csv,Precision_1_Z,numeric_like_in_sample,12269,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_QC.csv,Precision_2_X,numeric_like_in_sample,12269,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_QC.csv,Precision_2_Y,numeric_like_in_sample,12269,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_QC.csv,Precision_2_Z,numeric_like_in_sample,12269,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_QC.csv,precision_Distance,numeric_like_in_sample,12269,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+Adjacent_QC.csv,Score,numeric_like_in_sample,12269,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+tracks.csv,unique_id,integer_like_in_sample,1012941,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+tracks.csv,clone,text_or_mixed_in_sample,1012941,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+tracks.csv,frame,integer_like_in_sample,1012941,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+tracks.csv,x,numeric_like_in_sample,1012941,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+tracks.csv,y,numeric_like_in_sample,1012941,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+tracks.csv,mean_spot,numeric_like_in_sample,1012941,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+tracks.csv,mean_spot_bleach,numeric_like_in_sample,1012941,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+tracks.csv,corrected_intensity,numeric_like_in_sample,1012941,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+tracks.csv,mean_localbackground,numeric_like_in_sample,1012941,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+tracks.csv,mean_localbackground_bleach,numeric_like_in_sample,1012941,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+tracks.csv,mean_completecell,numeric_like_in_sample,1012941,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+tracks.csv,spotdetected,text_or_mixed_in_sample,1012941,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+0p5s_170kb_None.csv,identifier,text_or_mixed_in_sample,36672,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+0p5s_170kb_None.csv,time (s),numeric_like_in_sample,20174,16498,pending source-documentation reconciliation,not assigned until verified from source documentation
+0p5s_170kb_None.csv,frame,numeric_like_in_sample,20174,16498,pending source-documentation reconciliation,not assigned until verified from source documentation
+0p5s_170kb_None.csv,3D_distance (nm),numeric_like_in_sample,15363,21309,pending source-documentation reconciliation,not assigned until verified from source documentation
+0p5s_170kb_None.csv,enh_x (nm),numeric_like_in_sample,15363,21309,pending source-documentation reconciliation,not assigned until verified from source documentation
+0p5s_170kb_None.csv,enh_y (nm),numeric_like_in_sample,15363,21309,pending source-documentation reconciliation,not assigned until verified from source documentation
+0p5s_170kb_None.csv,enh_z (nm),numeric_like_in_sample,15363,21309,pending source-documentation reconciliation,not assigned until verified from source documentation
+0p5s_170kb_None.csv,pro_x (nm),numeric_like_in_sample,19934,16738,pending source-documentation reconciliation,not assigned until verified from source documentation
+0p5s_170kb_None.csv,pro_y (nm),numeric_like_in_sample,19934,16738,pending source-documentation reconciliation,not assigned until verified from source documentation
+0p5s_170kb_None.csv,pro_z (nm),numeric_like_in_sample,19934,16738,pending source-documentation reconciliation,not assigned until verified from source documentation
+0p5s_170kb_None.csv,intensity (au),numeric_like_in_sample,19933,16739,pending source-documentation reconciliation,not assigned until verified from source documentation
+0p5s_170kb_None.csv,corrected_intensity (au),numeric_like_in_sample,19933,16739,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_170kb_None.csv,identifier,text_or_mixed_in_sample,110925,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_170kb_None.csv,time (s),numeric_like_in_sample,73564,37361,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_170kb_None.csv,frame,numeric_like_in_sample,73564,37361,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_170kb_None.csv,3D_distance (nm),numeric_like_in_sample,71844,39081,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_170kb_None.csv,enh_x (nm),numeric_like_in_sample,71844,39081,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_170kb_None.csv,enh_y (nm),numeric_like_in_sample,71844,39081,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_170kb_None.csv,enh_z (nm),numeric_like_in_sample,71844,39081,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_170kb_None.csv,pro_x (nm),numeric_like_in_sample,73131,37794,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_170kb_None.csv,pro_y (nm),numeric_like_in_sample,73131,37794,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_170kb_None.csv,pro_z (nm),numeric_like_in_sample,73131,37794,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_170kb_None.csv,intensity (au),numeric_like_in_sample,73028,37897,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_170kb_None.csv,corrected_intensity (au),numeric_like_in_sample,73028,37897,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_IAA.csv,identifier,text_or_mixed_in_sample,53576,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_IAA.csv,time (s),numeric_like_in_sample,28248,25328,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_IAA.csv,frame,numeric_like_in_sample,28248,25328,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_IAA.csv,3D_distance (nm),numeric_like_in_sample,27469,26107,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_IAA.csv,enh_x (nm),numeric_like_in_sample,27469,26107,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_IAA.csv,enh_y (nm),numeric_like_in_sample,27469,26107,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_IAA.csv,enh_z (nm),numeric_like_in_sample,27469,26107,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_IAA.csv,pro_x (nm),numeric_like_in_sample,27902,25674,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_IAA.csv,pro_y (nm),numeric_like_in_sample,27902,25674,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_IAA.csv,pro_z (nm),numeric_like_in_sample,27902,25674,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_IAA.csv,intensity (au),numeric_like_in_sample,27772,25804,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_IAA.csv,corrected_intensity (au),numeric_like_in_sample,27772,25804,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_noE_None.csv,identifier,text_or_mixed_in_sample,10860,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_noE_None.csv,time (s),numeric_like_in_sample,4609,6251,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_noE_None.csv,frame,numeric_like_in_sample,4609,6251,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_noE_None.csv,3D_distance (nm),numeric_like_in_sample,4485,6375,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_noE_None.csv,enh_x (nm),numeric_like_in_sample,4485,6375,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_noE_None.csv,enh_y (nm),numeric_like_in_sample,4485,6375,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_noE_None.csv,enh_z (nm),numeric_like_in_sample,4485,6375,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_noE_None.csv,pro_x (nm),numeric_like_in_sample,4525,6335,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_noE_None.csv,pro_y (nm),numeric_like_in_sample,4525,6335,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_noE_None.csv,pro_z (nm),numeric_like_in_sample,4525,6335,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_noE_None.csv,intensity (au),numeric_like_in_sample,4520,6340,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_noE_None.csv,corrected_intensity (au),numeric_like_in_sample,4520,6340,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_None.csv,identifier,text_or_mixed_in_sample,168692,0,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_None.csv,time (s),numeric_like_in_sample,119633,49059,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_None.csv,frame,numeric_like_in_sample,119633,49059,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_None.csv,3D_distance (nm),numeric_like_in_sample,117539,51153,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_None.csv,enh_x (nm),numeric_like_in_sample,117539,51153,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_None.csv,enh_y (nm),numeric_like_in_sample,117539,51153,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_None.csv,enh_z (nm),numeric_like_in_sample,117539,51153,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_None.csv,pro_x (nm),numeric_like_in_sample,118952,49740,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_None.csv,pro_y (nm),numeric_like_in_sample,118952,49740,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_None.csv,pro_z (nm),numeric_like_in_sample,118952,49740,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_None.csv,intensity (au),numeric_like_in_sample,118780,49912,pending source-documentation reconciliation,not assigned until verified from source documentation
+5s_340kb_Ce_Cp_None.csv,corrected_intensity (au),numeric_like_in_sample,118780,49912,pending source-documentation reconciliation,not assigned until verified from source documentation

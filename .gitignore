@@ -1,0 +1,16 @@
+# Local environments and generated intermediates
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.part
+*.tmp
+.DS_Store
+Thumbs.db
+# Raw observations are not part of this release
+data/raw/

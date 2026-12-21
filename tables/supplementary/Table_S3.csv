@@ -1,0 +1,5 @@
+﻿Removal scheme,"Yang 340 kb control, 5 s (nm)","Sabaté high-frequency, 9 s (nm)","Sabaté standard, 30 s (nm)"
+Uniform,0.003,−0.008,−0.169
+Temporally weighted,0.018,−3.971,−3.257
+Preferential removal of larger distances,−29.397,−51.867,−70.314
+Preferential removal of smaller distances,23.314,35.772,37.287

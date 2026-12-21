@@ -1,0 +1,3 @@
+dataset,original_phase_5_3_median_s,corrected_uncensored_median_s,original_n,corrected_n_uncensored,mean_inactive_interval_inflation_s,max_inactive_interval_inflation_s,left_censored,right_censored
+training_innercv,150.0,120.0,66,65,59.09090909090909,1260.0,7,1
+previous_development_holdout,150.0,120.0,29,29,69.3103448275862,510.0,3,0

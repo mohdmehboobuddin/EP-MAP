@@ -1,0 +1,33 @@
+{
+  "condition": "Sox2-MS2_ESC",
+  "loci": 347,
+  "active_loci": 90,
+  "inactive_loci": 257,
+  "loci_paired_states": 89,
+  "candidate_burst_starts": 95,
+  "frame_rows": 20820,
+  "distance_observed": 17846,
+  "positive_frame_fraction": 0.022046109510086457,
+  "sampling_cadence_sec": 30,
+  "sampling_intervals_observed": [
+    30
+  ],
+  "paired_mean_difference_um": -0.014224891185199331,
+  "paired_mean_difference_nm": -14.224891185199331,
+  "active_minus_inactive_mean_um": 0.01175101747891344,
+  "active_minus_inactive_mean_nm": 11.75101747891344,
+  "active_effect_loci": 90,
+  "vector_distance_rows": 17846,
+  "vector_distance_max_abs_discrepancy_um": 7.771561172376096e-15,
+  "vector_distance_rmse_um": 3.931645607866385e-16,
+  "source_sha256": "9232c13c6f323444a72efc4c3c810148cbd2d21d1a9b1bb5179c620a4fb9d85b",
+  "paired_effect_locus_bootstrap_95ci_nm": [
+    -30.879538819045266,
+    2.253593456365141
+  ],
+  "active_minus_inactive_locus_bootstrap_95ci_nm": [
+    -14.157500215527786,
+    38.404847471337874
+  ],
+  "bootstrap_resamples": 10000
+}

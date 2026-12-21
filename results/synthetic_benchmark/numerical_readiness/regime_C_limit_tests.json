@@ -1,0 +1,118 @@
+{
+  "exact_limit_tests": [
+    {
+      "comparison": "M1_kc0_equals_M0",
+      "expected_limit": "equivalent for listed observable processes under identical parameters/path/event streams",
+      "max_abs_difference": 0.0,
+      "tested_metrics": [
+        "latent_promoter_occupancy",
+        "initiation_rate_per_locus_second",
+        "reporter_q50",
+        "observed_active_locus_fraction",
+        "paired_distance_effect_nm"
+      ],
+      "passed": true
+    },
+    {
+      "comparison": "M2a_kh0_promoter_equals_M0",
+      "expected_limit": "equivalent for listed observable processes under identical parameters/path/event streams",
+      "max_abs_difference": 0.0,
+      "tested_metrics": [
+        "latent_promoter_occupancy",
+        "initiation_rate_per_locus_second",
+        "reporter_q50",
+        "observed_active_locus_fraction",
+        "paired_distance_effect_nm"
+      ],
+      "passed": true
+    },
+    {
+      "comparison": "M2b_qcontact0_equals_M2a",
+      "expected_limit": "equivalent for listed observable processes under identical parameters/path/event streams",
+      "max_abs_difference": 0.0,
+      "tested_metrics": [
+        "latent_promoter_occupancy",
+        "initiation_rate_per_locus_second",
+        "hub_occupancy",
+        "hub_duration_median_s",
+        "reporter_q50",
+        "observed_active_locus_fraction"
+      ],
+      "passed": true
+    },
+    {
+      "comparison": "M3_kp0_promoter_equals_M0",
+      "expected_limit": "equivalent for listed observable processes under identical parameters/path/event streams",
+      "max_abs_difference": 0.0,
+      "tested_metrics": [
+        "latent_promoter_occupancy",
+        "initiation_rate_per_locus_second",
+        "reporter_q50",
+        "observed_active_locus_fraction",
+        "paired_distance_effect_nm"
+      ],
+      "passed": true
+    },
+    {
+      "comparison": "M3_km0_promoter_equals_M0",
+      "expected_limit": "equivalent for listed observable processes under identical parameters/path/event streams",
+      "max_abs_difference": 0.0,
+      "tested_metrics": [
+        "latent_promoter_occupancy",
+        "initiation_rate_per_locus_second",
+        "reporter_q50",
+        "observed_active_locus_fraction",
+        "paired_distance_effect_nm"
+      ],
+      "passed": true
+    }
+  ],
+  "short_memory_mapping_tests": [
+    {
+      "taup_s": 0.25,
+      "kp_per_s": 0.02,
+      "km_per_s": 0.012,
+      "mapped_kc_per_s": 6e-05,
+      "max_abs_hazard_difference_per_s": 2.9850746268655996e-07,
+      "max_relative_to_max_M1_coupling": 0.004975124378109332,
+      "identity": "M3 steady-state hazard is km*kp*tau*C/(1+kp*tau*C), asymptotically M1 with kc=km*kp*tau"
+    },
+    {
+      "taup_s": 0.5,
+      "kp_per_s": 0.02,
+      "km_per_s": 0.012,
+      "mapped_kc_per_s": 0.00012,
+      "max_abs_hazard_difference_per_s": 1.1881188118811805e-06,
+      "max_relative_to_max_M1_coupling": 0.009900990099009837,
+      "identity": "M3 steady-state hazard is km*kp*tau*C/(1+kp*tau*C), asymptotically M1 with kc=km*kp*tau"
+    },
+    {
+      "taup_s": 1,
+      "kp_per_s": 0.02,
+      "km_per_s": 0.012,
+      "mapped_kc_per_s": 0.00024,
+      "max_abs_hazard_difference_per_s": 4.705882352941176e-06,
+      "max_relative_to_max_M1_coupling": 0.019607843137254898,
+      "identity": "M3 steady-state hazard is km*kp*tau*C/(1+kp*tau*C), asymptotically M1 with kc=km*kp*tau"
+    },
+    {
+      "taup_s": 2,
+      "kp_per_s": 0.02,
+      "km_per_s": 0.012,
+      "mapped_kc_per_s": 0.00048,
+      "max_abs_hazard_difference_per_s": 1.846153846153843e-05,
+      "max_relative_to_max_M1_coupling": 0.038461538461538394,
+      "identity": "M3 steady-state hazard is km*kp*tau*C/(1+kp*tau*C), asymptotically M1 with kc=km*kp*tau"
+    },
+    {
+      "taup_s": 5,
+      "kp_per_s": 0.02,
+      "km_per_s": 0.012,
+      "mapped_kc_per_s": 0.0012000000000000001,
+      "max_abs_hazard_difference_per_s": 0.00010909090909090916,
+      "max_relative_to_max_M1_coupling": 0.09090909090909095,
+      "identity": "M3 steady-state hazard is km*kp*tau*C/(1+kp*tau*C), asymptotically M1 with kc=km*kp*tau"
+    }
+  ],
+  "interpretation": "Exact stated limits passed only for listed observable dynamics; M3 short-memory mapping is asymptotic and its finite-memory hazard differs."
+}

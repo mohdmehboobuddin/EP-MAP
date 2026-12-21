@@ -1,0 +1,22 @@
+{
+  "elife-41769-supp4-v1.csv": {
+    "expected": "ca119cb91d4d92821462539155b47f3bfe1be68fa9d4f023cce18eef5dd321d1",
+    "current": "ca119cb91d4d92821462539155b47f3bfe1be68fa9d4f023cce18eef5dd321d1",
+    "match": true
+  },
+  "elife-41769-supp5-v1.csv": {
+    "expected": "36321dfe2aa2d11f0c5a8ac1a23e89031f4ae17d64bf626bf55fa8478be28552",
+    "current": "36321dfe2aa2d11f0c5a8ac1a23e89031f4ae17d64bf626bf55fa8478be28552",
+    "match": true
+  },
+  "elife-41769-supp6-v1.csv": {
+    "expected": "9232c13c6f323444a72efc4c3c810148cbd2d21d1a9b1bb5179c620a4fb9d85b",
+    "current": "9232c13c6f323444a72efc4c3c810148cbd2d21d1a9b1bb5179c620a4fb9d85b",
+    "match": true
+  },
+  "elife-41769-supp7-v1.csv": {
+    "expected": "c4dfb3b9c706bb1fdfedc5e10157b79a9185bce081469ed8f3d4588d29f61c60",
+    "current": "c4dfb3b9c706bb1fdfedc5e10157b79a9185bce081469ed8f3d4588d29f61c60",
+    "match": true
+  }
+}

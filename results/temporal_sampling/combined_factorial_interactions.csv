@@ -1,0 +1,19 @@
+outcome,factor_a,factor_b,fixed_factor,fixed_level,difference_in_differences,mc_se_difference_in_differences,mc_ci95_low,mc_ci95_high,uncertainty_type
+spatial_retention_vs_undegraded_reference_mean,cadence,noise,target_conditional_extra_missing_fraction,0.0,0.00014961335873585335,0.00013465883094191855,-0.000114317949910307,0.0004135446673820137,Monte Carlo standard error; not biological sampling CI
+spatial_retention_vs_undegraded_reference_mean,cadence,missingness,coordinate_noise_sd_nm_per_axis,0.0,0.3600879748963353,0.00010644967686880768,0.35987933352967244,0.3602966162629982,Monte Carlo standard error; not biological sampling CI
+spatial_retention_vs_undegraded_reference_mean,noise,cadence,target_conditional_extra_missing_fraction,0.0,0.00014961335873586723,0.00013465883094191855,-0.00011431794991029312,0.0004135446673820276,Monte Carlo standard error; not biological sampling CI
+spatial_retention_vs_undegraded_reference_mean,noise,missingness,interval_seconds,30.0,0.0,0.0,0.0,0.0,Monte Carlo standard error; not biological sampling CI
+spatial_retention_vs_undegraded_reference_mean,missingness,cadence,coordinate_noise_sd_nm_per_axis,0.0,0.36008797489633526,0.00010644967686880768,0.3598793335296724,0.36029661626299814,Monte Carlo standard error; not biological sampling CI
+spatial_retention_vs_undegraded_reference_mean,missingness,noise,interval_seconds,30.0,0.0,0.0,0.0,0.0,Monte Carlo standard error; not biological sampling CI
+paired_effect_nm_mean,cadence,noise,target_conditional_extra_missing_fraction,0.0,3.824660190099327,2.650768850775474,-1.3708467574206011,9.020167137619255,Monte Carlo standard error; not biological sampling CI
+paired_effect_nm_mean,cadence,missingness,coordinate_noise_sd_nm_per_axis,0.0,2.824385339701628,3.0602237803045784,-3.173653269695346,8.822423949098603,Monte Carlo standard error; not biological sampling CI
+paired_effect_nm_mean,noise,cadence,target_conditional_extra_missing_fraction,0.0,3.824660190099327,2.650768850775474,-1.3708467574206011,9.020167137619255,Monte Carlo standard error; not biological sampling CI
+paired_effect_nm_mean,noise,missingness,interval_seconds,30.0,-0.36005793340083336,1.0533724284841504,-2.424667893229768,1.704552026428101,Monte Carlo standard error; not biological sampling CI
+paired_effect_nm_mean,missingness,cadence,coordinate_noise_sd_nm_per_axis,0.0,2.824385339701628,3.0602237803045784,-3.173653269695346,8.822423949098603,Monte Carlo standard error; not biological sampling CI
+paired_effect_nm_mean,missingness,noise,interval_seconds,30.0,-0.36005793340083336,1.0533724284841504,-2.424667893229768,1.704552026428101,Monte Carlo standard error; not biological sampling CI
+active_effect_nm_mean,cadence,noise,target_conditional_extra_missing_fraction,0.0,-1.0381243988810915,0.8253104280147511,-2.6557328377900036,0.5794840400278205,Monte Carlo standard error; not biological sampling CI
+active_effect_nm_mean,cadence,missingness,coordinate_noise_sd_nm_per_axis,0.0,-1.8784994325605346,0.8348059506143851,-3.5147190957647294,-0.24227976935633988,Monte Carlo standard error; not biological sampling CI
+active_effect_nm_mean,noise,cadence,target_conditional_extra_missing_fraction,0.0,-1.0381243988810915,0.8253104280147511,-2.6557328377900036,0.5794840400278205,Monte Carlo standard error; not biological sampling CI
+active_effect_nm_mean,noise,missingness,interval_seconds,30.0,-0.13507855583633344,0.38493122255889417,-0.889543752051766,0.6193866403790991,Monte Carlo standard error; not biological sampling CI
+active_effect_nm_mean,missingness,cadence,coordinate_noise_sd_nm_per_axis,0.0,-1.8784994325605346,0.8348059506143851,-3.5147190957647294,-0.24227976935633988,Monte Carlo standard error; not biological sampling CI
+active_effect_nm_mean,missingness,noise,interval_seconds,30.0,-0.13507855583633344,0.38493122255889417,-0.889543752051766,0.6193866403790991,Monte Carlo standard error; not biological sampling CI

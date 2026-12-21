@@ -1,0 +1,391 @@
+{
+  "phase": "5.3C",
+  "seed": 41769,
+  "empirical_source_sha256_before": "9232c13c6f323444a72efc4c3c810148cbd2d21d1a9b1bb5179c620a4fb9d85b",
+  "empirical_source_sha256_after": "9232c13c6f323444a72efc4c3c810148cbd2d21d1a9b1bb5179c620a4fb9d85b",
+  "source_unchanged": true,
+  "python": "3.11.15",
+  "package_versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2",
+    "scikit-learn": "1.9.1",
+    "statsmodels": "0.15.0",
+    "requests": "2.34.2"
+  },
+  "empirical_training_summary": {
+    "n_loci": 251,
+    "n_frames": 60,
+    "sampling_interval_s": 30,
+    "mask_fraction": 0.851261620185923,
+    "lag_targets": {
+      "30": {
+        "acf": 0.6684625560303455,
+        "msd_um2": 0.030134403795708687,
+        "valid_vector_pairs": 12328
+      },
+      "60": {
+        "acf": 0.560242657242997,
+        "msd_um2": 0.03971151060729745,
+        "valid_vector_pairs": 12034
+      },
+      "90": {
+        "acf": 0.48786354080089583,
+        "msd_um2": 0.04595715791235938,
+        "valid_vector_pairs": 11795
+      },
+      "120": {
+        "acf": 0.4124709069052552,
+        "msd_um2": 0.052216446678133695,
+        "valid_vector_pairs": 11554
+      },
+      "150": {
+        "acf": 0.35397347087760817,
+        "msd_um2": 0.05716585630506995,
+        "valid_vector_pairs": 11310
+      },
+      "180": {
+        "acf": 0.30567266165689466,
+        "msd_um2": 0.06119302251608797,
+        "valid_vector_pairs": 11065
+      },
+      "210": {
+        "acf": 0.25769988081223794,
+        "msd_um2": 0.06510828049214827,
+        "valid_vector_pairs": 10825
+      },
+      "240": {
+        "acf": 0.2100927159808382,
+        "msd_um2": 0.06915537052909458,
+        "valid_vector_pairs": 10570
+      },
+      "270": {
+        "acf": 0.1669548192554484,
+        "msd_um2": 0.07277547888352384,
+        "valid_vector_pairs": 10333
+      },
+      "300": {
+        "acf": 0.1198869026892313,
+        "msd_um2": 0.07691142658978822,
+        "valid_vector_pairs": 10095
+      },
+      "330": {
+        "acf": 0.08428390878475696,
+        "msd_um2": 0.08000875917547853,
+        "valid_vector_pairs": 9862
+      },
+      "360": {
+        "acf": 0.04636528998559467,
+        "msd_um2": 0.08292035414389132,
+        "valid_vector_pairs": 9627
+      },
+      "390": {
+        "acf": 0.01302260175254093,
+        "msd_um2": 0.08587625664259141,
+        "valid_vector_pairs": 9398
+      },
+      "420": {
+        "acf": -0.011490866781650184,
+        "msd_um2": 0.08812635370765558,
+        "valid_vector_pairs": 9168
+      },
+      "450": {
+        "acf": -0.03634096414889962,
+        "msd_um2": 0.0898625624257976,
+        "valid_vector_pairs": 8945
+      }
+    },
+    "raw_source_sha256": "9232c13c6f323444a72efc4c3c810148cbd2d21d1a9b1bb5179c620a4fb9d85b"
+  },
+  "spatial_refinement": {
+    "evaluations": 12,
+    "success": true,
+    "starting_parameters": {
+      "weight_fast": 0.16166571600094592,
+      "tau_fast_s": 0.5228503497258284,
+      "tau_slow_s": 159.1104380606652
+    },
+    "refined_parameters": {
+      "weight_fast": 0.1952500909003576,
+      "tau_fast_s": 0.5228503497258284,
+      "tau_slow_s": 195.2545174720661
+    },
+    "finite_window_test_acf_rmse_before": 0.13384550356809308,
+    "finite_window_test_acf_rmse_after": 0.11090325415018118,
+    "finite_window_test_msd_rmse_um2_before": 0.003842165075664529,
+    "finite_window_test_msd_rmse_um2_after": 0.002373517698225484,
+    "status": "finite-window nuisance refinement only; not biological parameter inference"
+  },
+  "rate_validation_summary": [
+    {
+      "scenario": "baseline",
+      "metric": "observed_on_fraction",
+      "expected": 0.16666666666666666,
+      "mean": 0.16410573781847293,
+      "sd_across_replicates": 0.002328040505493671,
+      "se": 0.0005205656824656821,
+      "n_replicates": 20,
+      "ci95_low": 0.1630854290808402,
+      "ci95_high": 0.16512604655610566
+    },
+    {
+      "scenario": "baseline",
+      "metric": "observed_initiation_rate_per_s",
+      "expected": 0.006666666666666666,
+      "mean": 0.006567775,
+      "sd_across_replicates": 0.00011042423873407504,
+      "se": 2.469161041730571e-05,
+      "n_replicates": 20,
+      "ci95_low": 0.00651937944358208,
+      "ci95_high": 0.006616170556417919
+    },
+    {
+      "scenario": "rapid_switching",
+      "metric": "observed_on_fraction",
+      "expected": 0.28571428571428575,
+      "mean": 0.2837990060418526,
+      "sd_across_replicates": 0.0013025699973111314,
+      "se": 0.0002912635059439408,
+      "n_replicates": 20,
+      "ci95_low": 0.2832281295702025,
+      "ci95_high": 0.2843698825135027
+    },
+    {
+      "scenario": "rapid_switching",
+      "metric": "observed_initiation_rate_per_s",
+      "expected": 0.01142857142857143,
+      "mean": 0.01134775,
+      "sd_across_replicates": 0.00021610471998547367,
+      "se": 4.8322484414607645e-05,
+      "n_replicates": 20,
+      "ci95_low": 0.011253037930547369,
+      "ci95_high": 0.011442462069452632
+    },
+    {
+      "scenario": "short_on_intervals",
+      "metric": "observed_on_fraction",
+      "expected": 0.02439024390243903,
+      "mean": 0.024357395198475098,
+      "sd_across_replicates": 0.00044626141634869135,
+      "se": 9.978708626910098e-05,
+      "n_replicates": 20,
+      "ci95_low": 0.02416181250938766,
+      "ci95_high": 0.024552977887562537
+    },
+    {
+      "scenario": "short_on_intervals",
+      "metric": "observed_initiation_rate_per_s",
+      "expected": 0.0009756097560975612,
+      "mean": 0.000984,
+      "sd_across_replicates": 0.00010738028830185487,
+      "se": 2.4010962408647295e-05,
+      "n_replicates": 20,
+      "ci95_low": 0.0009369385136790513,
+      "ci95_high": 0.0010310614863209488
+    },
+    {
+      "scenario": "zero_initiation",
+      "metric": "observed_on_fraction",
+      "expected": 0.16666666666666666,
+      "mean": 0.1634677780911014,
+      "sd_across_replicates": 0.0026542040263812174,
+      "se": 0.0005934980629142047,
+      "n_replicates": 20,
+      "ci95_low": 0.16230452188778957,
+      "ci95_high": 0.16463103429441325
+    },
+    {
+      "scenario": "zero_initiation",
+      "metric": "observed_initiation_rate_per_s",
+      "expected": 0.0,
+      "mean": 0.0,
+      "sd_across_replicates": 0.0,
+      "se": 0.0,
+      "n_replicates": 20,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    }
+  ],
+  "exact_structural_limits_passed": 5,
+  "finite_horizon_rate_validation": [
+    {
+      "scenario": "baseline",
+      "metric": "observed_on_fraction",
+      "initial_state": "OFF",
+      "finite_horizon_expected": 0.16319444444444442,
+      "stationary_expected": 0.16666666666666666,
+      "observed_mean": 0.16410573781847293,
+      "monte_carlo_se_across_20_replicates": 0.0005205656824656821,
+      "difference_from_finite_horizon_expectation": 0.0009112933740285101,
+      "finite_horizon_expectation_within_mean_plus_minus_1_96SE": true,
+      "n_replicates": 20,
+      "derivation": "E[ON fraction over T | start OFF] = pi*(1-(1-exp(-q*T))/(q*T)); initiation intensity = lambda times this fraction."
+    },
+    {
+      "scenario": "baseline",
+      "metric": "observed_initiation_rate_per_s",
+      "initial_state": "OFF",
+      "finite_horizon_expected": 0.006527777777777777,
+      "stationary_expected": 0.006666666666666666,
+      "observed_mean": 0.006567775,
+      "monte_carlo_se_across_20_replicates": 2.469161041730571e-05,
+      "difference_from_finite_horizon_expectation": 3.9997222222222344e-05,
+      "finite_horizon_expectation_within_mean_plus_minus_1_96SE": true,
+      "n_replicates": 20,
+      "derivation": "E[ON fraction over T | start OFF] = pi*(1-(1-exp(-q*T))/(q*T)); initiation intensity = lambda times this fraction."
+    },
+    {
+      "scenario": "rapid_switching",
+      "metric": "observed_on_fraction",
+      "initial_state": "OFF",
+      "finite_horizon_expected": 0.2836734693877552,
+      "stationary_expected": 0.28571428571428575,
+      "observed_mean": 0.2837990060418526,
+      "monte_carlo_se_across_20_replicates": 0.0002912635059439408,
+      "difference_from_finite_horizon_expectation": 0.00012553665409742454,
+      "finite_horizon_expectation_within_mean_plus_minus_1_96SE": true,
+      "n_replicates": 20,
+      "derivation": "E[ON fraction over T | start OFF] = pi*(1-(1-exp(-q*T))/(q*T)); initiation intensity = lambda times this fraction."
+    },
+    {
+      "scenario": "rapid_switching",
+      "metric": "observed_initiation_rate_per_s",
+      "initial_state": "OFF",
+      "finite_horizon_expected": 0.011346938775510207,
+      "stationary_expected": 0.01142857142857143,
+      "observed_mean": 0.01134775,
+      "monte_carlo_se_across_20_replicates": 4.8322484414607645e-05,
+      "difference_from_finite_horizon_expectation": 8.112244897929416e-07,
+      "finite_horizon_expectation_within_mean_plus_minus_1_96SE": true,
+      "n_replicates": 20,
+      "derivation": "E[ON fraction over T | start OFF] = pi*(1-(1-exp(-q*T))/(q*T)); initiation intensity = lambda times this fraction."
+    },
+    {
+      "scenario": "short_on_intervals",
+      "metric": "observed_on_fraction",
+      "initial_state": "OFF",
+      "finite_horizon_expected": 0.024330755502676982,
+      "stationary_expected": 0.02439024390243903,
+      "observed_mean": 0.024357395198475098,
+      "monte_carlo_se_across_20_replicates": 9.978708626910098e-05,
+      "difference_from_finite_horizon_expectation": 2.663969579811548e-05,
+      "finite_horizon_expectation_within_mean_plus_minus_1_96SE": true,
+      "n_replicates": 20,
+      "derivation": "E[ON fraction over T | start OFF] = pi*(1-(1-exp(-q*T))/(q*T)); initiation intensity = lambda times this fraction."
+    },
+    {
+      "scenario": "short_on_intervals",
+      "metric": "observed_initiation_rate_per_s",
+      "initial_state": "OFF",
+      "finite_horizon_expected": 0.0009732302201070793,
+      "stationary_expected": 0.0009756097560975612,
+      "observed_mean": 0.000984,
+      "monte_carlo_se_across_20_replicates": 2.4010962408647295e-05,
+      "difference_from_finite_horizon_expectation": 1.0769779892920743e-05,
+      "finite_horizon_expectation_within_mean_plus_minus_1_96SE": true,
+      "n_replicates": 20,
+      "derivation": "E[ON fraction over T | start OFF] = pi*(1-(1-exp(-q*T))/(q*T)); initiation intensity = lambda times this fraction."
+    },
+    {
+      "scenario": "zero_initiation",
+      "metric": "observed_on_fraction",
+      "initial_state": "OFF",
+      "finite_horizon_expected": 0.16319444444444442,
+      "stationary_expected": 0.16666666666666666,
+      "observed_mean": 0.1634677780911014,
+      "monte_carlo_se_across_20_replicates": 0.0005934980629142047,
+      "difference_from_finite_horizon_expectation": 0.00027333364665699245,
+      "finite_horizon_expectation_within_mean_plus_minus_1_96SE": true,
+      "n_replicates": 20,
+      "derivation": "E[ON fraction over T | start OFF] = pi*(1-(1-exp(-q*T))/(q*T)); initiation intensity = lambda times this fraction."
+    },
+    {
+      "scenario": "zero_initiation",
+      "metric": "observed_initiation_rate_per_s",
+      "initial_state": "OFF",
+      "finite_horizon_expected": 0.0,
+      "stationary_expected": 0.0,
+      "observed_mean": 0.0,
+      "monte_carlo_se_across_20_replicates": 0.0,
+      "difference_from_finite_horizon_expectation": 0.0,
+      "finite_horizon_expectation_within_mean_plus_minus_1_96SE": true,
+      "n_replicates": 20,
+      "derivation": "E[ON fraction over T | start OFF] = pi*(1-(1-exp(-q*T))/(q*T)); initiation intensity = lambda times this fraction."
+    }
+  ],
+  "exact_structural_limits_total": 5,
+  "timestep_readiness_rows": 195,
+  "timestep_status_counts": {
+    "within tolerance": 184,
+    "inconclusive": 11
+  },
+  "model_variants": {
+    "dt_seconds": [
+      0.25,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "paired_replicates": 40,
+    "loci": 24,
+    "burnin_s": 600.0,
+    "window_s": 1800.0,
+    "reporter_tau_s": 60.0
+  },
+  "regime_A_registry": {
+    "M0": {
+      "k0_per_s": 0.002,
+      "koff_per_s": 0.01,
+      "lambda_init_per_s": 0.04,
+      "sigma_locus_lognormal": 0.2
+    },
+    "M1": {
+      "k0_per_s": 0.002,
+      "koff_per_s": 0.01,
+      "lambda_init_per_s": 0.04,
+      "sigma_locus_lognormal": 0.2,
+      "kc_per_s": 0.015,
+      "rc_um": 0.32,
+      "w_um": 0.07
+    },
+    "M2a": {
+      "k0_per_s": 0.002,
+      "koff_per_s": 0.01,
+      "lambda_init_per_s": 0.04,
+      "sigma_locus_lognormal": 0.2,
+      "kh_per_s": 0.012,
+      "q_on_per_s": 0.004,
+      "q_off_per_s": 0.012
+    },
+    "M2b": {
+      "k0_per_s": 0.002,
+      "koff_per_s": 0.01,
+      "lambda_init_per_s": 0.04,
+      "sigma_locus_lognormal": 0.2,
+      "kh_per_s": 0.012,
+      "q_on_per_s": 0.004,
+      "q_off_per_s": 0.012,
+      "q_contact_per_s": 0.015,
+      "rc_um": 0.32,
+      "w_um": 0.07
+    },
+    "M3": {
+      "k0_per_s": 0.002,
+      "koff_per_s": 0.01,
+      "lambda_init_per_s": 0.04,
+      "sigma_locus_lognormal": 0.2,
+      "km_per_s": 0.012,
+      "kp_per_s": 0.006,
+      "taup_s": 300.0,
+      "rc_um": 0.32,
+      "w_um": 0.07
+    }
+  },
+  "figure_counts": {
+    "png": 6,
+    "svg": 6
+  },
+  "automated_tests": 13,
+  "phase_5_4_started": false
+}

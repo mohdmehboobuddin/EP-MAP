@@ -1,0 +1,5 @@
+﻿Comparison,Balanced accuracy (%),95% interval (%),Chance expectation (%)
+Five-family classification,69.44,60.56–78.33,20.00
+M1 versus M3,83.33,70.83–94.44,50.00
+M2a versus M2b,90.28,81.94–97.22,50.00
+M2b versus M3,51.39,40.28–61.11,50.00

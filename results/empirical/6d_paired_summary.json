@@ -1,0 +1,15 @@
+{
+  "focal_condition": "Sox2-MS2_ESC",
+  "eligible_loci_6d": 89,
+  "mean_paired_difference_um": -0.014224891185199331,
+  "median_paired_difference_um": -0.009993184209317107,
+  "sd_paired_difference_um": 0.07963479394155111,
+  "cohen_dz": -0.1786265836970691,
+  "wilcoxon_p": 0.12346779103484512,
+  "bootstrap_ci95_um": [
+    -0.030567617755718573,
+    0.0022215892270650668
+  ],
+  "bootstrap_resamples": 10000,
+  "seed": 41769
+}

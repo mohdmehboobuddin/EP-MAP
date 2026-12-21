@@ -1,0 +1,6 @@
+﻿Model,Regulatory hypothesis,Governing principle,Characteristic prediction
+M0,Basal stochastic switching,Promoter activation occurs at a constant basal rate.,Activation is independent of enhancer proximity and encounter history.
+M1,Direct proximity-dependent activation,The instantaneous proximity of the enhancer influences promoter activation.,Activation probability increases during periods of close spatial association.
+M2a,Proximity-independent regulatory hub,A regulatory assembly forms and dissociates independently of enhancer-promoter separation.,Transcriptional activity varies with hub occupancy without requiring spatial coupling.
+M2b,Proximity-dependent regulatory hub,Enhancer proximity promotes the formation of a regulatory assembly that can persist after separation.,Regulatory activity may outlast the chromatin encounter.
+M3,Persistent promoter priming,"Enhancer proximity increases promoter competence, which subsequently decays.",Activation probability depends on the history of preceding encounters.

@@ -1,0 +1,739 @@
+{
+  "phase": "5.5",
+  "status": "completed source-stratified empirical observation-sensitivity analyses",
+  "runner": "scripts/run_phase_5_5.py",
+  "analysis_script": "scripts/phase_5_5_analysis.py",
+  "preflight_discovery": "pathlib.Path.rglob('*.csv'); study-directory and filename allowlist; .part and unrelated artifacts excluded",
+  "source_file_count": 8,
+  "source_bytes": 246670365,
+  "download_budget_bytes": 250000000,
+  "budget_remaining_bytes": 3329635,
+  "source_hashes_before": {
+    "data\\raw\\external\\sabate_16949930\\Adjacent_HighFreq_QC.csv": "a249af5f38a0b084fb0bc42376d20e4476b0caf05dbf0d1c11fd0f9d3c7d86b4",
+    "data\\raw\\external\\sabate_16949930\\Adjacent_QC.csv": "4ae83914fd272904b1933e30867be4d7e0a35a87353596d113565b61de56f923",
+    "data\\raw\\external\\tunnermann_17572944\\tracks.csv": "c974b157d1d90cfacd89f8796e4c01a0c41110e1c371bef2b2ea3e1cba9af8a2",
+    "data\\raw\\external\\yang_20293143\\0p5s_170kb_None.csv": "1455281ebadd7dbad254ed05c8586caab9747878cc67a181031bc146bf0bae7f",
+    "data\\raw\\external\\yang_20293143\\5s_170kb_None.csv": "261b636fbbff22a5f4c2e6389c5ca66ba9a2ccde71345a9afde46f983c0080b3",
+    "data\\raw\\external\\yang_20293143\\5s_340kb_Ce_Cp_IAA.csv": "c8490678fe125c150d32f6486d91b4ce2428d508eb696282e45fc0dc5e736439",
+    "data\\raw\\external\\yang_20293143\\5s_340kb_Ce_Cp_noE_None.csv": "fb6a0c683cf01bd3da0e56eebf43c2e8b2f862f0be990d71d8f15f0ab0f65d1d",
+    "data\\raw\\external\\yang_20293143\\5s_340kb_Ce_Cp_None.csv": "1ade1bc44602bc1ec52e91552567c8392c4f0adbaf011adf3a5130c8f49cbc9e"
+  },
+  "source_hashes_after": {
+    "data\\raw\\external\\sabate_16949930\\Adjacent_HighFreq_QC.csv": "a249af5f38a0b084fb0bc42376d20e4476b0caf05dbf0d1c11fd0f9d3c7d86b4",
+    "data\\raw\\external\\sabate_16949930\\Adjacent_QC.csv": "4ae83914fd272904b1933e30867be4d7e0a35a87353596d113565b61de56f923",
+    "data\\raw\\external\\tunnermann_17572944\\tracks.csv": "c974b157d1d90cfacd89f8796e4c01a0c41110e1c371bef2b2ea3e1cba9af8a2",
+    "data\\raw\\external\\yang_20293143\\0p5s_170kb_None.csv": "1455281ebadd7dbad254ed05c8586caab9747878cc67a181031bc146bf0bae7f",
+    "data\\raw\\external\\yang_20293143\\5s_170kb_None.csv": "261b636fbbff22a5f4c2e6389c5ca66ba9a2ccde71345a9afde46f983c0080b3",
+    "data\\raw\\external\\yang_20293143\\5s_340kb_Ce_Cp_IAA.csv": "c8490678fe125c150d32f6486d91b4ce2428d508eb696282e45fc0dc5e736439",
+    "data\\raw\\external\\yang_20293143\\5s_340kb_Ce_Cp_noE_None.csv": "fb6a0c683cf01bd3da0e56eebf43c2e8b2f862f0be990d71d8f15f0ab0f65d1d",
+    "data\\raw\\external\\yang_20293143\\5s_340kb_Ce_Cp_None.csv": "1ade1bc44602bc1ec52e91552567c8392c4f0adbaf011adf3a5130c8f49cbc9e"
+  },
+  "source_hashes_verified_unchanged": true,
+  "publisher_md5_mismatches": [],
+  "stages": {
+    "recursive_preflight": true,
+    "automated_tests": "passed",
+    "study_stratified_analysis": true,
+    "figures": true,
+    "source_hash_comparison": true,
+    "required_output_validation": true
+  },
+  "test_command": [
+    "C:\\Users\\LENOVO\\EP-MAP\\.venv\\Scripts\\python.exe",
+    "-m",
+    "unittest",
+    "scripts.test_phase_5_5",
+    "-v"
+  ],
+  "test_count": 9,
+  "test_status": "passed",
+  "analysis_command": [
+    "C:\\Users\\LENOVO\\EP-MAP\\.venv\\Scripts\\python.exe",
+    "scripts/phase_5_5_analysis.py"
+  ],
+  "required_csv_outputs": [
+    "baseline_observables.csv",
+    "column_dictionary.csv",
+    "temporal_downsampling_by_phase.csv",
+    "temporal_effect_summary.csv",
+    "spatial_dynamics.csv",
+    "coordinate_noise_sensitivity.csv",
+    "additional_missingness_sensitivity.csv",
+    "tunnermann_event_retention.csv",
+    "tunnermann_event_retention_by_phase.csv",
+    "tunnermann_clone_summaries.csv",
+    "tunnermann_source_call_event_register.csv",
+    "tunnermann_track_activity_summary.csv",
+    "tunnermann_interburst_intervals.csv",
+    "tunnermann_signal_autocorrelation.csv",
+    "tunnermann_burst_clustering.csv",
+    "cross_study_evidence_matrix.csv",
+    "synthetic_applicability_audit.csv",
+    "Yang_340kb_control_5s_track_signal_distance_correlations.csv",
+    "Yang_340kb_RAD21_depletion_5s_track_signal_distance_correlations.csv",
+    "Yang_340kb_no_enhancer_5s_track_signal_distance_correlations.csv",
+    "Yang_170kb_control_5s_track_signal_distance_correlations.csv",
+    "Yang_170kb_control_0p5s_track_signal_distance_correlations.csv"
+  ],
+  "figures_png": [
+    "01_dataset_characteristics.png",
+    "02_frame_retention_vs_cadence.png",
+    "02_spatial_retention_vs_cadence.png",
+    "03_temporal_distance_effect.png",
+    "04_acf_mean_track_weighted.png",
+    "04_msd_mean_pair_weighted_nm2.png",
+    "05_coordinate_noise_rmse.png",
+    "06_missingness_sensitivity.png",
+    "07_tunnermann_event_retention.png",
+    "08_tunnermann_visibility_delay.png",
+    "09_synthetic_applicability_ranges.png",
+    "10_cross_study_measurement_eligibility.png",
+    "11_tunnermann_reporter_kinetics.png"
+  ],
+  "figures_svg": [
+    "01_dataset_characteristics.svg",
+    "02_frame_retention_vs_cadence.svg",
+    "02_spatial_retention_vs_cadence.svg",
+    "03_temporal_distance_effect.svg",
+    "04_acf_mean_track_weighted.svg",
+    "04_msd_mean_pair_weighted_nm2.svg",
+    "05_coordinate_noise_rmse.svg",
+    "06_missingness_sensitivity.svg",
+    "07_tunnermann_event_retention.svg",
+    "08_tunnermann_visibility_delay.svg",
+    "09_synthetic_applicability_ranges.svg",
+    "10_cross_study_measurement_eligibility.svg",
+    "11_tunnermann_reporter_kinetics.svg"
+  ],
+  "acquisition_manifest": "results/phase_5_5/acquisition_manifest.json",
+  "dataset_registry": "results/phase_5_5/dataset_registry.json",
+  "output_validation": {
+    "baseline_observables.csv": {
+      "bytes": 7311,
+      "sha256": "707c96a7a5b408cc0a0ae556b6c4ecbf3d81ade3cb20a15aaa99c17f252aab51",
+      "columns": 61,
+      "rows_excluding_header": 8,
+      "header": [
+        "dataset",
+        "file",
+        "rows",
+        "tracks",
+        "frame_rows",
+        "valid_spatial_observations",
+        "spatial_missing_rows",
+        "spatial_valid_fraction",
+        "distance_unit",
+        "distance_mean_nm",
+        "distance_sd_nm",
+        "distance_median_nm",
+        "distance_q05_nm",
+        "distance_q25_nm",
+        "distance_q75_nm",
+        "distance_q95_nm",
+        "mean_track_distance_nm",
+        "median_track_distance_nm",
+        "signal_column",
+        "signal_n",
+        "signal_mean",
+        "signal_sd",
+        "signal_median",
+        "transcription_event_status",
+        "burst_summary_status",
+        "n_tracks",
+        "median_rows_per_track",
+        "median_duration_s",
+        "duration_q05_s",
+        "duration_q95_s",
+        "observed_dt_median_s",
+        "observed_dt_q05_s",
+        "observed_dt_q95_s",
+        "nominal_dt_s",
+        "coordinate_distance_valid_n",
+        "geometry_mae_nm",
+        "geometry_rmse_nm",
+        "geometry_abs_error_q99_nm",
+        "geometry_abs_error_max_nm",
+        "tracks_with_correlation",
+        "median_track_pearson_r",
+        "median_track_spearman_rho",
+        "median_within_track_centered_r",
+        "track_spearman_q25",
+        "track_spearman_q75",
+        "clone_count",
+        "clone_levels",
+        "frame_min",
+        "frame_max",
+        "frame_span_seconds_at_published_30s_cadence",
+        "observed_frame_gap_mode",
+        "nominal_cadence_seconds",
+        "row_frame_duplicates_within_track",
+        "positive_frame_fraction_full",
+        "positive_frame_fraction_after_frame120",
+        "active_track_fraction_full",
+        "active_track_fraction_after_frame120",
+        "corrected_intensity_mean",
+        "corrected_intensity_median",
+        "observed_dt_median_s_from_frame_index",
+        "duration_note"
+      ]
+    },
+    "column_dictionary.csv": {
+      "bytes": 20609,
+      "sha256": "07294eb36631848cea13dc975adb6e6642cb53cf5db8bd04325ef3942f197ed2",
+      "columns": 12,
+      "rows_excluding_header": 105,
+      "header": [
+        "file",
+        "dataset",
+        "column",
+        "observed_dtype",
+        "data_type",
+        "documented_units",
+        "missing_values",
+        "missing_fraction",
+        "n_unique_observed",
+        "min",
+        "max",
+        "scientific_interpretation"
+      ]
+    },
+    "temporal_downsampling_by_phase.csv": {
+      "bytes": 469384,
+      "sha256": "010e11622802a8129e7644cf06c53d9b79702d67615ce582e5bac380e946e313",
+      "columns": 23,
+      "rows_excluding_header": 1621,
+      "header": [
+        "dataset",
+        "interval_seconds",
+        "phase_offset_frames",
+        "frame_rows_retained",
+        "frame_row_retention",
+        "valid_spatial_observations_retained",
+        "spatial_retention",
+        "transcription_observations_retained",
+        "transcription_record_retention",
+        "paired_spatial_signal_observations_retained",
+        "paired_spatial_signal_retention",
+        "valid_transcription_baseline_observations",
+        "valid_paired_spatial_signal_baseline_observations",
+        "mean_distance_nm",
+        "median_distance_nm",
+        "paired_mean_track_distance_change_nm",
+        "paired_eligible_tracks",
+        "one_sample_lag_seconds",
+        "one_sample_lag_acf",
+        "one_sample_lag_msd_nm2",
+        "lag_supported_tracks",
+        "lag_valid_pairs",
+        "active_locus_or_burst_metrics"
+      ]
+    },
+    "temporal_effect_summary.csv": {
+      "bytes": 15153,
+      "sha256": "08474b50ccd5b558aeb85f62fe4ce80629c9f41e4a86055b077aafea791653f2",
+      "columns": 19,
+      "rows_excluding_header": 53,
+      "header": [
+        "dataset",
+        "interval_seconds",
+        "phase_offsets",
+        "mean_phase_averaged_track_distance_change_nm",
+        "median_phase_averaged_track_distance_change_nm",
+        "track_bootstrap_ci_low_nm",
+        "track_bootstrap_ci_high_nm",
+        "eligible_tracks",
+        "phase_mean_change_min_nm",
+        "phase_mean_change_max_nm",
+        "interpretation",
+        "reference_events",
+        "active_tracks",
+        "tracks",
+        "event_duration_median_s",
+        "event_duration_q25_s",
+        "event_duration_q75_s",
+        "left_censored_events",
+        "right_censored_events"
+      ]
+    },
+    "spatial_dynamics.csv": {
+      "bytes": 22540,
+      "sha256": "e85f3b32551475f65e7d90c2b3970a0117ce8f2bc1cb6ed6ec4a61e85448d0b9",
+      "columns": 10,
+      "rows_excluding_header": 75,
+      "header": [
+        "dataset",
+        "observable",
+        "lag_seconds",
+        "lag_frames",
+        "acf_mean_track_weighted",
+        "msd_mean_pair_weighted_nm2",
+        "tracks_supported",
+        "valid_pairs",
+        "acf_definition",
+        "msd_definition"
+      ]
+    },
+    "coordinate_noise_sensitivity.csv": {
+      "bytes": 22871,
+      "sha256": "0f998ce290726ac7a03b1bdc5777fd520a854d63b902ac26f145a8ed3f4fa052",
+      "columns": 32,
+      "rows_excluding_header": 35,
+      "header": [
+        "dataset",
+        "noise_sd_per_relative_axis_nm",
+        "valid_coordinate_observations",
+        "unit_noise_model",
+        "monte_carlo_replicates",
+        "mean_distance_shift_nm_mc_mean",
+        "mean_distance_shift_nm_mc_sd",
+        "mean_distance_shift_nm_mc_se",
+        "mae_nm_mc_mean",
+        "mae_nm_mc_sd",
+        "mae_nm_mc_se",
+        "rmse_nm_mc_mean",
+        "rmse_nm_mc_sd",
+        "rmse_nm_mc_se",
+        "median_distance_shift_nm_mc_mean",
+        "median_distance_shift_nm_mc_sd",
+        "median_distance_shift_nm_mc_se",
+        "threshold_25nm_discordance_mc_mean",
+        "threshold_25nm_discordance_mc_sd",
+        "threshold_25nm_discordance_mc_se",
+        "threshold_50nm_discordance_mc_mean",
+        "threshold_50nm_discordance_mc_sd",
+        "threshold_50nm_discordance_mc_se",
+        "threshold_100nm_discordance_mc_mean",
+        "threshold_100nm_discordance_mc_sd",
+        "threshold_100nm_discordance_mc_se",
+        "threshold_150nm_discordance_mc_mean",
+        "threshold_150nm_discordance_mc_sd",
+        "threshold_150nm_discordance_mc_se",
+        "threshold_200nm_discordance_mc_mean",
+        "threshold_200nm_discordance_mc_sd",
+        "threshold_200nm_discordance_mc_se"
+      ]
+    },
+    "additional_missingness_sensitivity.csv": {
+      "bytes": 142576,
+      "sha256": "e839057d07ef794ff582ef697e8926b067ee5ee06adb03b155c3f5738f4f235e",
+      "columns": 15,
+      "rows_excluding_header": 560,
+      "header": [
+        "dataset",
+        "pattern",
+        "target_additional_removal_fraction",
+        "metric",
+        "mean",
+        "mc_sd",
+        "mc_se",
+        "mc_q025",
+        "mc_q975",
+        "track_bootstrap_ci_low",
+        "track_bootstrap_ci_high",
+        "n_original_tracks",
+        "n_original_valid_spatial_observations",
+        "monte_carlo_replicates",
+        "selection_weight"
+      ]
+    },
+    "tunnermann_event_retention.csv": {
+      "bytes": 2218,
+      "sha256": "a89dcc99dd627f44a046ebb059afb252a9290348faaed95adebe85fde4f067c5",
+      "columns": 15,
+      "rows_excluding_header": 7,
+      "header": [
+        "dataset",
+        "interval_seconds",
+        "phase_offsets",
+        "exact_onset_retention_phase_mean",
+        "interval_detectability_phase_mean",
+        "redetected_events_phase_mean",
+        "missed_reference_intervals_phase_mean",
+        "visibility_delay_mean_s",
+        "visibility_delay_median_s",
+        "visibility_delay_q95_s",
+        "merged_detected_events_phase_mean",
+        "split_reference_events_phase_mean",
+        "reference_events",
+        "reference_tracks",
+        "event_matching"
+      ]
+    },
+    "tunnermann_event_retention_by_phase.csv": {
+      "bytes": 9751,
+      "sha256": "ab60629bcc1d6a63d7f6e5910540f2b622a0392db690a8a15e246412bfcf29d2",
+      "columns": 25,
+      "rows_excluding_header": 31,
+      "header": [
+        "interval_s",
+        "stride_frames",
+        "phase_offset_frames",
+        "frame_rows_retained",
+        "frame_row_retention",
+        "transcription_records_retained",
+        "positive_frame_fraction",
+        "active_tracks_retained",
+        "reference_candidate_events",
+        "exact_onset_count",
+        "exact_onset_retention",
+        "interval_detectable_count",
+        "interval_detectability",
+        "visibility_delay_mean_s",
+        "visibility_delay_median_s",
+        "visibility_delay_q95_s",
+        "redetected_candidate_events",
+        "matched_redetected_events",
+        "missed_reference_intervals",
+        "merged_redetected_events",
+        "split_reference_intervals",
+        "delay_n",
+        "dataset",
+        "phase_offset_seconds",
+        "independent_groups"
+      ]
+    },
+    "tunnermann_clone_summaries.csv": {
+      "bytes": 895,
+      "sha256": "3e6bc6d5092d099f76be63711b2b0df3218049ef94fbe08ac8d6496508817865",
+      "columns": 17,
+      "rows_excluding_header": 5,
+      "header": [
+        "clone",
+        "rows",
+        "tracks",
+        "frame_min",
+        "frame_max",
+        "positive_frame_fraction_full",
+        "active_tracks_full",
+        "active_track_fraction_full",
+        "corrected_intensity_missing",
+        "positive_frame_fraction_after_frame120",
+        "burst_events_after_first_120_frames",
+        "tracks_with_calls_after_first_hour",
+        "burst_duration_median_s",
+        "burst_duration_q25_s",
+        "burst_duration_q75_s",
+        "left_censored_events",
+        "right_censored_events"
+      ]
+    },
+    "tunnermann_source_call_event_register.csv": {
+      "bytes": 139712,
+      "sha256": "36866c1c980221ed4aa0b8ee061f9c74181d21d9df5bd40c6aaf14d966d56a30",
+      "columns": 9,
+      "rows_excluding_header": 3154,
+      "header": [
+        "track_key",
+        "onset_frame",
+        "end_frame",
+        "duration_frames",
+        "duration_s",
+        "left_censored",
+        "right_censored",
+        "onset_observed",
+        "interval_observed_frames"
+      ]
+    },
+    "tunnermann_track_activity_summary.csv": {
+      "bytes": 325771,
+      "sha256": "98933f94630fa79ff8f7e7869a35a2d6e4f17607d5302ca6c44c0c0bbb33d15e",
+      "columns": 6,
+      "rows_excluding_header": 10428,
+      "header": [
+        "track_key",
+        "n_observations",
+        "active",
+        "positive_frames",
+        "first_frame",
+        "last_frame"
+      ]
+    },
+    "tunnermann_interburst_intervals.csv": {
+      "bytes": 74426,
+      "sha256": "673f74c7630b77a420df1de9dd862f60fd5c19c01e15674de720a533c4af8b70",
+      "columns": 6,
+      "rows_excluding_header": 2152,
+      "header": [
+        "track_key",
+        "clone",
+        "previous_onset_frame",
+        "next_onset_frame",
+        "onset_to_onset_interval_s",
+        "offset_to_next_onset_interval_s"
+      ]
+    },
+    "tunnermann_signal_autocorrelation.csv": {
+      "bytes": 888,
+      "sha256": "9e683a2f07b20313b151ac455506b358b85279caf43bc9cdcdcc6822e7dc10c2",
+      "columns": 8,
+      "rows_excluding_header": 4,
+      "header": [
+        "lag_frames",
+        "lag_seconds",
+        "acf_equal_track_mean",
+        "tracks_supported",
+        "valid_frame_pairs",
+        "signal",
+        "frame_cut",
+        "definition"
+      ]
+    },
+    "tunnermann_burst_clustering.csv": {
+      "bytes": 1205,
+      "sha256": "9152d94884f8253ab3550d8a96aa206bc2ee9a96e2a22903985df99b1030d370",
+      "columns": 10,
+      "rows_excluding_header": 5,
+      "header": [
+        "clone",
+        "tracks",
+        "active_tracks",
+        "active_track_fraction",
+        "events_total",
+        "events_per_track_mean",
+        "events_per_track_median",
+        "fraction_tracks_with_2plus_events",
+        "event_count_dispersion_variance_to_mean",
+        "interpretation"
+      ]
+    },
+    "cross_study_evidence_matrix.csv": {
+      "bytes": 3799,
+      "sha256": "b4d314ea9f05dc29a392192849e809439000d5c78ad5fe08a0fab3048afa7b24",
+      "columns": 11,
+      "rows_excluding_header": 8,
+      "header": [
+        "study",
+        "dataset_condition",
+        "eligibility",
+        "rows",
+        "tracks",
+        "cadence_s",
+        "modalities",
+        "resampling_unit",
+        "supported_outcomes",
+        "unsupported_outcomes",
+        "pooled_across_studies"
+      ]
+    },
+    "synthetic_applicability_audit.csv": {
+      "bytes": 5657,
+      "sha256": "a103b8621061a83a635abc26d6546b733eeea4ca065f04da9ecfb96c322dbf5c",
+      "columns": 12,
+      "rows_excluding_header": 16,
+      "header": [
+        "dataset_condition",
+        "feature",
+        "empirical_value",
+        "empirical_lag_s",
+        "synthetic_feature",
+        "synthetic_q05",
+        "synthetic_median",
+        "synthetic_q95",
+        "empirical_inside_synthetic_5_95_range",
+        "synthetic_samples",
+        "interpretation",
+        "comparability_note"
+      ]
+    },
+    "Yang_340kb_control_5s_track_signal_distance_correlations.csv": {
+      "bytes": 28574,
+      "sha256": "9618ff05d3ab0115bad6107e6e025f6385f0f895a2b89ca960dc1d9e6c535008",
+      "columns": 4,
+      "rows_excluding_header": 233,
+      "header": [
+        "dataset",
+        "track",
+        "n_paired",
+        "spearman_rho_distance_corrected_ms2"
+      ]
+    },
+    "Yang_340kb_RAD21_depletion_5s_track_signal_distance_correlations.csv": {
+      "bytes": 11581,
+      "sha256": "96d9b503a8d524147c06f6469c3d68c358e3873470496b9e2d22243875881465",
+      "columns": 4,
+      "rows_excluding_header": 74,
+      "header": [
+        "dataset",
+        "track",
+        "n_paired",
+        "spearman_rho_distance_corrected_ms2"
+      ]
+    },
+    "Yang_340kb_no_enhancer_5s_track_signal_distance_correlations.csv": {
+      "bytes": 1987,
+      "sha256": "a9c73e6f57aea42edb3dd86b3c07c16282b29e0ddb07b50ed3acbe1f0ed54b77",
+      "columns": 4,
+      "rows_excluding_header": 15,
+      "header": [
+        "dataset",
+        "track",
+        "n_paired",
+        "spearman_rho_distance_corrected_ms2"
+      ]
+    },
+    "Yang_170kb_control_5s_track_signal_distance_correlations.csv": {
+      "bytes": 18915,
+      "sha256": "b79b77c38ee78ef068253e1299691208308cb1d2e310bb6ee24877ffcb340362",
+      "columns": 4,
+      "rows_excluding_header": 153,
+      "header": [
+        "dataset",
+        "track",
+        "n_paired",
+        "spearman_rho_distance_corrected_ms2"
+      ]
+    },
+    "Yang_170kb_control_0p5s_track_signal_distance_correlations.csv": {
+      "bytes": 6051,
+      "sha256": "c6310b05a1c8ceaee968d41eaec8985598a98e5e195d730f7a329a2f1ac4bc55",
+      "columns": 4,
+      "rows_excluding_header": 48,
+      "header": [
+        "dataset",
+        "track",
+        "n_paired",
+        "spearman_rho_distance_corrected_ms2"
+      ]
+    }
+  },
+  "figure_hashes": {
+    "01_dataset_characteristics.png": {
+      "bytes": 127568,
+      "sha256": "cbaa531f01282444ed1d8b689f0a770fbe7da5ce704face30c6ccc7dea1f5f34"
+    },
+    "02_frame_retention_vs_cadence.png": {
+      "bytes": 263033,
+      "sha256": "70c85703c78d9bcea3821e9ded57f8c8dcb10996f327dc97874825a27d3b1c86"
+    },
+    "02_spatial_retention_vs_cadence.png": {
+      "bytes": 233665,
+      "sha256": "e1dab8157bc3555e5526ab2ff646f12e456d73100295db3e9f4b359ad24372d4"
+    },
+    "03_temporal_distance_effect.png": {
+      "bytes": 250200,
+      "sha256": "381cdf287293c0698a1694e7d0dd3639cdcfe83cb87d40a039dafe5bee631a6d"
+    },
+    "04_acf_mean_track_weighted.png": {
+      "bytes": 284813,
+      "sha256": "0e07aa4f8c2b8f0b5cd96988472c2b9f0e81cabf56ce4601c63d11764c156265"
+    },
+    "04_msd_mean_pair_weighted_nm2.png": {
+      "bytes": 224891,
+      "sha256": "a37ae32536856b77e19946b44377eb7c10c54002c1395606ec143e35d1fd020a"
+    },
+    "05_coordinate_noise_rmse.png": {
+      "bytes": 267504,
+      "sha256": "4f748f45a6c4400704a8a33fb742a0bcf4f95b18f4cae08e971aaf58b9afdee2"
+    },
+    "06_missingness_sensitivity.png": {
+      "bytes": 485328,
+      "sha256": "ae2900772e153451e8283952f1154a8294d736e876a9a3f58d98437d57d03e44"
+    },
+    "07_tunnermann_event_retention.png": {
+      "bytes": 159130,
+      "sha256": "0282ff931d5cbbf4d18f2f24a9983f5517294a842f97fd0f7ae131ecf0eed87f"
+    },
+    "08_tunnermann_visibility_delay.png": {
+      "bytes": 146346,
+      "sha256": "4ffc4ff3e0411a009fbc8a13b653e80d90d5b88b2dc76de866aa539ef4204bc1"
+    },
+    "09_synthetic_applicability_ranges.png": {
+      "bytes": 220673,
+      "sha256": "de788f24a533157a876974fd413fda859bdc5d48a10e769a1ce67b9e2b3f64e3"
+    },
+    "10_cross_study_measurement_eligibility.png": {
+      "bytes": 153904,
+      "sha256": "4a31250f34b41d5fc30ab9af480fea19e2ef4bf5f58be04daa4bb50db8fd7f82"
+    },
+    "11_tunnermann_reporter_kinetics.png": {
+      "bytes": 156384,
+      "sha256": "5d74a297bfc08d387ecb4a5b529fc8c779ceee30bee57ff77475df000d81fb4d"
+    },
+    "01_dataset_characteristics.svg": {
+      "bytes": 52544,
+      "sha256": "dc86736b8c35cca611871f7388b6490cc9d86a59d2c266b361ef997c963c7e89"
+    },
+    "02_frame_retention_vs_cadence.svg": {
+      "bytes": 72114,
+      "sha256": "208b719d94fd5cc2f295fb98ec75de128e687e784df51468bd7dd74e5bf8c248"
+    },
+    "02_spatial_retention_vs_cadence.svg": {
+      "bytes": 72899,
+      "sha256": "5a513fdcf94d175273429b3f3e4d7a35f180b849f6de95099544bc89fa1a44ae"
+    },
+    "03_temporal_distance_effect.svg": {
+      "bytes": 85547,
+      "sha256": "90b5cfa0e5cf521d2b08d57a2320b0c4f1221dbfd2272c6315996e9bc5d1cbb4"
+    },
+    "04_acf_mean_track_weighted.svg": {
+      "bytes": 67804,
+      "sha256": "6b92b84fcf90ccd5cde734e8c579999e08d88d301fda4e31bf8c25b3c8277d47"
+    },
+    "04_msd_mean_pair_weighted_nm2.svg": {
+      "bytes": 69961,
+      "sha256": "c67d8efa3afdab3056235b3af3504d98cb703a44a51f04f1bdf4266b64a6b17b"
+    },
+    "05_coordinate_noise_rmse.svg": {
+      "bytes": 79306,
+      "sha256": "0c42f8d3727d78890fc24933b99445b1b1c6a707d7f94b80dc5ff81b0ecc2db4"
+    },
+    "06_missingness_sensitivity.svg": {
+      "bytes": 175821,
+      "sha256": "99ef47cd98cdb8710aab225eb551a947bd89bedd7de3e219099d4ff9abe046b9"
+    },
+    "07_tunnermann_event_retention.svg": {
+      "bytes": 46860,
+      "sha256": "43cf6f5cf4cb25c6ee6cecb46c361cc215f84d7903d0113431626e6d71018c58"
+    },
+    "08_tunnermann_visibility_delay.svg": {
+      "bytes": 49845,
+      "sha256": "b29471c317b4aa3c1eeba712f3d778cda1504d7a2d9859db31e186e15fc4d9ef"
+    },
+    "09_synthetic_applicability_ranges.svg": {
+      "bytes": 109606,
+      "sha256": "5745fe46f531745c5348dde2cf5a4e5c1eac00112b3f9d47fc895dddbd8d7585"
+    },
+    "10_cross_study_measurement_eligibility.svg": {
+      "bytes": 52960,
+      "sha256": "547baeb5f2f32a0595890f1ff68d37e4a02a790f92f03a1cb97ab04b419fa7d2"
+    },
+    "11_tunnermann_reporter_kinetics.svg": {
+      "bytes": 65337,
+      "sha256": "3efcef2ae56073ecc17063b640675fb7a86bc075de62f224493dac0287643d23"
+    }
+  },
+  "script_protocol_sha256": {
+    "scripts\\run_phase_5_5.py": "d9692ff84d02a6c5004e51ab9ea414c3ec38ce566d38afe60d8083e2ffe8b191",
+    "scripts\\phase_5_5_analysis.py": "36c6ff8f03e8da79730c79e9d02cb538aca99d52d9966bf9a403f65de99c4c74",
+    "scripts\\phase_5_5_provenance.py": "d65890a75e81e8bffbcdfa028848a5810b3b96399077b1c3943816bdf096623d",
+    "scripts\\test_phase_5_5.py": "0002f4fee0995763b74fa32ae4bf2ca2db46dd30bb66d33642cdbdb1078e3ebb",
+    "protocols\\phase_5_5\\PHASE_5_5_PROTOCOL.md": "e02896a160c9aef158029a9e1b9f2f171e821355437fb63b735c29065ea7d0ef",
+    "protocols\\phase_5_5\\PHASE_5_5_PROTOCOL_ADDENDUM_v1.1.md": "ddb9f9047c6b0f53a3190ad1c9bff5caa41e2bca3e49138d4d62c0d41923c6d9",
+    "protocols\\phase_5_5\\PHASE_5_5_PROTOCOL_ADDENDUM_v1.2.md": "90d720c95af27e74b018b73cbf2416c7d14880cd08ee5a23723b32d1690d8d97",
+    "protocols\\phase_5_5\\PHASE_5_5_PROTOCOL_ADDENDUM_v1.3.md": "e969fe65280dd64ef66e7720026210afedc35e809e81eb3b4812d76cdc92ae0c",
+    "protocols\\phase_5_5\\frozen_settings.json": "c84e96977c9b397d8b8b1e40ceaa92724e89c4fe2c9adca794ca6052d78c6acc",
+    "protocols\\phase_5_5\\frozen_settings_addendum_v1.2.json": "4f3b9d4034bbeda1b94b925aa7738e1a50f335afafa5dc7c8afd184da2f84feb",
+    "reports\\PHASE_5_5_FINAL_REPORT.md": "5fcdb4f6b2a811416b5863bd92f184c5713ad373e4d7208c9bae51f4a68a90e0",
+    "results\\phase_5_5\\acquisition_manifest.json": "fd3fa2b483034af26022f9b9dc3e3c19d19b861975a2535b60846e175a16d7f6",
+    "results\\phase_5_5\\dataset_registry.json": "e6de27b6a3077de945403dd07a44c252ef627ec27575f0fe74522590ea47315e",
+    "results\\phase_5_5\\source_file_audit.json": "37a82bbc72423ac58cab65e3b388c037e31962c83e47b97f020c4f18403cfc99"
+  },
+  "master_seed": 41769,
+  "bootstrap_resamples": 10000,
+  "perturbation_monte_carlo_replicates": 100,
+  "software": {
+    "python": "3.11.15",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2",
+    "scikit-learn": "1.9.1",
+    "statsmodels": "0.15.0",
+    "requests": "2.34.2"
+  },
+  "limitations": [
+    "No binary transcription calls were supplied in Yang CSVs; Yang event/activity analyses are unavailable.",
+    "Sabat\u00e9 is spatial-only and T\u00fcnnermann transcription-only; no cross-study pooling or experimental mechanism labels.",
+    "Sabat\u00e9 current-record checksum metadata were not independently retrieved; local checksums match older publisher listing for identical filenames."
+  ]
+}

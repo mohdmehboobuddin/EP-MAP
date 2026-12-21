@@ -1,0 +1,4 @@
+Active_Transcribing,Pass_Filter,size,sum,mean
+False,False,33660,5356,0.15912061794414736
+True,False,6122,768,0.12544919960797124
+True,True,538,26,0.048327137546468404

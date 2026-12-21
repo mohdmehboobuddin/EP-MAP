@@ -1,0 +1,23 @@
+
+test_all_negative_has_zero_events (scripts.test_phase_5_3b.TestPhase53B.test_all_negative_has_zero_events) ... ok
+test_batch_and_locus_boundaries_are_not_joined (scripts.test_phase_5_3b.TestPhase53B.test_batch_and_locus_boundaries_are_not_joined) ... ok
+test_calibration_loss_equalizes_three_frozen_blocks (scripts.test_phase_5_3b.TestPhase53B.test_calibration_loss_equalizes_three_frozen_blocks) ... ok
+test_clean_output_directory_initialization (scripts.test_phase_5_3b.TestPhase53B.test_clean_output_directory_initialization) ... ok
+test_conditional_benchmark_executes_all_model_families (scripts.test_phase_5_3b.TestPhase53B.test_conditional_benchmark_executes_all_model_families) ... ok
+test_convergence_output_schema_when_runner_reaches_finalization (scripts.test_phase_5_3b.TestPhase53B.test_convergence_output_schema_when_runner_reaches_finalization) ... ok
+test_ensemble_gate_does_not_force_candidates (scripts.test_phase_5_3b.TestPhase53B.test_ensemble_gate_does_not_force_candidates) ... ok
+test_internal_negative_gap_preserved_but_trailing_excluded (scripts.test_phase_5_3b.TestPhase53B.test_internal_negative_gap_preserved_but_trailing_excluded) ... ok
+test_left_and_right_boundary_censoring (scripts.test_phase_5_3b.TestPhase53B.test_left_and_right_boundary_censoring) ... ok
+test_long_interburst_gap_not_in_duration (scripts.test_phase_5_3b.TestPhase53B.test_long_interburst_gap_not_in_duration) ... ok
+test_missing_and_nonconsecutive_observations_do_not_create_onset (scripts.test_phase_5_3b.TestPhase53B.test_missing_and_nonconsecutive_observations_do_not_create_onset) ... ok
+test_model_selection_is_inner_training_only (scripts.test_phase_5_3b.TestPhase53B.test_model_selection_is_inner_training_only) ... ok
+test_observation_operator_separates_latent_measured_missingness (scripts.test_phase_5_3b.TestPhase53B.test_observation_operator_separates_latent_measured_missingness) ... ok
+test_reporter_tau_changes_only_observation_signal (scripts.test_phase_5_3b.TestPhase53B.test_reporter_tau_changes_only_observation_signal) ... ok
+test_single_positive_duration_and_censor_flag (scripts.test_phase_5_3b.TestPhase53B.test_single_positive_duration_and_censor_flag) ... ok
+test_threshold_never_saturates_silently (scripts.test_phase_5_3b.TestPhase53B.test_threshold_never_saturates_silently) ... ok
+test_timestamp_pairs_do_not_compress_missing_rows (scripts.test_phase_5_3b.TestPhase53B.test_timestamp_pairs_do_not_compress_missing_rows) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.036s
+
+OK

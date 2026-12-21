@@ -1,0 +1,19 @@
+
+test_analytical_constant_hazard_occupancy_and_intensity (scripts.test_phase_5_3c.TestPhase53C.test_analytical_constant_hazard_occupancy_and_intensity) ... ok
+test_causal_reporter_uses_event_time (scripts.test_phase_5_3c.TestPhase53C.test_causal_reporter_uses_event_time) ... ok
+test_clean_output_initialization_and_required_result_schema_after_run (scripts.test_phase_5_3c.TestPhase53C.test_clean_output_initialization_and_required_result_schema_after_run) ... ok
+test_common_random_event_streams_are_reproducible_and_shared (scripts.test_phase_5_3c.TestPhase53C.test_common_random_event_streams_are_reproducible_and_shared) ... ok
+test_empirical_and_simulated_use_same_centered_timestamp_estimator (scripts.test_phase_5_3c.TestPhase53C.test_empirical_and_simulated_use_same_centered_timestamp_estimator) ... ok
+test_event_candidate_boundary_and_nonnegative_rates (scripts.test_phase_5_3c.TestPhase53C.test_event_candidate_boundary_and_nonnegative_rates) ... ok
+test_exact_structural_limits_under_shared_events (scripts.test_phase_5_3c.TestPhase53C.test_exact_structural_limits_under_shared_events) ... ok
+test_population_acf_formula_and_fast_noise_alias (scripts.test_phase_5_3c.TestPhase53C.test_population_acf_formula_and_fast_noise_alias) ... ok
+test_rapid_switching_and_short_on_times (scripts.test_phase_5_3c.TestPhase53C.test_rapid_switching_and_short_on_times) ... ok
+test_shared_ou_reference_downsamples_to_aligned_paths (scripts.test_phase_5_3c.TestPhase53C.test_shared_ou_reference_downsamples_to_aligned_paths) ... ok
+test_short_on_interval_initiations_are_inside_actual_interval (scripts.test_phase_5_3c.TestPhase53C.test_short_on_interval_initiations_are_inside_actual_interval) ... ok
+test_source_file_matches_frozen_phase_5_3b_hash (scripts.test_phase_5_3c.TestPhase53C.test_source_file_matches_frozen_phase_5_3b_hash) ... ok
+test_zero_initiation_and_trajectory_boundary (scripts.test_phase_5_3c.TestPhase53C.test_zero_initiation_and_trajectory_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.815s
+
+OK

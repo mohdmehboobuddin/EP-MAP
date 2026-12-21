@@ -1,0 +1,154 @@
+{
+  "phase": "5.3B",
+  "status": "completed",
+  "master_seed": 41769,
+  "protocol_hashes": {
+    "protocols\\phase_5_3b\\FROZEN_PROTOCOL.md": "712544cd5c92c7e5394a0b48d6fee0b2948ec459d940678e889b6d8fd45235b6",
+    "protocols\\phase_5_3b\\expected_outputs.json": "72cdc8e3f29d71083ad804c08bd56fd877f059cc19a802a84492a74df45143d7",
+    "protocols\\phase_5_3\\frozen_protocol.json": "a1e7a5582a6ee600a08756f5f82196527e7569fbac1e610db3eec624af5ab453",
+    "protocols\\phase_5_3\\parameter_registry.csv": "c269378ea6d5400ace7b78b5294ada1b1fb3620d795f4d0621811dd58a158500"
+  },
+  "analysis_script_hashes": {
+    "scripts\\phase_5_3b_events.py": "d374cef23ddcedabe5dfa4103ea42db95fa03cac74dbf99227bce70717c53df2",
+    "scripts\\phase_5_3b_observation.py": "bf8cb3f5212a9bec889f41fd6419b4604521b14232ad358011f5e251d75cf714",
+    "scripts\\phase_5_3b_simulation.py": "47f732a91def71a2ec92263587590d2e5bb6073a20ff06700a57aa6545be7971",
+    "scripts\\phase_5_3b_spatial.py": "70b65569f1ac496599b2825292773d11adb3e55b4bd95a32c19cef8032af4a69",
+    "scripts\\run_phase_5_3b.py": "7cbb5a546a8360ab0ca6bc8f9ca226904bf47a5d99cbd9709d975ccf4b10f949",
+    "scripts\\test_phase_5_3b.py": "96918007598ff776a3d6066be11d25465c283e2c130e4456379961cbb9596102"
+  },
+  "source_hashes_before": {
+    "data\\raw\\elife-41769-supp6-v1.csv": "9232c13c6f323444a72efc4c3c810148cbd2d21d1a9b1bb5179c620a4fb9d85b"
+  },
+  "source_hashes_verified_unchanged": true,
+  "python": "3.11.15",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2",
+    "scikit-learn": "1.9.1",
+    "statsmodels": "0.15.0",
+    "requests": "2.34.2"
+  },
+  "phase_5_3_prior_validation_batches_reclassified": "previously consulted development diagnostics; not untouched final test set",
+  "outer_external_validation": "unavailable",
+  "phases_started": [
+    "burst_correction",
+    "timestamp_audit",
+    "grouped_inner_cv"
+  ],
+  "source_hashes_after": {
+    "data\\raw\\elife-41769-supp6-v1.csv": "9232c13c6f323444a72efc4c3c810148cbd2d21d1a9b1bb5179c620a4fb9d85b"
+  },
+  "analysis_script_hashes_after": {
+    "scripts\\phase_5_3b_events.py": "d374cef23ddcedabe5dfa4103ea42db95fa03cac74dbf99227bce70717c53df2",
+    "scripts\\phase_5_3b_observation.py": "bf8cb3f5212a9bec889f41fd6419b4604521b14232ad358011f5e251d75cf714",
+    "scripts\\phase_5_3b_simulation.py": "47f732a91def71a2ec92263587590d2e5bb6073a20ff06700a57aa6545be7971",
+    "scripts\\phase_5_3b_spatial.py": "70b65569f1ac496599b2825292773d11adb3e55b4bd95a32c19cef8032af4a69",
+    "scripts\\run_phase_5_3b.py": "7cbb5a546a8360ab0ca6bc8f9ca226904bf47a5d99cbd9709d975ccf4b10f949",
+    "scripts\\test_phase_5_3b.py": "96918007598ff776a3d6066be11d25465c283e2c130e4456379961cbb9596102"
+  },
+  "protocol_hashes_after": {
+    "protocols\\phase_5_3b\\FROZEN_PROTOCOL.md": "712544cd5c92c7e5394a0b48d6fee0b2948ec459d940678e889b6d8fd45235b6",
+    "protocols\\phase_5_3b\\expected_outputs.json": "72cdc8e3f29d71083ad804c08bd56fd877f059cc19a802a84492a74df45143d7",
+    "protocols\\phase_5_3\\frozen_protocol.json": "a1e7a5582a6ee600a08756f5f82196527e7569fbac1e610db3eec624af5ab453",
+    "protocols\\phase_5_3\\parameter_registry.csv": "c269378ea6d5400ace7b78b5294ada1b1fb3620d795f4d0621811dd58a158500"
+  },
+  "script_hashes_unchanged": true,
+  "protocol_hashes_unchanged": true,
+  "test_status": "passed",
+  "test_output": "automated_tests.txt",
+  "required_output_validation": "passed",
+  "required_result_files": [
+    "empirical_targets.json",
+    "burst_event_register.csv",
+    "burst_duration_comparison.csv",
+    "synthetic_burst_correction.csv",
+    "empirical_timestamp_dynamics.csv",
+    "spatial_model_inner_cv.csv",
+    "spatial_model_summary.json",
+    "batch_distance_summaries.csv",
+    "calibration_proposals.csv",
+    "calibration_finalists.csv",
+    "observable_adequacy.csv",
+    "parameter_ensemble_registry.csv",
+    "selected_parameter_vectors.csv",
+    "coupled_dt_convergence.csv",
+    "coupled_dt_convergence_summary.csv",
+    "convergence_metadata.json",
+    "reporter_observation_sensitivity.csv",
+    "empirical_missingness_mask_sensitivity.csv",
+    "conditional_trajectory_comparison.csv",
+    "heldout_development_diagnostics.csv",
+    "execution_manifest.json",
+    "source_hash_verification.json",
+    "automated_tests.txt"
+  ],
+  "required_figure_names": [
+    "burst_duration_correction",
+    "timestamp_acf_msd",
+    "spatial_model_inner_cv",
+    "batch_distance_distributions",
+    "calibration_adequacy",
+    "coupled_dt_convergence",
+    "reporter_persistence_sensitivity",
+    "heldout_development_joint"
+  ],
+  "figure_counts": {
+    "png": 8,
+    "svg": 8
+  },
+  "schema_validation": {
+    "proposal_models": true,
+    "proposal_counts": true,
+    "finalist_models": true,
+    "event_schema": true,
+    "figure_counts": true
+  },
+  "selected_spatial_model": "two_timescale_ou",
+  "selected_spatial_model_cv_uses_only_training_batches": true,
+  "phase_5_4_started": false,
+  "completed_stages": [
+    "burst_event_censor_audit",
+    "timestamp_pair_spatial_diagnostics",
+    "training_only_grouped_spatial_complexity_cv",
+    "64_sobol_plus_8_local_proposals_per_family",
+    "3_seed_96_locus_finalist_evaluations",
+    "adequacy_gating",
+    "reporter_threshold_sensitivity",
+    "empirical_mask_conditional_sensitivity",
+    "conditional_empirical_trajectory_comparison",
+    "coupled_dt_convergence",
+    "prior_holdout_development_diagnostic",
+    "figures",
+    "tests",
+    "source_hash_finalization"
+  ],
+  "postrun_finalization": {
+    "finalizer_script": "scripts/finalize_phase_5_3b_audit.py",
+    "finalizer_script_sha256": "eca517ff794bc31fdff84f81509134c245879bb3f2e4edc38b1114988f3c672f",
+    "upstream_phase_5_3_code_dependency_hashes": {
+      "scripts\\phase_5_3_model_m1.py": "68f99f3501901260ebe9628c8ab79540f0ac1df804d9d73bb9f162ac2dc20089",
+      "scripts\\phase_5_3_model_m2.py": "55435e66f643f2ab5769c87709fc668745d82693d046cfc016af1792aa526bfa",
+      "scripts\\phase_5_3_model_m3.py": "be58e4a816c7e2c2424134ec2dca53c88df060f351888c4215cd60d2b19fa24f",
+      "scripts\\phase_5_3_promoter.py": "c8a83f2edc1e36aa4eab2d9ebece8af0753033dbd220adfe224bc080e389242a"
+    },
+    "report_sha256": "cfaeeb6f0f985a61badd98ae0c023a5b6ebbb0f638267455a67abdc3d027f1a4",
+    "report_summary_sha256": "176b8adc4bbcd4b93deed9226f8360a4498e9e63e028c674f87c08570c5606ce",
+    "selected_spatial_lag_diagnostics_sha256": "3328b883f1323284c1daffb731d896c8e30601f00a127965bbe343beaf75b48d",
+    "threshold_diagnostics_sha256": "0a592d2cb029865095e1fc38dae544a30e1d49b5783ca8d933f27680be24a4ab",
+    "final_test_status": "passed",
+    "final_test_case_count": 17,
+    "additional_output_validation": "passed",
+    "additional_validated_files": [
+      "selected_simulated_spatial_lag_diagnostics.csv",
+      "threshold_diagnostics.csv",
+      "report_summary.json",
+      "automated_tests.txt",
+      "execution_manifest.json",
+      "source_hash_verification.json",
+      "reports\\PHASE_5_3B_FINAL_REPORT.md"
+    ],
+    "phase_5_4_started": false
+  }
+}

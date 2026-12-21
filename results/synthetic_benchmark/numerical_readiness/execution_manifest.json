@@ -1,0 +1,98 @@
+{
+  "phase": "5.3C",
+  "status": "completed",
+  "master_seed": 41769,
+  "source_hash_before": "9232c13c6f323444a72efc4c3c810148cbd2d21d1a9b1bb5179c620a4fb9d85b",
+  "protocol_registry_hashes": {
+    "protocols\\phase_5_3c\\FROZEN_PROTOCOL.md": "b7fbac048d5279358d63009b26670eb292ff58d5f22093d209a7de8c34b87b90",
+    "protocols\\phase_5_3c\\benchmark_parameter_registry.json": "2135226e944b0245a8b8334fb242082da4bb8135e00eb53a0a3a100e3839bfc0",
+    "protocols\\phase_5_3c\\expected_outputs.json": "1d24d845695144aa3fe316df4819b8c6463b8cc771320e4842d23d1b49747074"
+  },
+  "script_hashes_before": {
+    "scripts\\phase_5_3_model_m1.py": "68f99f3501901260ebe9628c8ab79540f0ac1df804d9d73bb9f162ac2dc20089",
+    "scripts\\phase_5_3b_events.py": "d374cef23ddcedabe5dfa4103ea42db95fa03cac74dbf99227bce70717c53df2",
+    "scripts\\phase_5_3b_simulation.py": "47f732a91def71a2ec92263587590d2e5bb6073a20ff06700a57aa6545be7971",
+    "scripts\\phase_5_3c_coupled.py": "9655e1ca82a1b5a097cffbe82fd0dd4d4ad32b8a222c5352fcb4f97d89a79480",
+    "scripts\\phase_5_3c_spatial.py": "5365cee0a526352a8df1a9ffcca0d90a5381677e2253f61306b7f671038630ab",
+    "scripts\\phase_5_3c_visualization.py": "48e16162bb7c0448ce6baf7fab1ff7f5fcc9b16e4c5141a3ec5094f19182fadf",
+    "scripts\\run_phase_5_3c.py": "f9b301a8b2541e5025f5b32b8c34d88b6afc6fa7e3c886fd2808f7e9746e4b61",
+    "scripts\\test_phase_5_3c.py": "07127fec6c25ca46d64a8381ec0936c9ac1a2b215d633529946b07d65a546cb8"
+  },
+  "python": "3.11.15",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2"
+  },
+  "frozen_grid": {
+    "dt_seconds": [
+      0.25,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "paired_replicates": 40,
+    "loci": 24,
+    "burnin_s": 600.0,
+    "window_s": 1800.0,
+    "reporter_tau_s": 60.0
+  },
+  "phase_5_4_started": false,
+  "source_hash_after": "9232c13c6f323444a72efc4c3c810148cbd2d21d1a9b1bb5179c620a4fb9d85b",
+  "source_hashes_verified_unchanged": true,
+  "script_hashes_after": {
+    "scripts\\phase_5_3_model_m1.py": "68f99f3501901260ebe9628c8ab79540f0ac1df804d9d73bb9f162ac2dc20089",
+    "scripts\\phase_5_3b_events.py": "d374cef23ddcedabe5dfa4103ea42db95fa03cac74dbf99227bce70717c53df2",
+    "scripts\\phase_5_3b_simulation.py": "47f732a91def71a2ec92263587590d2e5bb6073a20ff06700a57aa6545be7971",
+    "scripts\\phase_5_3c_coupled.py": "9655e1ca82a1b5a097cffbe82fd0dd4d4ad32b8a222c5352fcb4f97d89a79480",
+    "scripts\\phase_5_3c_spatial.py": "5365cee0a526352a8df1a9ffcca0d90a5381677e2253f61306b7f671038630ab",
+    "scripts\\phase_5_3c_visualization.py": "48e16162bb7c0448ce6baf7fab1ff7f5fcc9b16e4c5141a3ec5094f19182fadf",
+    "scripts\\run_phase_5_3c.py": "f9b301a8b2541e5025f5b32b8c34d88b6afc6fa7e3c886fd2808f7e9746e4b61",
+    "scripts\\test_phase_5_3c.py": "07127fec6c25ca46d64a8381ec0936c9ac1a2b215d633529946b07d65a546cb8"
+  },
+  "protocol_registry_hashes_after": {
+    "protocols\\phase_5_3c\\FROZEN_PROTOCOL.md": "b7fbac048d5279358d63009b26670eb292ff58d5f22093d209a7de8c34b87b90",
+    "protocols\\phase_5_3c\\benchmark_parameter_registry.json": "2135226e944b0245a8b8334fb242082da4bb8135e00eb53a0a3a100e3839bfc0",
+    "protocols\\phase_5_3c\\expected_outputs.json": "1d24d845695144aa3fe316df4819b8c6463b8cc771320e4842d23d1b49747074"
+  },
+  "script_hashes_unchanged": true,
+  "protocol_registry_unchanged": true,
+  "test_status": "passed",
+  "test_count": 13,
+  "required_output_validation": "passed",
+  "required_results": [
+    "spatial_window_diagnostics.csv",
+    "spatial_refinement.json",
+    "spatial_refinement_test.csv",
+    "coupled_convergence_replicates.csv",
+    "coupled_convergence_summary.csv",
+    "initiation_algorithm_comparison.csv",
+    "analytical_rate_validation.csv",
+    "analytical_rate_validation_summary.csv",
+    "regime_A_latent_signatures.csv",
+    "regime_B_gate_audit.csv",
+    "regime_C_limit_tests.json",
+    "spatial_nuisance_sensitivity.csv",
+    "execution_manifest.json",
+    "source_hash_verification.json",
+    "automated_tests.txt"
+  ],
+  "figure_counts": {
+    "png": 6,
+    "svg": 6
+  },
+  "scope": "two-track numerical readiness and benchmark registry preparation only",
+  "coupling": "shared fine spatial trajectories plus common proposal event times/uniform marks across variants and dt; hazard values are piecewise constant at each dt left sample",
+  "post_run_finalization": {
+    "script": "scripts/finalize_phase_5_3c.py",
+    "script_sha256": "f73f0a53ac3687e16eb556c9ba7f865950579b51e1f047af638021eb1ac8ff50",
+    "outputs": [
+      "results/phase_5_3c/timestep_readiness.csv",
+      "results/phase_5_3c/benchmark_readiness.csv",
+      "results/phase_5_3c/report_summary.json",
+      "results/phase_5_3c/initiation_finite_horizon_validation.csv"
+    ],
+    "source_hash_rechecked": true
+  }
+}

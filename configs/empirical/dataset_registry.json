@@ -1,0 +1,137 @@
+{
+  "phase": "5.5",
+  "as_of": "2026-12-16",
+  "status": "local acquisition verified; study-stratified analyses completed; biological replicate constraints retained",
+  "download_budget_bytes": 250000000,
+  "actual_total_bytes": 246670365,
+  "studies": [
+    {
+      "paper": "Yang et al. 2026",
+      "paper_doi": "10.64898/2026.06.21.733446",
+      "record_doi": "10.5281/zenodo.20293143",
+      "record_url": "https://zenodo.org/records/20293143",
+      "license": "CC BY 4.0 (record metadata)",
+      "system": "engineered mouse ESC paired enhancer/promoter fluorescent-label coordinates and MS2 reporter trajectories, per source record/article",
+      "eligibility": "A: paired spatial and continuous reporter signal; no binary call supplied in selected CSVs",
+      "cadence": "nominal 5 s or 0.5 s; independently verified from actual timestamps",
+      "unit": "identifier trajectory; biological replicate ID not present in selected files",
+      "local_files": [
+        {
+          "filename": "0p5s_170kb_None.csv",
+          "path": "data\\raw\\external\\yang_20293143\\0p5s_170kb_None.csv",
+          "bytes": 5827805,
+          "rows": 36672,
+          "columns": 12,
+          "delimiter": ",",
+          "sha256": "1455281ebadd7dbad254ed05c8586caab9747878cc67a181031bc146bf0bae7f",
+          "publisher_md5": "eecc45efb8a48d155ffebb796b073e79",
+          "source_url": "https://zenodo.org/records/20293143/files/0p5s_170kb_None.csv?download=1"
+        },
+        {
+          "filename": "5s_170kb_None.csv",
+          "path": "data\\raw\\external\\yang_20293143\\5s_170kb_None.csv",
+          "bytes": 20338969,
+          "rows": 110925,
+          "columns": 12,
+          "delimiter": ",",
+          "sha256": "261b636fbbff22a5f4c2e6389c5ca66ba9a2ccde71345a9afde46f983c0080b3",
+          "publisher_md5": "9327aaa4399f5ece4beda24af48431bf",
+          "source_url": "https://zenodo.org/records/20293143/files/5s_170kb_None.csv?download=1"
+        },
+        {
+          "filename": "5s_340kb_Ce_Cp_IAA.csv",
+          "path": "data\\raw\\external\\yang_20293143\\5s_340kb_Ce_Cp_IAA.csv",
+          "bytes": 10031292,
+          "rows": 53576,
+          "columns": 12,
+          "delimiter": ",",
+          "sha256": "c8490678fe125c150d32f6486d91b4ce2428d508eb696282e45fc0dc5e736439",
+          "publisher_md5": "c693162cd98a926dfe38c14f4a7c8031",
+          "source_url": "https://zenodo.org/records/20293143/files/5s_340kb_Ce_Cp_IAA.csv?download=1"
+        },
+        {
+          "filename": "5s_340kb_Ce_Cp_noE_None.csv",
+          "path": "data\\raw\\external\\yang_20293143\\5s_340kb_Ce_Cp_noE_None.csv",
+          "bytes": 1625167,
+          "rows": 10860,
+          "columns": 12,
+          "delimiter": ",",
+          "sha256": "fb6a0c683cf01bd3da0e56eebf43c2e8b2f862f0be990d71d8f15f0ab0f65d1d",
+          "publisher_md5": "67b2b6ae8cd23b08d563501aa222fd18",
+          "source_url": "https://zenodo.org/records/20293143/files/5s_340kb_Ce_Cp_noE_None.csv?download=1"
+        },
+        {
+          "filename": "5s_340kb_Ce_Cp_None.csv",
+          "path": "data\\raw\\external\\yang_20293143\\5s_340kb_Ce_Cp_None.csv",
+          "bytes": 31869485,
+          "rows": 168692,
+          "columns": 12,
+          "delimiter": ",",
+          "sha256": "1ade1bc44602bc1ec52e91552567c8392c4f0adbaf011adf3a5130c8f49cbc9e",
+          "publisher_md5": "c93e1b2d8b0afbb9f7c50b674af00b88",
+          "source_url": "https://zenodo.org/records/20293143/files/5s_340kb_Ce_Cp_None.csv?download=1"
+        }
+      ]
+    },
+    {
+      "paper": "Sabat\u00e9 et al. 2025",
+      "paper_doi": "10.1038/s41588-025-02406-9",
+      "record_doi": "10.5281/zenodo.16949930",
+      "record_url": "https://zenodo.org/records/16949930",
+      "license": "not independently verified for this final record",
+      "system": "quality-filtered adjacent TAD-anchor fluorescent-label spatial trajectories; not enhancer-promoter transcription pairs",
+      "eligibility": "B: spatial-only",
+      "cadence": "nominal 9 s and 30 s; independently verified from frame indices and source documentation",
+      "unit": "Track_pair trajectory; biological replicate mapping unavailable",
+      "local_files": [
+        {
+          "filename": "Adjacent_HighFreq_QC.csv",
+          "path": "data\\raw\\external\\sabate_16949930\\Adjacent_HighFreq_QC.csv",
+          "bytes": 4263343,
+          "rows": 14366,
+          "columns": 19,
+          "delimiter": ";",
+          "sha256": "a249af5f38a0b084fb0bc42376d20e4476b0caf05dbf0d1c11fd0f9d3c7d86b4",
+          "publisher_md5": "4789dd2eaeb47d59b1632e8bcd8a5089",
+          "source_url": "https://zenodo.org/records/16949930/files/Adjacent_HighFreq_QC.csv?download=1"
+        },
+        {
+          "filename": "Adjacent_QC.csv",
+          "path": "data\\raw\\external\\sabate_16949930\\Adjacent_QC.csv",
+          "bytes": 3648376,
+          "rows": 12269,
+          "columns": 19,
+          "delimiter": ";",
+          "sha256": "4ae83914fd272904b1933e30867be4d7e0a35a87353596d113565b61de56f923",
+          "publisher_md5": "4a1e3e9bec00489dba1ca3d7c2dbfff7",
+          "source_url": "https://zenodo.org/records/16949930/files/Adjacent_QC.csv?download=1"
+        }
+      ]
+    },
+    {
+      "paper": "T\u00fcnnermann et al. 2026",
+      "paper_doi": "10.1038/s41588-026-02676-x",
+      "record_doi": "10.5281/zenodo.17572944",
+      "record_url": "https://zenodo.org/records/17572944",
+      "license": "CC BY 4.0 (record metadata)",
+      "system": "source-reported transcription reporter trajectories",
+      "eligibility": "C: transcription-only",
+      "cadence": "30 s nominal from source methods; record has frame index but no direct timestamp",
+      "unit": "unique_id track nested in clone; clone not assumed biological replicate",
+      "local_files": [
+        {
+          "filename": "tracks.csv",
+          "path": "data\\raw\\external\\tunnermann_17572944\\tracks.csv",
+          "bytes": 169065928,
+          "rows": 1012941,
+          "columns": 12,
+          "delimiter": ",",
+          "sha256": "c974b157d1d90cfacd89f8796e4c01a0c41110e1c371bef2b2ea3e1cba9af8a2",
+          "publisher_md5": "7ab5ae20dbaf4b503beb3c89e63706c9",
+          "source_url": "https://zenodo.org/records/17572944/files/tracks.csv?download=1"
+        }
+      ]
+    }
+  ],
+  "interpretation": "No external mechanism labels assigned; no pooling of incompatible studies; Yang binary event outputs unavailable from the selected CSV fields."
+}

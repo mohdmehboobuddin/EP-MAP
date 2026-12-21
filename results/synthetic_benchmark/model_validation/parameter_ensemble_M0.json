@@ -1,0 +1,381 @@
+{
+  "rule": "within 10% of best training marginal loss; at least two retained when available",
+  "members": [
+    {
+      "loss": 4.693403681252578,
+      "distance_loss": 0.03858792271505817,
+      "spatial_dynamics_loss": 8.895783052623838,
+      "between_locus_distance_loss": 0.009403528773990614,
+      "distance_dynamics_block": 8.943774504112886,
+      "active_fraction": 0.5542168674698795,
+      "active_fraction_error": 0.3111889790236644,
+      "duration_quantile_loss": 0.17592592592592593,
+      "interburst_quantile_loss": 0.17026835180055402,
+      "promoter_marginal_block": 0.4430328583922706,
+      "frame_fraction": 0.021352074966532797,
+      "distance_quantiles_um": {
+        "0": 0.006022640086030893,
+        "0.1": 0.13937665066369082,
+        "0.25": 0.20134998432768278,
+        "0.5": 0.28593908797937906,
+        "0.75": 0.3867218688097744,
+        "0.9": 0.5031976784213452,
+        "1": 1.1648656878035244
+      },
+      "event_stats": {
+        "n_events": 196,
+        "duration_median_s": 60.0,
+        "duration_mean_s": 203.41836734693877,
+        "duration_quantiles_s": {
+          "0.25": 30.0,
+          "0.5": 60.0,
+          "0.75": 210.0
+        },
+        "interburst_median_s": 450.0,
+        "interburst_quantiles_s": {
+          "0.25": 210.0,
+          "0.5": 450.0,
+          "0.75": 742.5
+        }
+      },
+      "threshold_training_sim": 0.9200445414277894,
+      "seed_label": "calibration:M0:1",
+      "variant": "M0",
+      "initialization": 1,
+      "parameters": {
+        "k0": 0.0031744249588810205,
+        "koff": 0.006410469770505141,
+        "lambda_init": 0.004788009556908571
+      }
+    },
+    {
+      "loss": 4.719241059729554,
+      "distance_loss": 0.02721375684770221,
+      "spatial_dynamics_loss": 8.948559449165577,
+      "between_locus_distance_loss": 0.008379826603025962,
+      "distance_dynamics_block": 8.984153032616305,
+      "active_fraction": 0.5461847389558233,
+      "active_fraction_error": 0.30315685050960817,
+      "duration_quantile_loss": 0.16724537037037038,
+      "interburst_quantile_loss": 0.1951796404615279,
+      "promoter_marginal_block": 0.45432908684280315,
+      "frame_fraction": 0.021352074966532797,
+      "distance_quantiles_um": {
+        "0": 0.008423407270953762,
+        "0.1": 0.1337532048062224,
+        "0.25": 0.19426728942244317,
+        "0.5": 0.2770580999905006,
+        "0.75": 0.37988486840506897,
+        "0.9": 0.49602731625185836,
+        "1": 1.3506193817511434
+      },
+      "event_stats": {
+        "n_events": 192,
+        "duration_median_s": 60.0,
+        "duration_mean_s": 181.71875,
+        "duration_quantiles_s": {
+          "0.25": 30.0,
+          "0.5": 60.0,
+          "0.75": 187.5
+        },
+        "interburst_median_s": 420.0,
+        "interburst_quantiles_s": {
+          "0.25": 240.0,
+          "0.5": 420.0,
+          "0.75": 637.5
+        }
+      },
+      "threshold_training_sim": 10.659700401296742,
+      "seed_label": "calibration:M0:8",
+      "variant": "M0",
+      "initialization": 8,
+      "parameters": {
+        "k0": 0.001852144774921547,
+        "koff": 0.0005418405060303434,
+        "lambda_init": 0.11396001758929052
+      }
+    },
+    {
+      "loss": 4.7477243160092835,
+      "distance_loss": 0.044426009643866025,
+      "spatial_dynamics_loss": 8.654254679208933,
+      "between_locus_distance_loss": 0.0039781786851510546,
+      "distance_dynamics_block": 8.702658867537949,
+      "active_fraction": 0.6546184738955824,
+      "active_fraction_error": 0.4115905854493672,
+      "duration_quantile_loss": 0.2708333333333333,
+      "interburst_quantile_loss": 0.3525496211167327,
+      "promoter_marginal_block": 0.7927897644806189,
+      "frame_fraction": 0.021352074966532797,
+      "distance_quantiles_um": {
+        "0": 0.013164188266981874,
+        "0.1": 0.1413359123050338,
+        "0.25": 0.20403093444674847,
+        "0.5": 0.28504586928447556,
+        "0.75": 0.387365807563505,
+        "0.9": 0.5046257437553655,
+        "1": 1.280615665834059
+      },
+      "event_stats": {
+        "n_events": 228,
+        "duration_median_s": 30.0,
+        "duration_mean_s": 207.76315789473685,
+        "duration_quantiles_s": {
+          "0.25": 30.0,
+          "0.5": 30.0,
+          "0.75": 180.0
+        },
+        "interburst_median_s": 510.0,
+        "interburst_quantiles_s": {
+          "0.25": 240.0,
+          "0.5": 510.0,
+          "0.75": 840.0
+        }
+      },
+      "threshold_training_sim": 1.175049891668671,
+      "seed_label": "calibration:M0:3",
+      "variant": "M0",
+      "initialization": 3,
+      "parameters": {
+        "k0": 0.003409334303896294,
+        "koff": 6.312519261279368e-05,
+        "lambda_init": 0.003840119941111956
+      }
+    },
+    {
+      "loss": 4.7765019780945215,
+      "distance_loss": 0.03396413483161608,
+      "spatial_dynamics_loss": 8.805663344348906,
+      "between_locus_distance_loss": 0.007159818151325951,
+      "distance_dynamics_block": 8.846787297331847,
+      "active_fraction": 0.5783132530120482,
+      "active_fraction_error": 0.335285364565833,
+      "duration_quantile_loss": 0.17592592592592593,
+      "interburst_quantile_loss": 0.4178744572392268,
+      "promoter_marginal_block": 0.7062166588571963,
+      "frame_fraction": 0.021352074966532797,
+      "distance_quantiles_um": {
+        "0": 0.01290325174271312,
+        "0.1": 0.1366743889473676,
+        "0.25": 0.19661142099117046,
+        "0.5": 0.280073556137976,
+        "0.75": 0.38357437481657697,
+        "0.9": 0.4996405501968576,
+        "1": 1.443673165926486
+      },
+      "event_stats": {
+        "n_events": 193,
+        "duration_median_s": 60.0,
+        "duration_mean_s": 197.40932642487047,
+        "duration_quantiles_s": {
+          "0.25": 30.0,
+          "0.5": 60.0,
+          "0.75": 210.0
+        },
+        "interburst_median_s": 465.0,
+        "interburst_quantiles_s": {
+          "0.25": 277.5,
+          "0.5": 465.0,
+          "0.75": 900.0
+        }
+      },
+      "threshold_training_sim": 4.4486171911407935,
+      "seed_label": "calibration:M0:5",
+      "variant": "M0",
+      "initialization": 5,
+      "parameters": {
+        "k0": 0.004592652270702752,
+        "koff": 0.00028946882541465283,
+        "lambda_init": 0.03476670152131964
+      }
+    },
+    {
+      "loss": 4.805696650150502,
+      "distance_loss": 0.0398469912807342,
+      "spatial_dynamics_loss": 8.756046480017636,
+      "between_locus_distance_loss": 0.011849705782770352,
+      "distance_dynamics_block": 8.807743177081141,
+      "active_fraction": 0.5903614457831325,
+      "active_fraction_error": 0.3473335573369174,
+      "duration_quantile_loss": 0.20370370370370372,
+      "interburst_quantile_loss": 0.47930581946384015,
+      "promoter_marginal_block": 0.8036501232198616,
+      "frame_fraction": 0.021352074966532797,
+      "distance_quantiles_um": {
+        "0": 0.01183738764254129,
+        "0.1": 0.13933614310703066,
+        "0.25": 0.19963818208035777,
+        "0.5": 0.2806405623530216,
+        "0.75": 0.3836280790041923,
+        "0.9": 0.4921023372926652,
+        "1": 1.2585932284725156
+      },
+      "event_stats": {
+        "n_events": 201,
+        "duration_median_s": 60.0,
+        "duration_mean_s": 204.62686567164178,
+        "duration_quantiles_s": {
+          "0.25": 30.0,
+          "0.5": 60.0,
+          "0.75": 240.0
+        },
+        "interburst_median_s": 510.0,
+        "interburst_quantiles_s": {
+          "0.25": 285.0,
+          "0.5": 510.0,
+          "0.75": 705.0
+        }
+      },
+      "threshold_training_sim": 3.3475326870933304,
+      "seed_label": "calibration:M0:7",
+      "variant": "M0",
+      "initialization": 7,
+      "parameters": {
+        "k0": 0.00762893394536969,
+        "koff": 0.002399240614994537,
+        "lambda_init": 0.024573326024178253
+      }
+    },
+    {
+      "loss": 4.806587851208813,
+      "distance_loss": 0.028959742617705266,
+      "spatial_dynamics_loss": 9.073368544214905,
+      "between_locus_distance_loss": 0.0072806615288442235,
+      "distance_dynamics_block": 9.109608948361453,
+      "active_fraction": 0.5421686746987951,
+      "active_fraction_error": 0.29914078625258,
+      "duration_quantile_loss": 0.3148148148148148,
+      "interburst_quantile_loss": 0.09926672924154667,
+      "promoter_marginal_block": 0.5035667540561732,
+      "frame_fraction": 0.021352074966532797,
+      "distance_quantiles_um": {
+        "0": 0.00774525218529153,
+        "0.1": 0.13858442013956296,
+        "0.25": 0.20050505304876526,
+        "0.5": 0.28122507638471467,
+        "0.75": 0.38382676949967737,
+        "0.9": 0.49879089597980486,
+        "1": 1.3181395443990702
+      },
+      "event_stats": {
+        "n_events": 234,
+        "duration_median_s": 60.0,
+        "duration_mean_s": 227.82051282051282,
+        "duration_quantiles_s": {
+          "0.25": 30.0,
+          "0.5": 60.0,
+          "0.75": 300.0
+        },
+        "interburst_median_s": 390.0,
+        "interburst_quantiles_s": {
+          "0.25": 210.0,
+          "0.5": 390.0,
+          "0.75": 630.0
+        }
+      },
+      "threshold_training_sim": 0.5793867197419639,
+      "seed_label": "calibration:M0:9",
+      "variant": "M0",
+      "initialization": 9,
+      "parameters": {
+        "k0": 0.000567155656892823,
+        "koff": 5.6163306573585485e-05,
+        "lambda_init": 0.0011292266415738855
+      }
+    },
+    {
+      "loss": 4.881110785385284,
+      "distance_loss": 0.03283721955687933,
+      "spatial_dynamics_loss": 8.920245661189758,
+      "between_locus_distance_loss": 0.0031709158792851164,
+      "distance_dynamics_block": 8.956253796625923,
+      "active_fraction": 0.6184738955823293,
+      "active_fraction_error": 0.3754460071361142,
+      "duration_quantile_loss": 0.2708333333333333,
+      "interburst_quantile_loss": 0.39417473653686197,
+      "promoter_marginal_block": 0.8059677741446464,
+      "frame_fraction": 0.021352074966532797,
+      "distance_quantiles_um": {
+        "0": 0.00935313676679235,
+        "0.1": 0.13674142446716378,
+        "0.25": 0.19895913118348096,
+        "0.5": 0.28250300914904725,
+        "0.75": 0.38690398755295075,
+        "0.9": 0.5076203306050089,
+        "1": 1.2776241583459393
+      },
+      "event_stats": {
+        "n_events": 204,
+        "duration_median_s": 30.0,
+        "duration_mean_s": 197.2058823529412,
+        "duration_quantiles_s": {
+          "0.25": 30.0,
+          "0.5": 30.0,
+          "0.75": 180.0
+        },
+        "interburst_median_s": 480.0,
+        "interburst_quantiles_s": {
+          "0.25": 270.0,
+          "0.5": 480.0,
+          "0.75": 840.0
+        }
+      },
+      "threshold_training_sim": 2.85704825228088,
+      "seed_label": "calibration:M0:0",
+      "variant": "M0",
+      "initialization": 0,
+      "parameters": {
+        "k0": 0.0028635165650401605,
+        "koff": 0.0001138503519962225,
+        "lambda_init": 0.017605038125159157
+      }
+    },
+    {
+      "loss": 5.006024875259342,
+      "distance_loss": 0.03940519304208906,
+      "spatial_dynamics_loss": 8.943113196738137,
+      "between_locus_distance_loss": 0.01538046919564172,
+      "distance_dynamics_block": 8.997898858975867,
+      "active_fraction": 0.3333333333333333,
+      "active_fraction_error": 0.09030544488711817,
+      "duration_quantile_loss": 0.9166666666666666,
+      "interburst_quantile_loss": 0.08932915149988936,
+      "promoter_marginal_block": 1.0141508915428163,
+      "frame_fraction": 0.021352074966532797,
+      "distance_quantiles_um": {
+        "0": 0.002804196242363488,
+        "0.1": 0.13905378609066948,
+        "0.25": 0.2019142115929922,
+        "0.5": 0.2869288747792447,
+        "0.75": 0.3875755482332708,
+        "0.9": 0.49434159609300476,
+        "1": 1.2611845741286498
+      },
+      "event_stats": {
+        "n_events": 183,
+        "duration_median_s": 180.0,
+        "duration_mean_s": 265.24590163934425,
+        "duration_quantiles_s": {
+          "0.25": 30.0,
+          "0.5": 180.0,
+          "0.75": 450.0
+        },
+        "interburst_median_s": 375.0,
+        "interburst_quantiles_s": {
+          "0.25": 210.0,
+          "0.5": 375.0,
+          "0.75": 600.0
+        }
+      },
+      "threshold_training_sim": 0.896925545752188,
+      "seed_label": "calibration:M0:10",
+      "variant": "M0",
+      "initialization": 10,
+      "parameters": {
+        "k0": 0.0002697921418846568,
+        "koff": 0.0003152423858640145,
+        "lambda_init": 0.0054830621061943
+      }
+    }
+  ]
+}

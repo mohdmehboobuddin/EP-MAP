@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite EP-MAP and, when appropriate, the associated manuscript, From chromatin encounters to transcriptional bursts: The biophysics of enhancer-promoter communication. No publication DOI is assigned in this file."
+title: "EP-MAP: Enhancer–Promoter Mechanistic Assessability Platform"
+url: "https://github.com/mohdmehboobuddin/EP-MAP"
+authors:
+  - family-names: Uddin
+    given-names: "Mohd Mehboob"
+type: software

@@ -1,0 +1,16 @@
+cadence_s,noise_sd_nm_per_axis,extra_missing_fraction,reporter_tau_s,missingness_pattern,condition_tags,condition_id
+1,0.0,0.0,30.0,uniform,reporter_persistence_axis,COND000
+1,0.0,0.0,60.0,uniform,cadence_axis|coordinate_noise_axis|missingness_axis|reporter_persistence_axis|tier2_high_information,COND001
+1,0.0,0.0,120.0,uniform,reporter_persistence_axis,COND002
+1,0.0,0.0,180.0,uniform,reporter_persistence_axis,COND003
+1,0.0,0.2,60.0,uniform,missingness_axis,COND005
+1,0.0,0.4,60.0,uniform,missingness_axis,COND006
+1,50.0,0.0,60.0,uniform,coordinate_noise_axis,COND009
+1,100.0,0.0,60.0,uniform,coordinate_noise_axis,COND010
+1,200.0,0.0,60.0,uniform,coordinate_noise_axis,COND011
+30,0.0,0.0,60.0,uniform,cadence_axis|combined_grid,COND014
+30,100.0,0.4,60.0,uniform,combined_grid,COND024
+120,0.0,0.0,60.0,uniform,cadence_axis|combined_grid,COND034
+120,100.0,0.4,60.0,uniform,combined_grid,COND042
+300,0.0,0.0,60.0,uniform,cadence_axis|combined_grid,COND043
+300,100.0,0.4,60.0,uniform,combined_grid,COND051

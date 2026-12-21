@@ -1,0 +1,48 @@
+{
+  "phase": "5.3",
+  "protocol_version": "1.0-frozen",
+  "frozen_before_model_comparison": true,
+  "master_seed": 41769,
+  "seed_derivation": "first 32 bits of SHA-256(master_seed || stable experiment label)",
+  "condition": "Sox2-MS2_ESC",
+  "primary_source": "data/raw/elife-41769-supp6-v1.csv",
+  "training_batches": ["Batch72", "Batch73", "Batch75", "Batch78", "Batch80"],
+  "heldout_batches": ["Batch82", "Batch86"],
+  "dt_seconds": 1.0,
+  "dt_convergence_seconds": [0.5, 1.0, 2.0],
+  "burn_in_seconds": 600,
+  "observed_window_seconds": 1800,
+  "sampling_interval_seconds": 30,
+  "model_families": ["M0", "M1", "M2a", "M2b", "M3"],
+  "chromatin_process": {
+    "primary": "hierarchical multivariate OU with locus means",
+    "extension": "shared two-timescale OU if one-timescale fit fails prespecified autocorrelation diagnostics",
+    "distance": "Euclidean norm of corrected relative XYZ vector",
+    "units": {"position": "micrometre", "time": "second", "L": "micrometre/sqrt(second)"}
+  },
+  "promoter": {
+    "architecture": "two-state OFF/ON CTMC",
+    "transition_probability": "exact two-state CTMC transition matrix for piecewise-constant kon,koff",
+    "initiation": "Poisson(lambda_init*dt) conditional on ON"
+  },
+  "reporter": {
+    "kernel": "causal exponential residence kernel",
+    "status": "phenomenological; not Sox2 construct-specific calibrated kinetics",
+    "signal_classifier": "training-only threshold matching training Pass_Filter fraction; frozen for heldout"
+  },
+  "calibration": {
+    "training_targets": ["distance quantiles", "coordinate/distance autocorrelation", "MSD", "between-locus variation", "locus Active_Transcribing prevalence", "frame Pass_Filter fraction", "candidate burst interval durations", "inter-burst intervals"],
+    "heldout_targets": ["marginal calibration", "paired positive-minus-negative distance effect", "active-minus-inactive distance", "event-aligned distances", "lagged distance-signal association"],
+    "marginal_loss_block_weights": {"distance_dynamics": 1.0, "promoter_marginals": 1.0},
+    "weight_sensitivity_multipliers": [0.5, 1.0, 2.0],
+    "initializations_per_variant": 12,
+    "ensemble_rule": "retain finite-loss starts within 10 percent of the minimum when at least two qualify"
+  },
+  "parameter_provenance": {
+    "empirical_derived": ["focal cohort distance and trajectory summaries", "training transcription marginals", "training batch mask patterns"],
+    "literature_supported_form_only": ["CTMC promoter switching", "causal MS2 signal convolution/kernel", "OU as a tractable Gaussian baseline process"],
+    "hypothetical_sensitivity": ["all mechanistic hazards and couplings", "contact transition radius and width", "hub switching rates", "priming rate/decay", "reporter exponential tau", "added coordinate noise"]
+  },
+  "observation_modes": ["none", "empirical_training_mask_resampled", "uniform_additional_missingness", "hypothetical_structured_missingness", "hypothetical_relative_XYZ_noise"],
+  "forbidden_scope": ["Phase 5.4 mechanism recovery benchmark", "mechanism classifier", "GPU simulation", "large microscopy archive"]
+}

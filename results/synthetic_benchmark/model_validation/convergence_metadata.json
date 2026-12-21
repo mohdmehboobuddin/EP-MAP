@@ -1,0 +1,31 @@
+{
+  "dt_grid_s": [
+    0.5,
+    1.0,
+    2.0,
+    0.25
+  ],
+  "quarter_second_pilot_triggered": true,
+  "replicates_per_model_step": 3,
+  "loci_per_simulation": 24,
+  "burnin_s": 600,
+  "window_s": 600,
+  "comparison_tolerances": {
+    "latent_promoter_occupancy": 0.03,
+    "initiation_rate_per_locus_second": 0.1,
+    "close_encounter_occupancy_100nm": 0.03,
+    "close_encounter_median_duration_s": 1.0,
+    "hub_occupancy": 0.03,
+    "hub_duration_median_s": 1.0,
+    "priming_mean": 0.03,
+    "reporter_q50": 0.1,
+    "reporter_q90": 0.1,
+    "observed_active_locus_fraction": 0.03,
+    "burst_duration_median_s": 30.0,
+    "paired_distance_effect_nm": 20.0
+  },
+  "monte_carlo_uncertainty": "SD across three replicate seed labels; numerical differences are reported separately",
+  "initiation_discretization": "Poisson(lambda*dt) conditional on state at beginning of each step; exact CTMC promoter transition follows. Compared as dt varies.",
+  "close_encounter_proxy_threshold_um": 0.1,
+  "close_encounter_interpretation": "fluorescent-label separation proxy, not molecular contact"
+}

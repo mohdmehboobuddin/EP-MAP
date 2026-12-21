@@ -1,0 +1,16 @@
+model,dt_seconds,metrics_within_tolerance,metrics_outside_tolerance,metrics_inconclusive,inconclusive_metrics,n_paired_replicates_min,interpretation
+M0,0.5,13,0,0,,27,Paired timestep comparison using common fine spatial paths and shared event proposals; not biological validation.
+M0,1.0,13,0,0,,27,Paired timestep comparison using common fine spatial paths and shared event proposals; not biological validation.
+M0,2.0,13,0,0,,27,Paired timestep comparison using common fine spatial paths and shared event proposals; not biological validation.
+M1,0.5,12,0,1,active_inactive_distance_effect_nm,0,Paired timestep comparison using common fine spatial paths and shared event proposals; not biological validation.
+M1,1.0,12,0,1,active_inactive_distance_effect_nm,0,Paired timestep comparison using common fine spatial paths and shared event proposals; not biological validation.
+M1,2.0,12,0,1,active_inactive_distance_effect_nm,0,Paired timestep comparison using common fine spatial paths and shared event proposals; not biological validation.
+M2a,0.5,13,0,0,,4,Paired timestep comparison using common fine spatial paths and shared event proposals; not biological validation.
+M2a,1.0,13,0,0,,4,Paired timestep comparison using common fine spatial paths and shared event proposals; not biological validation.
+M2a,2.0,13,0,0,,4,Paired timestep comparison using common fine spatial paths and shared event proposals; not biological validation.
+M2b,0.5,12,0,1,active_inactive_distance_effect_nm,1,Paired timestep comparison using common fine spatial paths and shared event proposals; not biological validation.
+M2b,1.0,11,0,2,hub_duration_median_s|active_inactive_distance_effect_nm,1,Paired timestep comparison using common fine spatial paths and shared event proposals; not biological validation.
+M2b,2.0,11,0,2,hub_duration_median_s|active_inactive_distance_effect_nm,1,Paired timestep comparison using common fine spatial paths and shared event proposals; not biological validation.
+M3,0.5,12,0,1,active_inactive_distance_effect_nm,1,Paired timestep comparison using common fine spatial paths and shared event proposals; not biological validation.
+M3,1.0,12,0,1,active_inactive_distance_effect_nm,1,Paired timestep comparison using common fine spatial paths and shared event proposals; not biological validation.
+M3,2.0,12,0,1,active_inactive_distance_effect_nm,1,Paired timestep comparison using common fine spatial paths and shared event proposals; not biological validation.

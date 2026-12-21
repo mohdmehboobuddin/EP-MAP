@@ -1,0 +1,34 @@
+{
+  "required_results": [
+    "spatial_window_diagnostics.csv",
+    "spatial_refinement.json",
+    "spatial_refinement_test.csv",
+    "coupled_convergence_replicates.csv",
+    "coupled_convergence_summary.csv",
+    "initiation_algorithm_comparison.csv",
+    "analytical_rate_validation.csv",
+    "analytical_rate_validation_summary.csv",
+    "regime_A_latent_signatures.csv",
+    "regime_B_gate_audit.csv",
+    "regime_C_limit_tests.json",
+    "spatial_nuisance_sensitivity.csv",
+    "execution_manifest.json",
+    "source_hash_verification.json",
+    "automated_tests.txt"
+  ],
+  "required_figures": [
+    "finite_window_acf_diagnostic",
+    "spatial_refinement",
+    "coupled_step_differences",
+    "initiation_occupancy_validation",
+    "regime_A_latent_signatures",
+    "spatial_nuisance_aliasing"
+  ],
+  "formats": ["png", "svg"],
+  "models": ["M0", "M1", "M2a", "M2b", "M3"],
+  "integration_steps_s": [0.25, 0.5, 1.0, 2.0],
+  "paired_replicates": 40,
+  "loci_per_replicate": 24,
+  "required_tests": 13,
+  "synthetic_benchmark_preliminary_started": false
+}

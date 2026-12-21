@@ -1,0 +1,35 @@
+{
+  "phase": "5.5",
+  "protocol_version": "1.0",
+  "frozen_local_date": "2026-12-16",
+  "master_seed": 41769,
+  "initial_download_byte_cap": 250000000,
+  "frozen_data_files": {
+    "yang": [
+      "5s_340kb_Ce_Cp_None.csv",
+      "5s_340kb_Ce_Cp_IAA.csv",
+      "5s_340kb_Ce_Cp_noE_None.csv",
+      "5s_170kb_None.csv"
+    ],
+    "tunnermann": ["tracks.csv"],
+    "sabate_v2": ["Adjacent_HighFreq_QC.csv", "Adjacent_QC.csv"]
+  },
+  "expected_sizes_mb_decimal": {
+    "yang_four_csvs": 63.8,
+    "tunnermann_tracks_csv": 169.1,
+    "sabate_two_qc_csvs": 7.9,
+    "expected_total": 240.8
+  },
+  "excluded_due_to_budget": ["5s_85kb_None.csv"],
+  "temporal_sampling_seconds": {
+    "yang_5s": [5, 10, 15, 30, 60, 120, 300],
+    "sabate_9s_compatible": [9, 18, 27, 36, 54, 90, 180, 270],
+    "sabate_30s": [30, 60, 90, 120, 150, 300],
+    "tunnermann_30s": [30, 60, 90, 120, 150, 180, 300]
+  },
+  "additional_coordinate_noise_nm_per_axis": [0, 25, 50, 100, 200],
+  "additional_missingness_fraction": [0, 0.2, 0.4, 0.5],
+  "bootstrap_resamples": 10000,
+  "monte_carlo_replicates_minimum": 100,
+  "integrated_framework_started": false
+}

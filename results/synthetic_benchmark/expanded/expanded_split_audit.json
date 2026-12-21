@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "problems": [],
+  "n_groups": 93,
+  "group_partition_counts": {
+    "A|test": 36,
+    "A|train": 45,
+    "A|validation": 12
+  }
+}

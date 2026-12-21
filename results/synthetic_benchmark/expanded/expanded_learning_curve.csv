@@ -1,0 +1,6 @@
+training_fraction,n_training_groups,n_test_groups,classifier,balanced_accuracy,macro_f1
+0.2,9,36,hist_gradient_boosting,0.6555555555555556,0.6445668956397075
+0.4,18,36,hist_gradient_boosting,0.6777777777777778,0.6606585923228827
+0.6,27,36,hist_gradient_boosting,0.65,0.6320783335718227
+0.8,36,36,hist_gradient_boosting,0.6888888888888889,0.6616084483085498
+1.0,45,36,hist_gradient_boosting,0.6944444444444444,0.671775966316614

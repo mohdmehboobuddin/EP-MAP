@@ -1,0 +1,6 @@
+condition_id,comparison,comparison_id,classifier,C,validation_macro_f1,balanced_accuracy,macro_f1,precision_a,precision_b,recall_a,recall_b,confusion_a_a,confusion_a_b,confusion_b_a,confusion_b_b,group_ci_low,group_ci_high,hierarchical_ci_low,hierarchical_ci_high,n_test_groups,n_test_configurations,n_test_datasets,chance_baseline
+COND001,M0_vs_M1,M1_kc0_vs_M0,regularized_logistic,0.1,0.3333333333333333,0.5,0.3333333333333333,0.5,0.0,1.0,0.0,6,0,6,0,0.5,0.5,,,6,1,12,0.5
+COND001,M0_vs_M2a,M2a_kh0_vs_M0,regularized_logistic,0.1,0.3333333333333333,0.5,0.3333333333333333,0.5,0.0,1.0,0.0,6,0,6,0,0.5,0.5,,,6,1,12,0.5
+COND001,M2a_vs_M2b,M2b_qcontact0_vs_M2a,regularized_logistic,0.1,0.3333333333333333,0.5,0.3333333333333333,0.5,0.0,1.0,0.0,6,0,6,0,0.5,0.5,,,6,1,12,0.5
+COND001,M0_vs_M3,M3_kp0_vs_M0,regularized_logistic,0.1,0.3333333333333333,0.5,0.3333333333333333,0.5,0.0,1.0,0.0,6,0,6,0,0.5,0.5,,,6,1,12,0.5
+COND001,M0_vs_M3,M3_km0_vs_M0,regularized_logistic,0.1,0.3333333333333333,0.5,0.3333333333333333,0.5,0.0,1.0,0.0,6,0,6,0,0.5,0.5,,,6,1,12,0.5

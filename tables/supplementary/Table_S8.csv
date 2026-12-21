@@ -1,0 +1,10 @@
+﻿Experimental dataset,Observable,Experimental value,Synthetic median,Synthetic 5th–95th percentile
+"Yang 340 kb control, 5 s",Mean distance (nm),185.34,312.04,281.69–433.37
+"Yang 340 kb RAD21 depletion, 5 s",Mean distance (nm),474.25,312.04,281.69–433.37
+"Yang 340 kb enhancer deletion, 5 s",Mean distance (nm),201.07,312.04,281.69–433.37
+"Yang 170 kb control, 5 s",Mean distance (nm),214.95,312.04,281.69–433.37
+"Yang 170 kb control, 0.5 s",Mean distance (nm),231.72,312.04,281.69–433.37
+"Sabaté adjacent, 9 s",Mean distance (nm),247.91,312.04,281.69–433.37
+"Sabaté adjacent, 30 s",Mean distance (nm),232.92,312.04,281.69–433.37
+"Tünnermann, all clones",Positive-frame fraction,0.0138,0.5048,0.1955–0.8252
+"Tünnermann, all clones",Active-track fraction,0.1222,1.0000,0.8750–1.0000

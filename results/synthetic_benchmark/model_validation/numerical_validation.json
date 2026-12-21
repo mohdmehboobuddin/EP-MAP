@@ -1,0 +1,21 @@
+{
+  "seed": 41769,
+  "ctmc_transition_formula": "P01=kon/(kon+koff)*(1-exp(-(kon+koff)*dt)); P10=koff/(kon+koff)*(1-exp(-(kon+koff)*dt))",
+  "ctmc_probability_bound_verified": true,
+  "analytical_stationary_occupancy_test_target": 0.4,
+  "exact_ou_lag_correlation_by_step": {
+    "0.5": 0.9411498120899366,
+    "1.0": 0.9006128961043375,
+    "2.0": 0.8525864648748513
+  },
+  "dt_step_convergence": "OU and two-state CTMC transitions use exact piecewise-constant transition laws at requested dt; priming update is exact for frozen distance input. Full coupled .5/1/2 s trajectory convergence was not run; initiation timing uses the 1 s grid and priming assumes distance frozen over each step.",
+  "priming_bounds_by_formula": "[0,1] invariant under frozen-input exact update",
+  "reproducibility_seed_derivation": "SHA256(41769:label), first 32 bits",
+  "zero_additional_observation_noise_identity": true,
+  "simulation_units": {
+    "position": "um",
+    "time": "s",
+    "hazards": "s^-1",
+    "reporter_signal": "arbitrary normalized units"
+  }
+}

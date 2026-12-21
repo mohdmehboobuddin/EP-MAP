@@ -1,0 +1,16 @@
+﻿Parameter,Value
+Regulatory model families,5
+Total base groups,93
+Training groups,45
+Validation groups,12
+Test groups,36
+Training parameter configurations,15
+Validation parameter configurations,3
+Test parameter configurations,9
+Loci per cohort,24
+Observation duration,"1,800 s"
+Numerical integration interval,0.25 s
+Observation conditions,15
+Primary five-family test datasets,180
+Test datasets per pairwise comparison,72
+Master random seed,41769

@@ -1,0 +1,5 @@
+feature_comparison,balanced_accuracy_difference_percentage_points,configuration_hierarchical_95_ci_low_pp,configuration_hierarchical_95_ci_high_pp,paired_test_groups,held_out_configurations,analysis_note
+Joint vs transcription without direct activity features,6.66666666667,0.555555555556,12.7777777778,36,9,Prespecified paired modality sensitivity
+Joint vs spatial only,46.1111111111,37.2222222222,55.0138888889,36,9,Prespecified paired modality sensitivity
+Joint-temporal vs joint,7.77777777778,3.33333333333,12.2222222222,36,9,Prespecified paired modality sensitivity
+Joint vs transcription only (post hoc),6.11111111111,-1.11111111111,13.3333333333,36,9,Post hoc direct joint vs transcription-only contrast

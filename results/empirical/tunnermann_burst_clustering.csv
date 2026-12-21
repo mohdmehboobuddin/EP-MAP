@@ -1,0 +1,6 @@
+clone,tracks,active_tracks,active_track_fraction,events_total,events_per_track_mean,events_per_track_median,fraction_tracks_with_2plus_events,event_count_dispersion_variance_to_mean,interpretation
+5E10,2980,69,0.023154362416107382,143,0.04798657718120805,0.0,0.008389261744966443,3.9743261102777723,"descriptive clustering proxy from source-processed binary calls; track-level, not biological replicate inference"
+5F11,2432,222,0.0912828947368421,584,0.24013157894736842,0.0,0.04481907894736842,5.66973397271544,"descriptive clustering proxy from source-processed binary calls; track-level, not biological replicate inference"
+5G3,1330,292,0.21954887218045113,1021,0.7676691729323308,0.0,0.12706766917293233,7.187784147647337,"descriptive clustering proxy from source-processed binary calls; track-level, not biological replicate inference"
+5G7,1679,419,0.2495533055390113,1406,0.8374032162001191,0.0,0.15306730196545562,5.994047306198361,"descriptive clustering proxy from source-processed binary calls; track-level, not biological replicate inference"
+6G3,2007,0,0.0,0,0.0,0.0,0.0,,"descriptive clustering proxy from source-processed binary calls; track-level, not biological replicate inference"

@@ -1,0 +1,5 @@
+﻿Dataset,Nominal sampling interval,Spatial coordinates,Processed binary transcriptional calls,Continuous reporter measurements
+Alexander et al.,30 s,Available,Available,Available
+Tünnermann et al.,30 s,Unavailable,Available,Available in processed records
+Yang et al.,0.5 and 5 s,Available,Unavailable in selected files,Available
+Sabaté et al.,9 and 30 s,Available,Unavailable,Unavailable in selected spatial files

@@ -1,0 +1,6 @@
+﻿Model,Regulatory mechanism,Activation rate
+M0,Baseline stochastic switching,\(k_{0}\)
+M1,Direct proximity-dependent activation,\(k_{0}+k_{c}C(t)\)
+M2a,Proximity-independent regulatory assembly,\(k_{0}+k_{h}H(t)\)
+M2b,Proximity-dependent regulatory assembly,\(k_{0}+k_{h}H(t)\)
+M3,Persistent promoter priming,\(k_{0}+k_{p}^{*}P(t)\)

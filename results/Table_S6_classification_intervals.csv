@@ -1,0 +1,5 @@
+comparison,balanced_accuracy_percent,group_bootstrap_95_ci_low_percent,group_bootstrap_95_ci_high_percent,configuration_hierarchical_95_ci_low_percent,configuration_hierarchical_95_ci_high_percent,configuration_only_95_ci_low_percent,configuration_only_95_ci_high_percent,chance_percent,n_independent_test_groups,n_test_parameter_configurations,n_family_specific_datasets,classifier
+Five-family classification,69.4444444444,63.3333333333,75.5555555556,60.5555555556,78.3333333333,60.55555555555555,78.33333333333333,20,36,9,180,Validation-selected histogram-based gradient boosting
+M1 vs M3,83.3333333333,75.0,90.2777777778,70.8333333333,94.4444444444,,,50,36,9,72,Regularised logistic regression
+M2a vs M2b,90.2777777778,83.3333333333,97.2222222222,81.9444444444,97.2222222222,,,50,36,9,72,Regularised logistic regression
+M2b vs M3,51.3888888889,44.4444444444,58.3333333333,40.2777777778,61.1111111111,,,50,36,9,72,Regularised logistic regression

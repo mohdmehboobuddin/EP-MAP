@@ -1,0 +1,303 @@
+{
+  "training_innercv": {
+    "n_loci": 251,
+    "n_rows": 15060,
+    "valid_spatial_n": 12820,
+    "spatial_fraction": 0.851261620185923,
+    "distance_mean_um": 0.29942958216528254,
+    "distance_sd_um": 0.16007865815538955,
+    "distance_quantiles_um": {
+      "0.1": 0.1356816511981912,
+      "0.25": 0.193923855265962,
+      "0.5": 0.2699850982723775,
+      "0.75": 0.36683492244800253,
+      "0.9": 0.4987656194056827
+    },
+    "between_locus_mean_distance_sd_um": 0.1202486724253419,
+    "active_locus_fraction": 0.24302788844621515,
+    "any_positive_locus_fraction": 0.24302788844621515,
+    "frame_positive_fraction": 0.021314741035856573,
+    "events": {
+      "n_candidate_onsets": 66,
+      "n_left_censored": 7,
+      "n_right_censored": 1,
+      "n_uncensored_detected": 65,
+      "duration_quantiles_s": {
+        "0": 60.0,
+        "0.25": 60.0,
+        "0.5": 120.0,
+        "0.75": 180.0,
+        "1": 1290.0
+      },
+      "interburst_quantiles_s": {
+        "0.25": 150.0,
+        "0.5": 285.0,
+        "0.75": 660.0
+      }
+    },
+    "dynamics": [
+      {
+        "lag_seconds": 30.0,
+        "valid_vector_pairs": 12328,
+        "valid_coordinate_pairs": 36984,
+        "acf": 0.668462556030349,
+        "msd_um2": 0.030134403795708704
+      },
+      {
+        "lag_seconds": 60.0,
+        "valid_vector_pairs": 12034,
+        "valid_coordinate_pairs": 36102,
+        "acf": 0.5602426572429966,
+        "msd_um2": 0.03971151060729752
+      },
+      {
+        "lag_seconds": 90.0,
+        "valid_vector_pairs": 11795,
+        "valid_coordinate_pairs": 35385,
+        "acf": 0.4878635408008991,
+        "msd_um2": 0.0459571579123594
+      },
+      {
+        "lag_seconds": 120.0,
+        "valid_vector_pairs": 11554,
+        "valid_coordinate_pairs": 34662,
+        "acf": 0.41247090690525795,
+        "msd_um2": 0.05221644667813351
+      },
+      {
+        "lag_seconds": 150.0,
+        "valid_vector_pairs": 11310,
+        "valid_coordinate_pairs": 33930,
+        "acf": 0.35397347087760805,
+        "msd_um2": 0.057165856305070074
+      },
+      {
+        "lag_seconds": 180.0,
+        "valid_vector_pairs": 11065,
+        "valid_coordinate_pairs": 33195,
+        "acf": 0.3056726616568976,
+        "msd_um2": 0.06119302251608798
+      },
+      {
+        "lag_seconds": 210.0,
+        "valid_vector_pairs": 10825,
+        "valid_coordinate_pairs": 32475,
+        "acf": 0.25769988081223916,
+        "msd_um2": 0.06510828049214828
+      },
+      {
+        "lag_seconds": 240.0,
+        "valid_vector_pairs": 10570,
+        "valid_coordinate_pairs": 31710,
+        "acf": 0.2100927159808386,
+        "msd_um2": 0.06915537052909455
+      },
+      {
+        "lag_seconds": 270.0,
+        "valid_vector_pairs": 10333,
+        "valid_coordinate_pairs": 30999,
+        "acf": 0.16695481925544886,
+        "msd_um2": 0.07277547888352408
+      },
+      {
+        "lag_seconds": 300.0,
+        "valid_vector_pairs": 10095,
+        "valid_coordinate_pairs": 30285,
+        "acf": 0.11988690268923113,
+        "msd_um2": 0.07691142658978817
+      },
+      {
+        "lag_seconds": 330.0,
+        "valid_vector_pairs": 9862,
+        "valid_coordinate_pairs": 29586,
+        "acf": 0.08428390878475736,
+        "msd_um2": 0.08000875917547862
+      },
+      {
+        "lag_seconds": 360.0,
+        "valid_vector_pairs": 9627,
+        "valid_coordinate_pairs": 28881,
+        "acf": 0.04636528998559467,
+        "msd_um2": 0.08292035414389108
+      },
+      {
+        "lag_seconds": 390.0,
+        "valid_vector_pairs": 9398,
+        "valid_coordinate_pairs": 28194,
+        "acf": 0.013022601752540967,
+        "msd_um2": 0.08587625664259106
+      },
+      {
+        "lag_seconds": 420.0,
+        "valid_vector_pairs": 9168,
+        "valid_coordinate_pairs": 27504,
+        "acf": -0.011490866781650346,
+        "msd_um2": 0.08812635370765555
+      },
+      {
+        "lag_seconds": 450.0,
+        "valid_vector_pairs": 8945,
+        "valid_coordinate_pairs": 26835,
+        "acf": -0.03634096414889975,
+        "msd_um2": 0.08986256242579758
+      }
+    ],
+    "max_signal_tie_fraction": null
+  },
+  "previous_development_holdout": {
+    "n_loci": 96,
+    "n_rows": 5760,
+    "valid_spatial_n": 5026,
+    "spatial_fraction": 0.8725694444444444,
+    "distance_mean_um": 0.26801960001501857,
+    "distance_sd_um": 0.13751086388026082,
+    "distance_quantiles_um": {
+      "0.1": 0.123641857966069,
+      "0.25": 0.1727161593761825,
+      "0.5": 0.2456442134836465,
+      "0.75": 0.3344048749933085,
+      "0.9": 0.441130971971586
+    },
+    "between_locus_mean_distance_sd_um": 0.09663001934461227,
+    "active_locus_fraction": 0.3020833333333333,
+    "any_positive_locus_fraction": 0.3020833333333333,
+    "frame_positive_fraction": 0.023958333333333335,
+    "events": {
+      "n_candidate_onsets": 29,
+      "n_left_censored": 3,
+      "n_right_censored": 0,
+      "n_uncensored_detected": 29,
+      "duration_quantiles_s": {
+        "0": 60.0,
+        "0.25": 90.0,
+        "0.5": 120.0,
+        "0.75": 150.0,
+        "1": 330.0
+      },
+      "interburst_quantiles_s": {
+        "0.25": 330.0,
+        "0.5": 465.0,
+        "0.75": 532.5
+      }
+    },
+    "dynamics": [
+      {
+        "lag_seconds": 30.0,
+        "valid_vector_pairs": 4841,
+        "valid_coordinate_pairs": 14523,
+        "acf": 0.6107797468186822,
+        "msd_um2": 0.03203269520843874
+      },
+      {
+        "lag_seconds": 60.0,
+        "valid_vector_pairs": 4726,
+        "valid_coordinate_pairs": 14178,
+        "acf": 0.4786467814796803,
+        "msd_um2": 0.042560248641620724
+      },
+      {
+        "lag_seconds": 90.0,
+        "valid_vector_pairs": 4635,
+        "valid_coordinate_pairs": 13905,
+        "acf": 0.39248061629853687,
+        "msd_um2": 0.04922641735089299
+      },
+      {
+        "lag_seconds": 120.0,
+        "valid_vector_pairs": 4536,
+        "valid_coordinate_pairs": 13608,
+        "acf": 0.33068072266560683,
+        "msd_um2": 0.053845792293972225
+      },
+      {
+        "lag_seconds": 150.0,
+        "valid_vector_pairs": 4443,
+        "valid_coordinate_pairs": 13329,
+        "acf": 0.2750127353423591,
+        "msd_um2": 0.057821405639383185
+      },
+      {
+        "lag_seconds": 180.0,
+        "valid_vector_pairs": 4358,
+        "valid_coordinate_pairs": 13074,
+        "acf": 0.21503833886683224,
+        "msd_um2": 0.062197439149747326
+      },
+      {
+        "lag_seconds": 210.0,
+        "valid_vector_pairs": 4265,
+        "valid_coordinate_pairs": 12795,
+        "acf": 0.1712950035238644,
+        "msd_um2": 0.06556460780278842
+      },
+      {
+        "lag_seconds": 240.0,
+        "valid_vector_pairs": 4169,
+        "valid_coordinate_pairs": 12507,
+        "acf": 0.1460811724181631,
+        "msd_um2": 0.06743900818763957
+      },
+      {
+        "lag_seconds": 270.0,
+        "valid_vector_pairs": 4083,
+        "valid_coordinate_pairs": 12249,
+        "acf": 0.11211448458116058,
+        "msd_um2": 0.07015467072385535
+      },
+      {
+        "lag_seconds": 300.0,
+        "valid_vector_pairs": 3988,
+        "valid_coordinate_pairs": 11964,
+        "acf": 0.07087920392433503,
+        "msd_um2": 0.07323024613830206
+      },
+      {
+        "lag_seconds": 330.0,
+        "valid_vector_pairs": 3895,
+        "valid_coordinate_pairs": 11685,
+        "acf": 0.038693044441253245,
+        "msd_um2": 0.07577282869904528
+      },
+      {
+        "lag_seconds": 360.0,
+        "valid_vector_pairs": 3810,
+        "valid_coordinate_pairs": 11430,
+        "acf": 0.007766468355951463,
+        "msd_um2": 0.07822130425141678
+      },
+      {
+        "lag_seconds": 390.0,
+        "valid_vector_pairs": 3717,
+        "valid_coordinate_pairs": 11151,
+        "acf": -0.023659993386586944,
+        "msd_um2": 0.08076285969775195
+      },
+      {
+        "lag_seconds": 420.0,
+        "valid_vector_pairs": 3626,
+        "valid_coordinate_pairs": 10878,
+        "acf": -0.05681658172195064,
+        "msd_um2": 0.08357705376920528
+      },
+      {
+        "lag_seconds": 450.0,
+        "valid_vector_pairs": 3539,
+        "valid_coordinate_pairs": 10617,
+        "acf": -0.0655942772959254,
+        "msd_um2": 0.08413649654753123
+      }
+    ],
+    "max_signal_tie_fraction": null
+  },
+  "training_batches": [
+    "Batch72",
+    "Batch73",
+    "Batch75",
+    "Batch78",
+    "Batch80"
+  ],
+  "previously_consulted_batches": [
+    "Batch82",
+    "Batch86"
+  ]
+}

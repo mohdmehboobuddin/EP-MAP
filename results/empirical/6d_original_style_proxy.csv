@@ -1,0 +1,2 @@
+n_loci_both_states,mean_burst_um,mean_nonburst_um,difference_um,mann_whitney_p,bootstrap_ci_low,bootstrap_ci_high
+89,0.28633854825783506,0.30056343944303443,-0.014224891185199373,0.22396699498527362,-0.04748053739745494,0.018499866746687833

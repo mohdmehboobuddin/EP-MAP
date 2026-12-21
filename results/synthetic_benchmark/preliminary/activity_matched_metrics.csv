@@ -1,0 +1,2 @@
+status,required
+not estimable under frozen support rule,common 0.05-wide frame-positive bins with >=3 base groups per class in train/validation/test

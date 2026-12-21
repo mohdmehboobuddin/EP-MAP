@@ -1,5 +1,0 @@
-lag_frames,lag_seconds,acf_equal_track_mean,tracks_supported,valid_frame_pairs,signal,frame_cut,definition
-1,30.0,0.038470701620191144,8180,732984,corrected_intensity (arbitrary units),120,within-track centered covariance divided by within-track variance; exact frame-index pairs; no gap compression
-2,60.0,0.014053730045722202,8165,724804,corrected_intensity (arbitrary units),120,within-track centered covariance divided by within-track variance; exact frame-index pairs; no gap compression
-4,120.0,-0.015260186774562595,8130,708494,corrected_intensity (arbitrary units),120,within-track centered covariance divided by within-track variance; exact frame-index pairs; no gap compression
-10,300.0,-0.03231265747238894,7582,659968,corrected_intensity (arbitrary units),120,within-track centered covariance divided by within-track variance; exact frame-index pairs; no gap compression

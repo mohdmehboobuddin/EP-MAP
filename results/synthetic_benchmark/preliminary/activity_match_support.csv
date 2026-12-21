@@ -1,4 +1,0 @@
-split,common_activity_bins,n_bins,n_groups_per_class_min,status
-train,,0,0,not estimable under frozen support rule
-validation,,0,0,not estimable under frozen support rule
-test,,0,0,not estimable under frozen support rule

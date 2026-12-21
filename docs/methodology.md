@@ -8,4 +8,4 @@ Temporal degradation uses observed timestamps and phase offsets where available.
 
 Synthetic benchmark classification uses whole simulated cohorts as samples, grouped partitions, training-only preprocessing and held-out configurations. The reported performance is conditional on the generating families, parameter regimes, observation operators, feature construction and classifier. It is not a probability that a mechanism is true.
 
-For exact parameter choices and execution details, consult the frozen protocols in `protocols/` and machine-readable settings in `configs/`.
+For exact parameter choices and execution details, consult the full workflow archive and the [model settings](../configs/).

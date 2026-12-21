@@ -1,2 +1,0 @@
-batches,resamples,seed,effect_um,cluster_ci_low_um,cluster_ci_high_um,interpretation
-7,10000,41769,0.01175101747891344,-0.019867642430915877,0.03543846608713025,batch-cluster sensitivity; batches are not asserted to be independent biological replicates

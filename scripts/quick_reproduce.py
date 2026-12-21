@@ -24,7 +24,7 @@ def sha256(path: Path) -> str:
 
 def main() -> int:
     subprocess.run([sys.executable, str(ROOT / "scripts" / "generate_tables.py")], check=True)
-    figures = sorted((ROOT / "figures" / "main").glob("*.png")) + sorted((ROOT / "figures" / "supplementary").glob("*.png"))
+    figures = sorted((ROOT / "results" / "main_figures").glob("*.png")) + sorted((ROOT / "results" / "supplementary_figures").glob("*.png"))
     if len(figures) != 9:
         raise SystemExit(f"Expected nine approved PNG figures; found {len(figures)}")
     tables = sorted((ROOT / "build" / "tables").rglob("*.csv"))

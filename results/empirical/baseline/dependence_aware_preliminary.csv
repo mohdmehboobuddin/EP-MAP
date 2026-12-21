@@ -1,2 +1,0 @@
-analysis,n_active_loci,n_inactive_loci,effect_um,ci2.5,ci97.5,seed,resamples
-locus bootstrap difference active-inactive mean corrected distance,4,68,-0.04952471923601451,-0.14480523389251232,0.04655672436427788,41769,1000

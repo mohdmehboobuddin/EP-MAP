@@ -1,6 +1,6 @@
 """M3 bounded persistent priming state."""
 import numpy as np
-from hypothetical_models_model_m1 import contact
+from model_direct_proximity import contact
 def priming_step(p,distance_um,kp_s,tau_s,dt_s,rc_um,width_um):
     c=contact(distance_um,rc_um,width_um); a=kp_s*c+1/tau_s
     # Exact frozen-distance solution of dP/dt=kp*C-(kp*C+1/tau)*P; preserves [0,1].

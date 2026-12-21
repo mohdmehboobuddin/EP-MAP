@@ -6,3 +6,5 @@ authors:
   - family-names: Uddin
     given-names: "Mohd Mehboob"
 type: software
+license: MIT
+repository-code: "https://github.com/mohdmehboobuddin/EP-MAP"

@@ -1,11 +1,11 @@
 """Common stochastic generative simulator for M0, M1, M2a, M2b and M3."""
 import numpy as np
-from hypothetical_models_chromatin import exact_ou_step
-from hypothetical_models_promoter import promoter_step, initiate
-from hypothetical_models_model_m1 import hazard as m1_hazard
-from hypothetical_models_model_m2 import hub_step, hazard as m2_hazard, entry_hazard
-from hypothetical_models_model_m3 import priming_step, hazard as m3_hazard
-from hypothetical_models_reporter import update
+from chromatin_dynamics import exact_ou_step
+from promoter_dynamics import promoter_step, initiate
+from model_direct_proximity import hazard as m1_hazard
+from model_regulatory_hub import hub_step, hazard as m2_hazard, entry_hazard
+from model_persistent_priming import priming_step, hazard as m3_hazard
+from reporter_response import update
 
 def simulate(kind, mu, cov, tau_s, pars, seed, dt_s=1., burnin_s=600, window_s=1800, cadence_s=30, reporter_tau_s=60., chromatin_seed=None):
     rng=np.random.default_rng(seed); crng=np.random.default_rng(seed if chromatin_seed is None else chromatin_seed); n=len(mu); steps=int((burnin_s+window_s)/dt_s); sample_every=int(cadence_s/dt_s)

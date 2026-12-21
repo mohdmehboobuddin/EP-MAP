@@ -1,61 +1,68 @@
-# EP-MAP
+# EP-MAP: A Biophysical Framework for Assessing Enhancer–Promoter Mechanisms
 
-**Enhancer–Promoter Mechanistic Assessability Platform** is a reproducible computational framework for assessing how temporal sampling, spatial uncertainty, missing observations, reporter response and analysis choices affect observable evidence about enhancer–promoter communication.
+**Can live-cell imaging distinguish a brief enhancer–promoter encounter from a change in promoter activity that persists after separation?**
 
-**Associated manuscript:** *From chromatin encounters to transcriptional bursts: The biophysics of enhancer-promoter communication*  
-**Repository:** https://github.com/mohdmehboobuddin/EP-MAP
+The Enhancer–Promoter Mechanistic Assessability Platform (EP-MAP) examines how much information about regulatory mechanisms survives experimental measurement. It combines secondary analyses of four published data sources with a benchmark in which the generating mechanism is known.
 
-The package brings together source-specific analyses of published recordings and a controlled synthetic benchmark. Its synthetic mechanism labels are hypothetical. No generator family passed the project’s empirical calibration gates, so synthetic recovery results do not identify the mechanism operating at Sox2 or validate the models biologically.
+## Key findings
 
-## Scope and evidence
+**Sampling changes which events remain visible.** At a sampling interval of 300 seconds, 36.42% of 95 reconstructed Alexander candidate intervals and 32.23% of 3,154 Tünnermann reference intervals remained detectable across sampling phases. These estimates describe the retention of observed intervals. Tünnermann at 240 seconds was not evaluated. [Figure 3](results/main_figures/Figure_3.png) · [Table S2](results/supplementary_tables/Table_S2.csv)
 
-EP-MAP distinguishes (1) empirical sensitivity of observables within each source study, (2) mechanism recovery under specified synthetic generating assumptions, and (3) applicability of those synthetic results to experimental observations. These are not interchangeable claims. Repeated frames, events, tracks, bootstrap replicates and derived observation conditions are not counted as independent biological samples.
+**Some mechanisms were easier to distinguish than others.** Across 36 held-out groups spanning nine parameter configurations, the classifier distinguished direct proximity from persistent priming more reliably than it distinguished a proximity-dependent hub from persistent priming.
 
-The release includes the accepted nine 500 dpi RGB figure PNGs, ten author manuscript tables, curated numerical outputs, protocols, analysis scripts, source provenance records and quick checks. Raw datasets and author DOCX files are intentionally excluded. The project’s broad source analysis scripts are retained for inspection, but the lightweight reproduction command below checks saved outputs and regenerates the manuscript tables; it is not an end-to-end reconstruction from raw measurements.
+| Synthetic comparison | Balanced accuracy | Hierarchical 95% interval | Chance |
+|---|---:|---:|---:|
+| All five mechanisms | 69.44% | 60.56–78.33% | 20% |
+| Direct proximity vs persistent priming | 83.33% | 70.83–94.44% | 50% |
+| Independent vs proximity-dependent hub | 90.28% | 81.94–97.22% | 50% |
+| Proximity-dependent hub vs persistent priming | 51.39% | 40.28–61.11% | 50% |
 
-## Quick start
+The last interval includes chance. This leaves the distinction unresolved under the tested conditions. All nine empirical summaries in the applicability analysis fell outside their corresponding synthetic 5th–95th percentile ranges. No mechanism family passed empirical calibration, so these results cannot identify the mechanism operating at Sox2.
 
-Python 3.11 or later is recommended. From this directory:
+[Classification estimates](results/Table_S6_classification_intervals.csv) · [Figure 5](results/main_figures/Figure_5.png) · [Applicability analysis](results/Table_S8_applicability.csv)
 
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
+## How EP-MAP works
+
+![Figure 4. From latent biological processes through experimental observation to mechanistic inference](results/main_figures/Figure_4.png)
+
+The empirical analyses examine sampling, added coordinate noise and missing observations within each study. The simulations compare distance-independent activation, direct proximity, two forms of hub regulation and persistent promoter priming. A separate observation model accounts for reporter persistence and measurement conditions.
+
+[Methods](docs/methodology.md) · [Model equations](docs/model_definitions.md) · [Data sources](data/dataset_provenance.csv) · [Interpretation limits](docs/limitations.md)
+
+## Repository guide
+
+- [Main figures](results/main_figures/) and [supplementary figures](results/supplementary_figures/) contain nine 500 dpi RGB images.
+- [Main tables](results/main_tables/) and [supplementary tables](results/supplementary_tables/) contain ten CSV tables.
+- [Figure captions](docs/figure_captions.md) and the [output index](docs/figure_and_table_index.md) connect the analyses to the paper.
+- [Scripts](scripts/) contain model implementations and reproduction utilities. [Configurations](configs/) record model parameters and table inputs.
+
+## Reproduction
+
+This compact edition includes the core model code and selected numerical results. The full archive retains the empirical workflows, classifier training, protocols and historical diagnostics.
+
+The following commands use Python 3.11 or later in a dedicated environment.
+
+```sh
 python -m pip install -r requirements.txt
 python scripts/quick_reproduce.py
 python scripts/validate_release.py
-python -m unittest discover -s scripts -p 'test_*.py' -v
-python -m unittest discover -s tests -p 'test_*.py' -v
+python -m unittest discover -s tests -v
+python scripts/generate_figures.py
 ```
 
-The quick reproduction script writes regenerated tables beneath the ignored `build/tables/` directory and verifies figure count, preserved missing values and locally recorded provenance hashes. It does not download data, rerun expensive simulations, or reproduce every analysis from source inputs.
+The table generator exports the frozen manuscript values. The plotting script uses saved results and writes to `build/`. Arial and the original plotting environment are needed for matching typography. These commands omit raw-data processing and full stochastic benchmark runs.
 
-## Repository map
+[Reproduction guide](docs/reproducibility.md) · [Data provenance](data/README.md)
 
-- `src/epmap/` — reusable analysis modules arranged by workflow area.
-- `scripts/` — phase-specific analysis entry points and reproducibility utilities.
-- `configs/` — frozen benchmark settings, parameter registry, data registry and extracted author tables.
-- `protocols/` — frozen empirical, numerical, synthetic and integration protocols.
-- `data/` — provenance and checksum manifests only; no raw observations.
-- `results/` — selected machine-readable accepted outputs, explicitly separated by topic.
-- `tables/` — the two manuscript tables and eight supplementary tables supplied in the author documents.
-- `figures/` — nine approved 500 dpi RGB PNG figures. The quantitative figure-generation script reads the accepted tables from their canonical `results/` subdirectories; `results/figure_inputs/` retains only the two illustrative Figure 1 inputs.
-- `docs/` — methods, model definitions, provenance, limitations and reproduction guidance.
+## Associated manuscript
 
-See `docs/figure_and_table_index.md` for source mappings and `docs/limitations.md` before interpreting any result.
+*From chromatin encounters to transcriptional bursts: The biophysics of enhancer-promoter communication*
 
-## Data and provenance
+**Repository maintainer**  
+Mohd Mehboob Uddin
 
-The records in `data/dataset_provenance.csv` identify the public sources, selected filenames, sizes and recorded checksums. Raw files are not redistributed in this repository. Consult `data/README.md` for retrieval instructions and source-specific restrictions. The Sabaté final-record license and publisher checksum verification remain unresolved in the project record; Alexander redistribution terms were not assessed. Do not infer permission to redistribute raw third-party data from their public availability.
+[EP-MAP on GitHub](https://github.com/mohdmehboobuddin/EP-MAP) · [Citation metadata](CITATION.cff)
 
-## Scientific cautions
+## Licence
 
-- Reported enhancer–promoter fluorescent-label separation is not molecular contact distance.
-- The Alexander event intervals are reconstructed candidates, not confirmed molecular initiation times.
-- Tünnermann frame indices span 0–747; multiplying the global span by nominal 30 s gives 6.225 h, which conflicts with a nominal approximately five-hour description. Timestamps have not been rescaled.
-- Supplementary Table S4 writes the general M3 activation contribution as `k_p* P(t)`. The implementation names this activation coefficient `k_m`; `k_p` separately controls priming-state formation. Equation S18 uses `k_h P(t)` for a matched-strength analytical special case (`k_p* = k_h`, or `k_m = k_h` under the implementation mapping). This rate matching does not make the complete stochastic mechanisms equivalent; see `docs/model_definitions.md`.
-- The expanded synthetic five-family benchmark balanced accuracy is 0.694444; the earlier 0.866667 value is preliminary. Neither is empirical mechanism accuracy.
-- Activity matching did not succeed; activity-related information remains a confound, and a joint-modality benefit is uncertain.
-
-## Reuse and citation
-
-No project software license or publication DOI has been assigned. Source components retain their original attribution and terms where known. The absence of a top-level license is intentional pending author approval and third-party rights review. `CITATION.cff` identifies the repository and maintainer without asserting publication or DOI status.
+The [MIT licence](LICENSE) covers original EP-MAP software and its software documentation. Figures, tables, research outputs, manuscript content and third-party materials are outside this grant. Source-specific terms and attribution requirements continue to apply.

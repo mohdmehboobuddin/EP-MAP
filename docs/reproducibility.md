@@ -1,23 +1,23 @@
-# Reproducibility
+# Reproduction guide
 
-## Supported quick reproduction
+## Reproduction
 
-From the repository root, use Python 3.11+ and run:
+This compact edition includes the core model code and selected numerical results. The full archive retains the empirical workflows, classifier training, protocols and historical diagnostics.
 
-```powershell
+The following commands use Python 3.11 or later in a dedicated environment.
+
+```sh
 python -m pip install -r requirements.txt
 python scripts/quick_reproduce.py
 python scripts/validate_release.py
 python -m unittest discover -s tests -v
+python scripts/generate_figures.py
 ```
 
-This regenerates ten manuscript tables from the bundled UTF-8 JSON extraction, checks the nine-figure inventory and recorded provenance-file hashes, and performs lightweight safeguards. Build products are written to the ignored `build/` directory.
+The table generator exports the frozen manuscript values. The plotting script uses saved results and writes to `build/`. Arial and the original plotting environment are needed for matching typography. These commands omit raw-data processing and full stochastic benchmark runs.
 
-## Reproducibility levels
+[Project overview](../README.md) · [Data provenance](../data/README.md)
 
-- **Provenance:** source identifiers, URLs and recorded checksum metadata are available. Raw inputs are excluded, so the release cannot itself recompute every source-data hash.
-- **Saved-output summaries:** table generation and lightweight output checks are supported.
-- **Figures:** accepted PNGs are included. Quantitative input tables are supplied; figure source scripts are retained where included. Figure regeneration should be run only in an environment with declared dependencies and inputs.
-- **End-to-end reanalysis:** not certified by the quick command. Raw data are excluded and broad simulations are not run by default.
+The quick check counts approved images, checks the format of external checksum records and regenerates ten tables from `configs/manuscript_tables.json`. Source files are external. The recorded checksums cannot establish local data integrity without those files.
 
-The original project used a Windows virtual environment with NumPy 2.4.6, pandas 3.1.2, SciPy 1.17.1, Matplotlib 3.11.2, scikit-learn 1.9.1, statsmodels 0.15.0 and requests 2.34.2. `requirements.txt` states the minimum package set for analysis scripts; exact historical builds may vary by platform. Random seeds and frozen settings are retained in the protocols/configurations.
+Regenerated tables appear in `build/tables/`. Git can normalise CRLF to LF, so CSV comparisons should also consider parsed values. The approved PNGs remain in `results/`. Plotting creates additional formats in the ignored build folder. Font substitution can change layout. The layout diagnostics are in `build/validation/text_bbox_audit.csv`.

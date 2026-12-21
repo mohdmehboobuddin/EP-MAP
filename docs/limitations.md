@@ -8,6 +8,6 @@
 6. Yang provides continuous reporter signal and coordinates, not supplied binary transcription labels in the selected files. Sabaté is spatial-only and Tünnermann transcription-only.
 7. Tünnermann global frame span is 0–747. At nominal 30-second cadence that span implies 6.225 hours, inconsistent with an approximately five-hour recording description. This has not been resolved by changing timestamps.
 8. The Sabaté final record’s license and publisher checksum caveat remain unresolved; Alexander redistribution terms were not assessed. Raw datasets are therefore excluded.
-9. Supplementary Table S4’s author-provided M3 term `kp* P(t)` differs from the implemented term `km P(t)`. Author resolution is required.
-10. Bibliographic metadata and third-party reuse terms require final authoritative verification before public deposit. This release has no repository URL, DOI or project license.
+9. Supplementary Table S4’s author-provided M3 term `kp* P(t)` differs from the implemented term `km P(t)`. The [notation mapping](model_definitions.md) explains the matched-strength case.
+10. Bibliographic metadata and third-party reuse terms require final authoritative verification before public deposit. The [MIT licence](../LICENSE) covers original EP-MAP software. External data retain their own terms.
 11. The release does not claim end-to-end reproduction from raw inputs and does not independently benchmark VEPI, EPlink or other comparator methods.
